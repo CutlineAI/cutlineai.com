@@ -8,6 +8,8 @@ body.home .stage{padding-top:0}
 .stage-top{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .cmd h1{font-family:var(--display);font-weight:800;font-size:clamp(44px,5vw,72px);line-height:.9;text-transform:uppercase;letter-spacing:.005em}
 .cmd .lede{margin:2px 0 10px;max-width:31em;font-size:clamp(17px,1.4vw,19px);line-height:1.45}
+.hero-cta{align-self:flex-start;display:inline-block;margin:0 0 10px;padding:13px 22px 10px;background:var(--white);color:var(--black);font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;line-height:1;text-decoration:none;border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#C0C0C0 0 14.28%,#C0C000 0 28.57%,#00C0C0 0 42.85%,#00C000 0 57.14%,#C000C0 0 71.42%,#C00000 0 85.71%,#0000C0 0) 1}
+.hero-cta:hover,.hero-cta:focus-visible{background:var(--soft)}
 .beta-line{margin-top:14px;color:var(--grey);font-size:var(--step-1)}
 
 .demo{background:#000;border-bottom:1px solid var(--line)}
@@ -127,6 +129,7 @@ svg.draw path{stroke-dasharray:100 100;animation:draw .32s linear .16s both}
   .demo-grid{grid-template-columns:minmax(0,1fr)}
   .monitor{order:-1}
   .sim{margin-top:6px}
+  .hero-cta{align-self:stretch;text-align:center;padding:16px 22px 13px}
   .panel-grid{grid-template-columns:minmax(0,1fr)}
   .panel-shot{justify-self:center}
   .tl-inner{padding-left:30px}

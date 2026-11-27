@@ -110,6 +110,8 @@ td{color:var(--soft)}
   .side a[aria-current]{text-decoration:underline}
   .cols{grid-template-columns:1fr 1fr}
   .top .wrap{flex-wrap:wrap}
+  .top nav{gap:0 22px}
+  .top nav a{padding:11px 0}
   .top{position:static}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
