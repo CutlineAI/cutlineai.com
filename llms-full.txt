@@ -1070,6 +1070,7 @@ No. Cutline does the clicking: cuts, ripples, markers, keyframes and exports. Yo
 - [How to use Claude in After Effects](/guides/after-effects-with-claude.html)
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
+- Related recipe: [Remove the pauses from a talking head in Premiere Pro with Claude](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
 
 To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
 
@@ -1413,3 +1414,157 @@ No. Cutline keeps your media on your Mac. Your AI provider receives what you typ
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 
 To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+
+---
+
+# Remove the pauses from a talking head in Premiere Pro with Claude
+
+Source: https://cutlineai.com/recipes/remove-pauses-from-talking-head-premiere-pro.html
+
+This is the dull part of cutting a talking head or a podcast: finding every long pause and taking it out. With Cutline connected, you type one sentence in Claude and the pauses come out of your own sequence.
+
+It removes silences. It does not remove ums or other filler words.
+
+## What you need
+
+- A Mac.
+- Premiere Pro, with your talking head or podcast sequence open.
+- The Claude desktop app, signed in on a paid Claude plan.
+- Cutline installed, with the Cutline panel open in Premiere Pro (**Window > Extensions > Cutline**). The [setup guide](/guides/edit-premiere-pro-with-claude.html) shows how.
+
+## The prompt
+
+Paste this into Claude. Change A1 to the track your voice is on.
+
+```
+Remove every pause longer than 0.4 seconds on A1 in this sequence and close the gaps.
+```
+
+Want a little breathing room left at each cut? Use this version instead.
+
+```
+Remove every pause longer than 0.4 seconds on A1 and close the gaps, leaving 0.1 seconds either side of each cut.
+```
+
+## What happens
+
+1. Cutline finds every silence on A1 that is longer than 0.4 seconds.
+2. Before a big batch edit, it makes a backup copy of your sequence and tells you its name.
+3. It takes each pause out and closes the gap.
+4. Claude tells you how many pauses came out and how long the sequence is now.
+
+## Check it
+
+- Play a few of the joins. Listen for any that feel too tight, and try the 0.1 second version if so.
+- Look at your other tracks. If a track might now be out of sync, Cutline says so in its report.
+- Only silences go. Ums, "you know" and repeated words stay in, and a pause that is part of the delivery can go too. That is your call to review.
+- On a very long timeline, do a 5 to 10 minute section at a time. Finding silences is quick. Removing them takes longer when there are many cuts.
+
+## Undo it
+
+The cuts are normal, editable cuts in your timeline. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it.
+
+
+## Related
+
+- [Cut the pauses, punch in and make a vertical, all in one message](/recipes/cut-pauses-and-make-vertical-premiere-pro.html)
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+- [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
+
+---
+
+# Cut the pauses, punch in and make a vertical in Premiere Pro with Claude
+
+Source: https://cutlineai.com/recipes/cut-pauses-and-make-vertical-premiere-pro.html
+
+This is a whole short-form job in one message: tighten a talking head, hide the jump cuts with punch-ins, then make a vertical version and export it. Cutline works through the steps in order in your open sequence.
+
+## What you need
+
+- A Mac.
+- Premiere Pro, with your talking head sequence open.
+- The Claude desktop app, signed in on a paid Claude plan.
+- Adobe Media Encoder, because the export goes through it.
+- Cutline installed, with the Cutline panel open in Premiere Pro (**Window > Extensions > Cutline**). The [setup guide](/guides/edit-premiere-pro-with-claude.html) shows how.
+
+## The prompt
+
+Paste this into Claude. Change A1, V1, the 115% and the file name to suit your sequence.
+
+```
+Remove every pause longer than 0.4 seconds on A1 and close the gaps, leaving 0.1 seconds either side of each cut. Then punch in to 115% on every other clip on V1 so the jump cuts don't jump. Then make a 9:16 vertical version, and export the vertical as an H.264 1080 by 1920 file called vertical on the Desktop. Tell me what you did.
+```
+
+## What happens
+
+1. Cutline removes every pause longer than 0.4 seconds on A1 and closes the gaps, leaving 0.1 seconds either side of each cut.
+2. It scales every other clip on V1 to 115%, so each cut gets a slight punch-in.
+3. It makes a 9:16 copy of the sequence with Premiere's own Auto Reframe. Your original stays as it was.
+4. It exports the vertical copy as an H.264 1080 by 1920 file with the name you gave, using Media Encoder.
+5. Claude tells you what it did.
+
+## Check it
+
+- Play the horizontal sequence first. Check the pauses are gone and the punch-ins look even.
+- Open the vertical copy and scrub through it. Auto Reframe decides where to point the frame, so check that your subject stays in shot.
+- Auto Reframe is Premiere's own feature. It blocks Premiere while it runs, and it can take a while on a long sequence.
+- The export goes through Media Encoder, so it finishes there. Check the file on the Desktop before you send it anywhere.
+- Only silences go. Ums and other filler words stay in.
+
+## Undo it
+
+The cuts and punch-ins are normal, editable clips and settings in your timeline. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it. The vertical copy is a separate sequence, and an export file is a file on your disk, so delete those yourself if you don't want them.
+
+
+## Related
+
+- [Remove the pauses from a talking head in Premiere Pro with Claude](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
+- [Duck the music under the voice in Premiere Pro with Claude](/recipes/duck-music-under-voice-premiere-pro.html)
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+
+---
+
+# Duck the music under the voice in Premiere Pro with Claude
+
+Source: https://cutlineai.com/recipes/duck-music-under-voice-premiere-pro.html
+
+Ducking means the music drops when someone speaks and comes back when they stop. In Premiere Pro that is a lot of volume keyframes. With Cutline connected, you say which track is the music, which is the dialogue and how far to drop it.
+
+## What you need
+
+- A Mac.
+- Premiere Pro, with your sequence open and the music and dialogue on separate audio tracks.
+- The Claude desktop app, signed in on a paid Claude plan.
+- Cutline installed, with the Cutline panel open in Premiere Pro (**Window > Extensions > Cutline**). The [setup guide](/guides/edit-premiere-pro-with-claude.html) shows how.
+
+## The prompt
+
+Paste this into Claude. Change A3 to your music track, A1 to your dialogue track and 12 dB to taste.
+
+```
+Duck the music on A3 by 12 dB under the dialogue on A1.
+```
+
+## What happens
+
+1. Cutline finds the dialogue on A1.
+2. It lowers the music on A3 by 12 dB under that dialogue.
+3. Claude tells you what it changed.
+
+## Check it
+
+- Play the sequence and listen. Does the music sit where you want it under the voice, and does it come back up in a way you like?
+- Ask for a different amount if 12 dB is too much or too little. For example: "Make that 9 dB instead."
+- Say which tracks you mean. If Claude is unsure which is music, it should ask.
+- Ducking sets the level. It does not mix your whole sequence, so check the overall balance as well.
+
+## Undo it
+
+The level changes are ordinary edits on your music clips, and you can adjust them by hand. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it.
+
+
+## Related
+
+- [Remove the pauses from a talking head in Premiere Pro with Claude](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
+- [Cut the pauses, punch in and make a vertical in Premiere Pro with Claude](/recipes/cut-pauses-and-make-vertical-premiere-pro.html)
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)

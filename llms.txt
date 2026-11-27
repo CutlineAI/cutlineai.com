@@ -16,6 +16,12 @@
 - [What MCP means for video editors](https://cutlineai.com/guides/mcp-for-video-editors.md): A plain guide to the Model Context Protocol, how it lets Claude work inside Premiere Pro and After Effects, and what to look for in an editing tool.
 - [AI editing without losing control](https://cutlineai.com/guides/ai-editing-without-losing-control.md): How to use AI in Premiere Pro and After Effects while you keep the creative decisions: practical habits, and how Cutline is built for them.
 
+## Recipes
+
+- [Remove the pauses from a talking head in Premiere Pro with Claude](https://cutlineai.com/recipes/remove-pauses-from-talking-head-premiere-pro.md): Type one sentence in Claude and Cutline takes the pauses out of a talking head or podcast section in your open Premiere Pro sequence, then closes the gaps.
+- [Cut the pauses, punch in and make a vertical in Premiere Pro with Claude](https://cutlineai.com/recipes/cut-pauses-and-make-vertical-premiere-pro.md): One message in Claude cuts the pauses, punches in on every other clip, makes a 9:16 vertical copy of your Premiere Pro sequence and exports it.
+- [Duck the music under the voice in Premiere Pro with Claude](https://cutlineai.com/recipes/duck-music-under-voice-premiere-pro.md): Ask Claude to bring the music down under the dialogue in your open Premiere Pro sequence, without drawing volume keyframes by hand.
+
 ## Help
 
 - [Quick start](https://cutlineai.com/help/quick-start.md): Install Cutline, open the panel, activate or start a free trial, and make your first three edits.

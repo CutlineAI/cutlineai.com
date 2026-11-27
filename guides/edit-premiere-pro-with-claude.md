@@ -157,5 +157,6 @@ No. Cutline does the clicking: cuts, ripples, markers, keyframes and exports. Yo
 - [How to use Claude in After Effects](/guides/after-effects-with-claude.html)
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
+- Related recipe: [Remove the pauses from a talking head in Premiere Pro with Claude](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
 
 To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).

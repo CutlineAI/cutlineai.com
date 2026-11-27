@@ -209,6 +209,7 @@
   document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(b.dataset.copy); } catch (e) { return; }
     b.classList.add("copied"); setTimeout(() => b.classList.remove("copied"), 1400);
+    if (b.dataset.label) { b.textContent = "Copied"; setTimeout(() => { b.textContent = b.dataset.label; }, 1400); }
   }));
 
   /* ---------------------------------------------------------------- scroll timecode */

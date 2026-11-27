@@ -184,3 +184,20 @@ body{padding-bottom:34px}
 .edl tr.soon td.shot{opacity:.5}
 
 .cols .brand span{display:inline;color:var(--white)}
+
+/* recipes: prompt copy block and trial button (plan styles mirror the home page) */
+.copyblock{margin:14px 0 18px;border:1px solid var(--line);background:#0B0B0C}
+.copyblock-label{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:15px;letter-spacing:.04em;color:var(--grey)!important;padding:10px 16px 0}
+.copyblock-text{margin:0;padding:8px 16px 14px;white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--body);font-size:17px;line-height:1.5;color:var(--white)}
+.copyblock-text code{background:none;padding:0;font-weight:500}
+.copybtn{display:block;width:100%;border:0;border-top:1px solid var(--line);background:var(--white);color:var(--black);font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:20px;padding:12px 16px 9px;cursor:copy;text-align:left}
+.copybtn:hover,.copybtn:focus-visible{background:var(--soft)}
+.recipe-trial{margin-top:36px;max-width:440px}
+.plan{display:flex;flex-direction:column;gap:8px;text-align:left;text-decoration:none;color:var(--white);border:1px solid var(--line);background:#0B0B0C;padding:22px 22px 0;overflow:hidden}
+.plan:hover{border-color:var(--grey)}
+.plan.main{border-color:var(--white)}
+.plan-name{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1}
+.plan-price{font-size:20px;font-weight:600}
+.plan-note{color:var(--soft);font-size:15px;line-height:1.45;flex:1}
+.plan-cta{margin:14px -22px 0;padding:14px 22px 12px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;border-top:1px solid var(--line);color:var(--white)}
+.plan.main .plan-cta{background:var(--white);color:var(--black);border-top:0;border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#C0C0C0 0 14.28%,#C0C000 0 28.57%,#00C0C0 0 42.85%,#00C000 0 57.14%,#C000C0 0 71.42%,#C00000 0 85.71%,#0000C0 0) 1}
