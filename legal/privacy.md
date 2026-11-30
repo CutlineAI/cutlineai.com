@@ -3,14 +3,14 @@
 What Cutline and this website collect, why, and what you can ask us to do with it.
 
 
-Version 2026-10-28. Last updated 28 October 2026.
+Version 2026-11-30. Last updated 30 November 2026.
 
 ## The short version
 
 - Your footage and projects stay on your computer. Cutline never uploads your media.
 - What you type, and what Cutline reports back, goes to your own AI provider, because that's where the AI runs. We never see it.
 - We see very little: your email if you buy or write to us, and a scrambled (hashed) copy of your licence key, a random device ID and your computer's name when Cutline checks your licence.
-- No analytics, no tracking, no advertising cookies, on this site or in Cutline.
+- No cookies and no advertising, on this site or in Cutline. Cutline itself has no analytics. This website counts page views without cookies, and we only see totals.
 
 ## Who we are
 
@@ -61,7 +61,7 @@ Gumroad sells Cutline and takes your payment. Gumroad shares your name, email ad
 
 ## This website
 
-This site is hosted on GitHub Pages. GitHub records visitors' IP addresses in its server logs for security. The fonts come from Google Fonts, so your browser sends your IP address to Google when a page loads. The home page loads Gumroad's checkout script, so the buy buttons can open Gumroad's checkout on our page; Gumroad's privacy policy covers anything you enter there. The site sets no cookies and runs no analytics.
+This site is hosted on GitHub Pages. GitHub records visitors' IP addresses in its server logs for security. The fonts come from Google Fonts, so your browser sends your IP address to Google when a page loads. The home page loads Gumroad's checkout script, so the buy buttons can open Gumroad's checkout on our page; Gumroad's privacy policy covers anything you enter there. The site sets no cookies. To see how many people visit and which pages they read, it uses Cloudflare Web Analytics, which works without cookies. When a page loads, your browser sends Cloudflare the page address, the page you came from, your browser and device type, and your IP address, which Cloudflare uses to work out your country. Cloudflare says it does not use this to identify or follow individual visitors. We only see totals.
 
 ## Instagram comments and messages
 
@@ -99,7 +99,7 @@ We'll only send you marketing email if you've asked for it, and you can stop it 
 
 ## Who else handles it
 
-We use a few providers to run Cutline: Gumroad (sales), Cloudflare (licence service, Instagram link replies and email forwarding), Meta (Instagram), GitHub (updates and this website) and Google (fonts). Some of them process data in the United States. Where they do, they protect it with the safeguards UK law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.
+We use a few providers to run Cutline: Gumroad (sales), Cloudflare (licence service, website visit counts, Instagram link replies and email forwarding), Meta (Instagram), GitHub (updates and this website) and Google (fonts). Some of them process data in the United States. Where they do, they protect it with the safeguards UK law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.
 
 We never sell your data.
 
