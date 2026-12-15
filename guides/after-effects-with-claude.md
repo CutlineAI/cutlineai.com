@@ -2,7 +2,7 @@
 
 Use Cutline to change layers, keyframes, text and render settings in your open After Effects comp by typing requests into the Claude desktop app.
 
-The most direct way to use Claude in After Effects today is Cutline, a plugin that connects the Claude desktop app to After Effects on a Mac. You type a request such as "stagger the selected layers by 5 frames" or "fade the title in over the first 10 frames", and Cutline makes the change in the comp you have open, then tells you what changed. As of October 2026 Cutline is available for Mac with a 7-day free trial, and it works with Premiere Pro too.
+The most direct way to use Claude in After Effects today is Cutline, a plugin that connects the Claude desktop app to After Effects on a Mac. You type a request such as "stagger the selected layers by 5 frames" or "fade the title in over the first 10 frames", and Cutline makes the change in the comp you have open, then tells you what changed. As of December 2026, Cutline is available for Mac with a 7-day free trial, and it works with Premiere Pro too.
 
 Cutline is independent software. It isn't made by Adobe or Anthropic.
 
@@ -107,7 +107,7 @@ Yes. Each Cutline change is one undo step in After Effects, so a single Cmd+Z ta
 
 ### Does it work with ChatGPT?
 
-Not yet. As of October 2026 Cutline works with the Claude desktop app only. ChatGPT support is coming soon.
+Not yet. As of December 2026 Cutline works with the Claude desktop app only. ChatGPT support is coming soon.
 
 ### Is my footage uploaded?
 
@@ -127,4 +127,4 @@ The current version of After Effects from Creative Cloud, on a Mac. Cutline is t
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
 
-To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+You can [try Cutline free for 7 days](https://cutlineai.gumroad.com/l/cutline). Questions: [hello@cutlineai.com](mailto:hello@cutlineai.com).

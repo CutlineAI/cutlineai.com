@@ -915,7 +915,7 @@ Email [hello@cutlineai.com](mailto:hello@cutlineai.com).
 
 Source: https://cutlineai.com/guides/edit-premiere-pro-with-claude.html
 
-The most direct way to edit in Premiere Pro with Claude today is Cutline, a plugin that connects the Claude desktop app to Premiere Pro on a Mac. You type a request in plain English, such as "cut out 1:20 to 1:45 and close the gap", and Cutline makes that edit in the project you have open, reads the timeline back and tells you what changed. As of October 2026, Cutline is available for Mac with a 7-day free trial, and it also works with After Effects.
+The most direct way to edit in Premiere Pro with Claude today is Cutline, a plugin that connects the Claude desktop app to Premiere Pro on a Mac. You type a request in plain English, such as "cut out 1:20 to 1:45 and close the gap", and Cutline makes that edit in the project you have open, reads the timeline back and tells you what changed. As of December 2026, Cutline is available for Mac with a 7-day free trial, and it also works with After Effects.
 
 Cutline is independent software. It isn't made by Adobe or Anthropic.
 
@@ -1043,7 +1043,7 @@ No. You double-click an installer, restart Premiere Pro and open the panel from 
 
 ### Does it work with ChatGPT?
 
-Not yet. As of October 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
+Not yet. As of December 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
 
 ### Is my footage uploaded?
 
@@ -1072,7 +1072,7 @@ No. Cutline does the clicking: cuts, ripples, markers, keyframes and exports. Yo
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
 - Related recipe: [Remove the pauses from a talking head in Premiere Pro with Claude](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
 
-To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+You can [try Cutline free for 7 days](https://cutlineai.gumroad.com/l/cutline). Questions: [hello@cutlineai.com](mailto:hello@cutlineai.com).
 
 ---
 
@@ -1080,7 +1080,7 @@ To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hell
 
 Source: https://cutlineai.com/guides/after-effects-with-claude.html
 
-The most direct way to use Claude in After Effects today is Cutline, a plugin that connects the Claude desktop app to After Effects on a Mac. You type a request such as "stagger the selected layers by 5 frames" or "fade the title in over the first 10 frames", and Cutline makes the change in the comp you have open, then tells you what changed. As of October 2026 Cutline is available for Mac with a 7-day free trial, and it works with Premiere Pro too.
+The most direct way to use Claude in After Effects today is Cutline, a plugin that connects the Claude desktop app to After Effects on a Mac. You type a request such as "stagger the selected layers by 5 frames" or "fade the title in over the first 10 frames", and Cutline makes the change in the comp you have open, then tells you what changed. As of December 2026, Cutline is available for Mac with a 7-day free trial, and it works with Premiere Pro too.
 
 Cutline is independent software. It isn't made by Adobe or Anthropic.
 
@@ -1185,7 +1185,7 @@ Yes. Each Cutline change is one undo step in After Effects, so a single Cmd+Z ta
 
 ### Does it work with ChatGPT?
 
-Not yet. As of October 2026 Cutline works with the Claude desktop app only. ChatGPT support is coming soon.
+Not yet. As of December 2026 Cutline works with the Claude desktop app only. ChatGPT support is coming soon.
 
 ### Is my footage uploaded?
 
@@ -1205,7 +1205,96 @@ The current version of After Effects from Creative Cloud, on a Mac. Cutline is t
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
 
-To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+You can [try Cutline free for 7 days](https://cutlineai.gumroad.com/l/cutline). Questions: [hello@cutlineai.com](mailto:hello@cutlineai.com).
+
+---
+
+# Adobe MCP for Premiere Pro and After Effects: what's out and what works today
+
+Source: https://cutlineai.com/guides/adobe-mcp-premiere-pro-after-effects.html
+
+You can't install Adobe's local MCP link for Premiere Pro and After Effects yet. Adobe previewed it on 10 November 2026 and says a private beta will open in early 2027. Until then, letting Claude edit the project you have open takes a plugin from someone else. We make one of those, Cutline, so read this knowing that.
+
+MCP, the Model Context Protocol, is the standard that lets an AI app such as Claude use other software. [What MCP means for video editors](/guides/mcp-for-video-editors.html) explains it in plain words.
+
+## What Adobe has confirmed
+
+Adobe announced it at its MAX conference, in [a press release](https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools) and [a blog post](https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control).
+
+- It covers Photoshop, Illustrator, Premiere and After Effects.
+- It runs on your own computer and works in your native project files.
+- Layers, vectors, bins and sequences stay editable, and you can step in by hand at any point.
+- The private beta is due in early 2027.
+
+## What Adobe hasn't said
+
+As of 15 December 2026, neither of those pages says:
+
+- who will get into the private beta
+- which AI apps it will work with (they say "third-party agent" and don't name Claude or ChatGPT)
+- what it will cost, or which Creative Cloud plan you'll need
+- which Premiere Pro or After Effects edits it can make
+- how undo will work
+
+If a page tells you any of those things, check where it got them.
+
+## Three Adobe things that are easy to mix up
+
+| Name | What it is | Where things stand |
+| --- | --- | --- |
+| Local MCP link | Lets an outside AI app work in your Premiere Pro and After Effects files | Previewed. Private beta in early 2027 |
+| Adobe's connector in Claude | Use Adobe tools from a Claude chat. Adobe's own video example is uploading a clip and resizing it for social | Out since April 2026 |
+| AI Assistant | Adobe's own assistant, inside its apps, including Premiere and After Effects | Beta |
+
+The middle one causes the most confusion. Adobe's [launch post](https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector) for the connector doesn't mention editing the project you have open in Premiere Pro, and doesn't mention After Effects at all.
+
+## What works today
+
+Cutline connects the Claude desktop app to the Premiere Pro or After Effects project you have open on your Mac. You type the edit, it happens on your timeline, and Claude tells you what changed.
+
+For example, this takes every long pause out of an interview:
+
+`Remove every pause longer than 0.4 seconds on A1 in this sequence and close the gaps.`
+
+The cuts are ordinary cuts you can change by hand. One undo takes the whole change back, and Cutline copies your sequence before a big batch of edits.
+
+It has limits too. It's Mac only. It works with the Claude desktop app and needs a paid Claude plan. It costs $14 a month or $120 a year after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
+
+[How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers the setup and the full list of limits.
+
+## Should you wait for Adobe's?
+
+**Wait if** you're curious but have no job for it yet. Nothing you do now will be harder next year, and Adobe's version may suit you better.
+
+**Don't wait if** you lose hours every week to pauses, gaps, audio levels or versions. A private beta early in the year doesn't tell you when everyone gets it, and Adobe hasn't given a date for that.
+
+Either way, the edits you make today are safe. They're normal clips, cuts and keyframes in your own project, and they stay there whichever tool you use next.
+
+## Questions people ask
+
+### Is there an official Adobe MCP server for Premiere Pro?
+
+Not one you can install as of 15 December 2026. Adobe has previewed a local MCP link for Premiere Pro, After Effects, Photoshop and Illustrator, with a private beta due in early 2027.
+
+### Will Adobe's MCP link work with Claude?
+
+Adobe hasn't named the AI apps it will support. Its announcement says "third-party agent".
+
+### Can Claude edit my open Premiere Pro project now?
+
+Yes, with a plugin that connects the two. Cutline does this on a Mac, through the Claude desktop app.
+
+### Will Cutline still work when Adobe's version arrives?
+
+Cutline doesn't depend on it, and the two do a similar job. If Adobe's turns out to be the better choice for some work, this page will say so.
+
+## Related guides
+
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+- [How to use Claude in After Effects](/guides/after-effects-with-claude.html)
+- [What MCP means for video editors](/guides/mcp-for-video-editors.html)
+
+We'll update this page when Adobe opens the beta. If something here is wrong, tell us at [hello@cutlineai.com](mailto:hello@cutlineai.com).
 
 ---
 
@@ -1276,7 +1365,7 @@ Cutline answers the checklist above like this.
 - Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
 
-Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app on a paid Claude plan. As of October 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
+Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app on a paid Claude plan. As of December 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
 
 ## Questions people ask
 
@@ -1302,7 +1391,7 @@ That depends on the MCP server you install. Cutline keeps your media on your Mac
 
 ### Does MCP work with ChatGPT?
 
-MCP is an open standard that several AI apps support. As of October 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
+MCP is an open standard that several AI apps support. As of December 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
 
 ## Related guides
 
@@ -1413,7 +1502,7 @@ No. Cutline keeps your media on your Mac. Your AI provider receives what you typ
 - [How to use Claude in After Effects](/guides/after-effects-with-claude.html)
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 
-To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+You can [try Cutline free for 7 days](https://cutlineai.gumroad.com/l/cutline). Questions: [hello@cutlineai.com](mailto:hello@cutlineai.com).
 
 ---
 

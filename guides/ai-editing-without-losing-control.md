@@ -99,4 +99,4 @@ No. Cutline keeps your media on your Mac. Your AI provider receives what you typ
 - [How to use Claude in After Effects](/guides/after-effects-with-claude.html)
 - [What MCP means for video editors](/guides/mcp-for-video-editors.html)
 
-To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+You can [try Cutline free for 7 days](https://cutlineai.gumroad.com/l/cutline). Questions: [hello@cutlineai.com](mailto:hello@cutlineai.com).

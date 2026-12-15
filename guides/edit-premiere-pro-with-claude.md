@@ -2,7 +2,7 @@
 
 Use Cutline to edit your open Premiere Pro timeline by typing plain English into the Claude desktop app. Setup, example requests and limits.
 
-The most direct way to edit in Premiere Pro with Claude today is Cutline, a plugin that connects the Claude desktop app to Premiere Pro on a Mac. You type a request in plain English, such as "cut out 1:20 to 1:45 and close the gap", and Cutline makes that edit in the project you have open, reads the timeline back and tells you what changed. As of October 2026, Cutline is available for Mac with a 7-day free trial, and it also works with After Effects.
+The most direct way to edit in Premiere Pro with Claude today is Cutline, a plugin that connects the Claude desktop app to Premiere Pro on a Mac. You type a request in plain English, such as "cut out 1:20 to 1:45 and close the gap", and Cutline makes that edit in the project you have open, reads the timeline back and tells you what changed. As of December 2026, Cutline is available for Mac with a 7-day free trial, and it also works with After Effects.
 
 Cutline is independent software. It isn't made by Adobe or Anthropic.
 
@@ -130,7 +130,7 @@ No. You double-click an installer, restart Premiere Pro and open the panel from 
 
 ### Does it work with ChatGPT?
 
-Not yet. As of October 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
+Not yet. As of December 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
 
 ### Is my footage uploaded?
 
@@ -159,4 +159,4 @@ No. Cutline does the clicking: cuts, ripples, markers, keyframes and exports. Yo
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
 - Related recipe: [Remove the pauses from a talking head in Premiere Pro with Claude](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
 
-To try Cutline before the public launch, email [hello@cutlineai.com](mailto:hello@cutlineai.com).
+You can [try Cutline free for 7 days](https://cutlineai.gumroad.com/l/cutline). Questions: [hello@cutlineai.com](mailto:hello@cutlineai.com).

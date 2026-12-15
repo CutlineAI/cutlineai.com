@@ -13,6 +13,7 @@
 
 - [How to edit in Premiere Pro with Claude](https://cutlineai.com/guides/edit-premiere-pro-with-claude.md): Use Cutline to edit your open Premiere Pro timeline by typing plain English into the Claude desktop app. Setup, example requests and limits.
 - [How to use Claude in After Effects](https://cutlineai.com/guides/after-effects-with-claude.md): Use Cutline to change layers, keyframes, text and render settings in your open After Effects comp by typing requests into the Claude desktop app.
+- [Adobe MCP for Premiere Pro and After Effects: what's out and what works today](https://cutlineai.com/guides/adobe-mcp-premiere-pro-after-effects.md): Adobe has previewed a local MCP link for Premiere Pro and After Effects, with a private beta due in early 2027. Here's what Adobe has confirmed, what it hasn't, and what you can use now.
 - [What MCP means for video editors](https://cutlineai.com/guides/mcp-for-video-editors.md): A plain guide to the Model Context Protocol, how it lets Claude work inside Premiere Pro and After Effects, and what to look for in an editing tool.
 - [AI editing without losing control](https://cutlineai.com/guides/ai-editing-without-losing-control.md): How to use AI in Premiere Pro and After Effects while you keep the creative decisions: practical habits, and how Cutline is built for them.
 
