@@ -29,6 +29,8 @@ These are real requests you can type into Claude. Copy one, change the times, tr
 - `Are there any black holes where every video track is empty?`
 - `Find the silences on A1 and A2 and remove them.`
 - `Find pauses longer than a second on A1 and just mark them for now.`
+- `Check every cut on A1 for clipped words and mark the ones I should listen to.`
+- `Show me a contact sheet of this sequence.`
 
 ### Switching and moving
 

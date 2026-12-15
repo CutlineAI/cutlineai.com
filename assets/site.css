@@ -177,7 +177,12 @@ body{padding-bottom:34px}
 .edl-page h2,.try-sec h2{margin-bottom:12px}
 .cmt-in{display:flex;align-items:center;gap:14px}
 .thumb{flex:none;width:72px;height:40px;background:#161618;border:1px solid var(--line);border-radius:2px;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
-.edl td.shot{width:84px;padding-right:14px}
+.edl tr.soon{border:0}
+.edl td.shot.ico{display:table-cell;vertical-align:top}
+.edl td.shot{position:static;width:84px;height:auto;padding-right:14px}
+.edl tr:has(td.shot) td:nth-child(3){width:64px;color:var(--grey);font-weight:400;white-space:nowrap}
+.edl tr:has(td.shot) td:nth-child(4){width:36%;color:var(--white);font-weight:500}
+.edl tr.soon:has(td.shot) td:nth-child(n){color:#77777c}
 .edl td.shot .art{width:72px;height:40px;background:#161618;border:1px solid var(--line);border-radius:2px}
 .edl td.shot.ico{color:var(--soft)}
 .edl td.shot.ico .ico{width:72px;height:40px;padding:9px 0;background:#161618;border:1px solid var(--line);border-radius:2px;box-sizing:border-box}

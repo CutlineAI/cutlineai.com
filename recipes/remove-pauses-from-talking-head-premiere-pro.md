@@ -48,6 +48,7 @@ The cuts are normal, editable cuts in your timeline. One undo takes the whole ch
 
 ## Related
 
+- [Check every cut for clipped words](/recipes/check-cuts-for-clipped-words-premiere-pro.html)
 - [Cut the pauses, punch in and make a vertical, all in one message](/recipes/cut-pauses-and-make-vertical-premiere-pro.html)
 - [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
 - [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
