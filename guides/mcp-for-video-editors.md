@@ -60,7 +60,7 @@ Cutline answers the checklist above like this.
 
 - It's an MCP server installed as a Claude desktop extension, with more than 160 tools across Premiere Pro and After Effects.
 - A panel docks inside each Adobe app. It shows the connection status, idea tiles, the open sequence or comp, the playhead timecode and an **Undo last change** button. You open it from **Window > Extensions > Cutline**.
-- The panel talks to Premiere Pro and After Effects through Adobe's own scripting, ExtendScript and UXP, over a local connection on your Mac. Your footage never leaves the computer.
+- The panel talks to Premiere Pro and After Effects through Adobe's own scripting, ExtendScript and UXP, over a local connection on your Mac. Your media files stay there.
 - What you type, plus the clip names, times and frames Cutline reports, goes to your AI provider under that provider's terms.
 - Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
@@ -83,7 +83,7 @@ No. With a desktop extension, you double-click an installer and the Claude app h
 
 ### Is MCP safe to use with client projects?
 
-It depends on the server you install. Choose one that keeps media on your computer, reports every change, offers a full undo and never saves without asking, and only install servers from sources you trust.
+It depends on the server you install. Choose one that keeps media on your computer, reports every change, offers a full undo and never saves without asking, and only install servers from sources you trust. If the job is under an NDA, read [Can I use AI on client footage under an NDA?](/guides/ai-client-footage-nda.html) first.
 
 ### Does MCP upload my footage?
 

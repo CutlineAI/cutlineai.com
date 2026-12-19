@@ -19,6 +19,7 @@
 - [Claude usage limits for video editors: what uses them up, and how to make them last](https://cutlineai.com/guides/claude-usage-limits-video-editing.md): Claude's paid plans have a five-hour limit and a weekly one. Here's what video editing spends them on, with numbers we measured, and how to get more editing out of the plan you have.
 - [What MCP means for video editors](https://cutlineai.com/guides/mcp-for-video-editors.md): A plain guide to the Model Context Protocol, how it lets Claude work inside Premiere Pro and After Effects, and what to look for in an editing tool.
 - [AI editing without losing control](https://cutlineai.com/guides/ai-editing-without-losing-control.md): How to use AI in Premiere Pro and After Effects while you keep the creative decisions: practical habits, and how Cutline is built for them.
+- [Can I use AI on client footage under an NDA? What to check, and what to ask the client](https://cutlineai.com/guides/ai-client-footage-nda.md): Often yes, if the client agrees and you know what the tool sends. Here's how to find out, what Claude and Adobe say they keep, what Cutline sends, and a message you can copy to your client.
 
 ## Recipes
 

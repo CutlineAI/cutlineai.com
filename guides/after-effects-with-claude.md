@@ -89,7 +89,7 @@ For more on working this way, see [AI editing without losing control](/guides/ai
 
 ## Is my project private?
 
-Cutline talks to After Effects over a local connection on your Mac, and your footage never leaves the computer. What you type, plus the layer names, times and any frames Cutline reports back, goes to your AI provider under that provider's terms.
+Cutline talks to After Effects over a local connection on your Mac, and your media files stay there. What you type, plus the layer names, times and any frames Cutline reports back, goes to your AI provider under that provider's terms.
 
 ## Questions people ask
 

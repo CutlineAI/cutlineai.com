@@ -27,7 +27,7 @@ A typical request goes like this.
 3. It makes the change in Premiere Pro.
 4. It reads the timeline back and reports what changed, such as the sequence length before and after, and any track that might now be out of sync.
 
-The connection between Claude and Premiere Pro is a local one on your Mac. Your footage never leaves the computer.
+The connection between Claude and Premiere Pro is a local one on your Mac. Your media files stay there. Claude is sent names, times and, when it needs to see a shot, still frames.
 
 ## What you need
 
