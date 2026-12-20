@@ -127,14 +127,14 @@ const WAVE=[0.01, 0.01, 0.01, 0.0, 0.01, 0.01, 0.01, 0.01, 0.03, 0.03, 0.02, 0.0
     addEventListener("scroll", queue, { passive: true }); addEventListener("resize", queue); update();
   }
 
-  /* ---------- the update notice: counts down to the release, then says it is out ---------- */
+  /* ---------- the update notice: counts down to the release. Says it is out only once golive.py adds data-out="1" ---------- */
   const soon = $("soon"), soonT = $("soon-t");
   if (soon && soonT) {
     const at = Date.parse(soon.dataset.at), two = (n) => String(n).padStart(2, "0");
     let timer = 0;
     const tick = () => {
       const left = Math.floor((at - Date.now()) / 1000);
-      if (!(left > 0)) { soonT.textContent = "is out now"; clearInterval(timer); return; }
+      if (!(left > 0)) { soonT.textContent = soon.dataset.out === "1" ? "is out now" : "arrives very soon"; clearInterval(timer); return; }
       const d = Math.floor(left / 86400), h = Math.floor(left % 86400 / 3600), m = Math.floor(left % 3600 / 60), sec = left % 60;
       soonT.textContent = "arrives in " + (d ? d + (d === 1 ? " day " : " days ") : "") + two(h) + "h " + two(m) + "m " + two(sec) + "s";
     };
