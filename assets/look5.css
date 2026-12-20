@@ -1,0 +1,75 @@
+/* Look 5 for every page except the home page: loads after site.css. Same type, colours and corners as the home page. */
+:root{--panel:#141417;--line:rgba(255,255,255,.09);--white:#F5F5F7;--grey:#8E9097;--soft:#B4B6BC;--marker:#FF3B40;
+  --body:-apple-system,BlinkMacSystemFont,"SF Pro Display","Barlow","Helvetica Neue",sans-serif;--step-1:15px;--step0:17px}
+body{padding-bottom:0;-webkit-font-smoothing:antialiased;line-height:1.55}
+:focus-visible{outline-color:#fff;border-radius:6px}
+a:hover{text-decoration-color:currentColor}
+h1,h2,h3,h4,th,.bin a{font-family:var(--body);letter-spacing:-.022em;line-height:1.1}
+h2{font-size:clamp(32px,4.4vw,56px);letter-spacing:-.032em;line-height:1.02}
+.top{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.6);-webkit-backdrop-filter:saturate(160%) blur(24px);backdrop-filter:saturate(160%) blur(24px)}
+.top .wrap{max-width:1448px;min-height:52px;padding:0 24px;gap:30px;flex-wrap:nowrap}
+.brand{gap:10px}.brand .mark,.brand.small .mark{width:34px;height:19px}
+.brand span,.brand.small span{font:800 24px/1 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.005em}
+.top nav{gap:30px;align-items:center;flex-wrap:nowrap;font-size:14px;font-weight:400}
+.top nav a{color:rgba(255,255,255,.82);padding:8px 0;white-space:nowrap}
+.top nav a:last-child{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:999px;background:var(--white);color:#000;font-weight:500}
+.top nav a:last-child:hover{background:#fff}
+/* page titles: big plain words */
+.title-strap{padding-block:clamp(64px,9vw,128px) 0}
+.tstrap,.tstrap-top{display:block}
+.tstrap h1{background:none;color:var(--white);padding:0;font-family:var(--body);font-weight:700;text-transform:none;font-size:clamp(40px,6.4vw,92px);letter-spacing:-.04em;line-height:1;max-width:13em}
+.tstrap .strap-bars{display:none}
+.tstrap .strap-res{background:none;padding:0;margin-top:24px;font-size:clamp(18px,1.6vw,23px);font-weight:400;line-height:1.42;color:var(--grey);max-width:34em;text-wrap:pretty}
+/* guides and help */
+.side a{border-left-width:1px}
+article h2{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.026em;margin:56px 0 14px}
+article h3{font-size:21px}
+article code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.88em;font-weight:500;border-radius:6px;background:#1D1D20}
+th{font-size:14px;font-weight:600;letter-spacing:0}
+.bin a{font-weight:600;font-size:21px;line-height:1.25}
+.bin td,.edl td{border-bottom-color:var(--line)}
+.bin td{padding-block:22px}
+/* request cards: the plugin's own pictures */
+.tiles-h{color:var(--white);font-size:17px;font-weight:600;margin:40px 0 16px}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:26px 16px}
+.tile{background:none;border:0;border-radius:0;overflow:visible}
+.tile-art{border-radius:14px;overflow:hidden;background:#000;aspect-ratio:auto;transition:transform .25s cubic-bezier(.22,.7,.2,1)}
+.tile-art img{width:100%;height:auto}
+.tile:hover .tile-art{transform:scale(1.025)}
+.tile-art i{display:none}
+.tile-title{padding:12px 2px 2px;font-weight:600}
+.tile-say{padding:0 2px;font-size:14px}
+.thumb{width:78px;height:auto;border:0;border-radius:8px;background:#000}
+.thumb img{width:100%;height:auto}
+.ico-thumb{height:44px;background:#141417}
+.edl th{font-size:13px;color:var(--grey);letter-spacing:0}
+.edl .cmt td{font-size:15px;padding-top:34px}
+.edl tr.soon td,.edl tr.soon td:nth-child(3){color:var(--grey)}
+/* copy blocks and buttons */
+.copyblock{border-radius:14px;overflow:hidden;background:#0B0B0D}
+.copyblock-label{font-family:var(--body);font-weight:600;font-size:13px;text-transform:none;letter-spacing:0}
+.copybtn,.strap,.btn,.plan .strap{font-family:var(--body);font-weight:500;text-transform:none;letter-spacing:0;font-size:17px}
+.copybtn{padding:14px}
+.strap{border:0;border-radius:999px;padding:15px 26px}
+.recipe-trial{border-radius:18px;overflow:hidden}
+.frame,.soon{border-radius:14px}
+.sub span{background:none;padding:0}
+.offline .sub span:first-child{font-size:clamp(40px,7vw,92px);font-weight:700;letter-spacing:-.04em;line-height:1}
+/* footer */
+.foot{border-top:0;margin-top:96px;padding:56px 0 48px;color:var(--grey);font-size:14px}
+.foot .wrap{max-width:1328px;padding-inline:24px}
+.cols{grid-template-columns:1.6fr repeat(4,1fr);gap:32px}
+.cols h4{font-size:13px;font-weight:600;letter-spacing:0;margin-bottom:14px}
+.cols a:not(.brand),.cols span{color:var(--grey);padding:5px 0}
+.cols .brand span{padding:0}
+.tm{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);max-width:900px;font-size:13px;line-height:1.55}
+@media (max-width:860px){
+  .top{position:sticky}
+  .top .wrap{padding-inline:20px}
+  .top nav{gap:18px}.top nav a{padding:11px 0}
+  .cols{grid-template-columns:1fr 1fr}.cols>div:first-child{grid-column:1/-1}
+  .tiles{grid-template-columns:1fr 1fr;gap:22px 12px}
+  .tile-art{border-radius:11px}
+  .bin td:first-child{padding-top:20px}.bin td:last-child{padding-bottom:20px}
+}
+@media (max-width:640px){.top nav a:not(:last-child){display:none}}
