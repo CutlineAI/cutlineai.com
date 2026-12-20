@@ -1,0 +1,162 @@
+/* Free tools: the timecode calculator. Loaded only by the tools pages. Uses the site's variables so it follows look 2 and look 5. */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tool{display:grid;gap:22px;margin-bottom:8px}
+.tool-help{color:var(--soft);margin:0}
+.tool-card{border:1px solid var(--line);background:#0B0B0C;padding:20px 20px 22px}
+.tool-card h2{margin:0 0 16px!important;font-size:var(--step2)}
+.tool label:not(.vh){display:block;font-weight:600;font-size:var(--step-1);color:var(--soft);margin-bottom:6px}
+.tool input,.tool select{width:100%;min-height:46px;background:#000;color:var(--white);border:1px solid #4A4A50;border-radius:2px;padding:8px 12px;font:inherit;font-size:var(--step0);font-variant-numeric:tabular-nums;color-scheme:dark}
+.tool input::placeholder{color:#6F6F75}
+.tool input[aria-invalid="true"]{border-color:var(--white);box-shadow:inset 3px 0 0 var(--marker)}
+.tool-field{margin-bottom:14px;max-width:340px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:0 16px;align-items:start}
+.tool-grid .tool-field{max-width:none}
+.tc-head{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;font-size:var(--step-1);font-weight:600;color:var(--grey);margin-bottom:6px}
+.tc-rows{display:grid;gap:10px}
+.tc-row{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:6px 10px;align-items:center}
+.tc-row .tc-err{grid-column:2/-1}
+.tc-op{text-align:center}
+.tool-btn{font:inherit;font-weight:600;font-size:var(--step-1);min-height:44px;padding:8px 16px;border:1px solid #4A4A50;border-radius:2px;background:transparent;color:var(--white);cursor:pointer}
+.tool-btn:hover{border-color:var(--white)}
+.tool-btn.quiet{color:var(--soft);border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+.tool-btn.main{background:var(--white);color:#000;border-color:var(--white);font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:20px;padding-top:11px}
+.tool-btn.main:hover{background:var(--soft)}
+.tool-btn:disabled{opacity:.4;cursor:default}
+.tool-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tc-err{color:var(--white);font-size:var(--step-1);border-left:3px solid var(--marker);padding:2px 0 2px 10px;margin:0}
+.tc-out,.tc-conv{margin-top:20px}
+.tc-wait,.tc-note{color:var(--grey);font-size:var(--step-1);margin:0}
+.tc-res{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:0;padding-top:16px;border-top:1px solid var(--line)}
+.tc-res-main{grid-column:1/-1}
+.tc-res dt{font-size:var(--step-1);color:var(--grey);font-weight:500}
+.tc-res dd{margin:0;font-size:var(--step1);font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.tc-res dd.tc-big{font-family:var(--display);font-weight:800;font-size:clamp(40px,8vw,64px);line-height:1;letter-spacing:.01em}
+.tc-two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px}
+.tc-way h3{margin:0 0 6px}
+.tc-way>p{color:var(--soft);font-size:var(--step-1);margin:0 0 14px;min-height:4.4em}
+.tc-way .tool-btn{margin-top:14px}
+.tool-from{margin-top:48px;color:var(--grey);font-size:var(--step-1)}
+.tool-from a{color:var(--soft)}
+@media (max-width:860px){
+  .tool-grid{grid-template-columns:minmax(0,1fr)}
+  .tc-two{grid-template-columns:minmax(0,1fr)}
+  .tc-way>p{min-height:0}
+}
+@media (max-width:520px){
+  .tool-card{padding:16px 14px 18px}
+  .tc-head{grid-template-columns:72px minmax(0,1fr)}
+  .tc-row{grid-template-columns:72px minmax(0,1fr)}
+  .tc-row .tc-rm{grid-column:2;justify-self:start;min-height:36px;padding:2px 0}
+  .tc-res{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Free tools: paper edit template */
+.tool textarea{width:100%;background:#000;color:var(--white);border:1px solid #4A4A50;border-radius:2px;padding:8px 12px;font:inherit;font-size:var(--step0);line-height:1.4;resize:vertical;color-scheme:dark}
+.tool textarea::placeholder{color:#6F6F75}
+.pe-rows{list-style:none;padding:0!important;margin:0 0 14px!important;display:grid;gap:14px}
+.pe-row{border:1px solid var(--line);border-left:4px solid var(--grey);padding:12px 14px 12px;display:grid;gap:10px;background:#000}
+.pe-row+.pe-row{margin-top:0!important}
+.pe-row[data-mark="keep"]{border-left-color:var(--white)}
+.pe-row[data-mark="cut"]{border-left-color:var(--marker);opacity:.72}
+.pe-row.dragging{opacity:.4}
+.pe-head{display:flex;align-items:center;gap:12px;font-size:var(--step-1);color:var(--grey)}
+.pe-grip{cursor:grab;letter-spacing:-2px;font-size:20px;line-height:1;color:var(--soft);padding:6px 4px;user-select:none}
+.pe-num b{color:var(--white)}
+.pe-dur{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--soft)}
+.pe-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr) minmax(0,.9fr);gap:10px}
+.pe-fields input,.pe-fields select{min-width:0}
+.pe-row .tc-err{margin:0}
+.pe-tools{display:flex;flex-wrap:wrap;gap:8px}
+.pe-tools .tool-btn{min-height:40px;padding:6px 12px}
+.pe-paste{margin-top:18px}
+.pe-paste summary{cursor:pointer;color:var(--soft);font-size:var(--step-1);min-height:32px}
+.pe-paste .tool-field{margin-top:12px;max-width:none}
+#pe-status{margin-top:14px;min-height:1.5em}
+@media (max-width:640px){.pe-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+/* Free tools: After Effects expressions */
+.ex-intro{color:var(--soft);margin:0 0 6px;font-size:var(--step-1)}
+.ex{padding:18px 0 4px;border-top:1px solid var(--line);margin-top:16px}
+.tool-card .ex:first-of-type{margin-top:10px}
+.ex h3{margin:0 0 4px!important;font-size:var(--step1)}
+.ex p{margin:0 0 8px;color:var(--soft);font-size:var(--step-1)}
+.ex .ex-on b{color:var(--white);font-weight:600}
+.ex-code{margin:6px 0 12px;padding:12px 14px;background:#000;border:1px solid #4A4A50;overflow-x:auto;white-space:pre;tab-size:2;font-size:15px;line-height:1.5;-webkit-overflow-scrolling:touch}
+.ex-code code{background:none;padding:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:400;color:var(--white)}
+.ex .tool-btn{font-size:17px;padding:8px 18px}
+
+/* Free tools: final check list */
+.ck-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px}
+.ck-count{margin:0;color:var(--white);font-weight:600}
+.ck-bar .tool-actions{margin-top:0}
+.ck-list{list-style:none;padding:0!important;margin:0!important;display:grid;gap:2px}
+.ck-list li+li{margin-top:0!important}
+.ck-list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;padding:8px 0;border-top:1px solid var(--line)}
+.ck-list li:first-child{border-top:0}
+.tool .ck-list input[type=checkbox]{width:24px;height:24px;min-height:0;margin:2px 0 0;padding:0;accent-color:#fff;cursor:pointer}
+.tool .ck-list label{display:block;margin:0;font-weight:400;font-size:var(--step0);color:var(--white);cursor:pointer}
+.ck-list input:checked+label{color:var(--grey);text-decoration:line-through;text-decoration-thickness:1px}
+
+/* Printing: black on white, and only the tool when a page marks itself printable. */
+@media print{
+  :root{--black:#fff;--white:#000;--soft:#000;--grey:#333;--line:#999;--marker:#000;color-scheme:light}
+  html,body{background:#fff!important;color:#000!important}
+  *{background:transparent!important;color:#000!important;box-shadow:none!important;text-shadow:none!important}
+  header.top,footer.foot,.seq,nav.side,.tool-actions,.tool-from,.strap-bars,.strap-res,.ck-bar .tool-actions{display:none!important}
+  .docgrid{display:block}
+  article{max-width:none}
+  article:has(.tool-printable)>:not(.tool){display:none!important}
+  .title-strap{padding:0 0 8px}
+  .strap-cmd{font-size:26px!important;line-height:1.2;text-transform:none;color:#000!important}
+  .tool-card{border:0;padding:0;margin:0 0 10px;break-inside:avoid}
+  .tool-card h2{font-size:17px!important;margin:8px 0 4px!important}
+  .tool-help{font-size:12px}
+  .ck-list li{padding:3px 0;border-color:#bbb;grid-template-columns:20px minmax(0,1fr);gap:8px}
+  .tool .ck-list input[type=checkbox]{width:16px;height:16px;accent-color:#000}
+  .tool .ck-list label{font-size:13px;line-height:1.35;text-decoration:none!important}
+  .tool input,.tool select,.tool textarea{color-scheme:light}
+  .tool .ck-list input[type=checkbox]{appearance:auto}
+  .ex,.pe-row{break-inside:avoid}
+  .ex-code{border-color:#999;white-space:pre-wrap}
+}
+
+/* Stop wide code blocks from stretching the page. */
+.tool{grid-template-columns:minmax(0,1fr)}
+.tool-card,.ex{min-width:0}
+
+/* site.css gives the last section on a page a deep bottom padding. A card inside a tool shouldn't get it. */
+.tool section.tool-card{padding-bottom:22px}
+@media (max-width:520px){.tool section.tool-card{padding-bottom:18px}}
+
+/* Free tools: SRT checker */
+.srt-drop{border:1px dashed #6F6F75;padding:26px 20px;text-align:center;background:#000}
+.srt-drop.over{border-color:var(--white);border-style:solid}
+.srt-drop-text{margin:0 0 4px;color:var(--soft);font-size:var(--step0)}
+.srt-drop .tool-actions{justify-content:center}
+.srt-results{display:grid;gap:22px}
+.srt-results:empty{display:none}
+.srt-res h2{overflow-wrap:anywhere}
+.srt-ok,.srt-bad{margin:0 0 14px;font-size:var(--step0)}
+.srt-bad{border-left:3px solid var(--marker);padding-left:10px}
+.srt-sev{margin:22px 0 8px!important;font-size:var(--step1);padding-top:14px;border-top:1px solid var(--line)}
+.srt-g{padding:10px 0 12px 12px;border-left:3px solid var(--grey);margin:0 0 10px}
+.srt-g[data-sev="refuse"],.srt-g[data-sev="short"]{border-left-color:var(--marker)}
+.srt-g h4{margin:0 0 4px;font-size:var(--step0);font-weight:600}
+.srt-g p{margin:0 0 6px;color:var(--soft);font-size:var(--step-1)}
+.srt-g ul,.srt-changes{list-style:none;padding:0!important;margin:0!important;display:grid;gap:2px;font-size:var(--step-1)}
+.srt-g li+li,.srt-changes li+li{margin-top:0!important}
+.srt-at{font-variant-numeric:tabular-nums;font-weight:600}
+.srt-detail,.srt-count,.srt-more{color:var(--grey)}
+.srt-fix{margin-top:18px;padding-top:6px;border-top:1px solid var(--line)}
+.srt-fix h3{margin:14px 0 8px!important;font-size:var(--step1)}
+.srt-changes li{padding-left:12px;border-left:3px solid var(--white)}
+
+/* Free tools: project folder template */
+.pf-rows{list-style:none;padding:0!important;margin:0 0 14px!important;display:grid;gap:8px}
+.pf-row+.pf-row{margin-top:0!important}
+.pf-row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding-left:calc(var(--lvl,0) * 28px)}
+.pf-row input{flex:1 1 200px;min-width:0;width:auto}
+.pf-btns{display:flex;flex-wrap:wrap;gap:6px}
+.pf-btns .tool-btn{min-height:44px;padding:4px 12px;font-size:15px}
+.pf-tree{margin:0 0 6px;padding:12px 14px;background:#000;border:1px solid #4A4A50;overflow-x:auto;white-space:pre;font-size:15px;line-height:1.5;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--white)}
+@media (max-width:520px){.pf-row{padding-left:calc(var(--lvl,0) * 14px)}}
