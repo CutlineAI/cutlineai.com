@@ -101,7 +101,7 @@ Automatically, in the background. Updates are signed, so only genuine Cutline up
 
 ### What if Adobe changes its plugin system?
 
-Cutline's panel uses Adobe's CEP extension system. Adobe is gradually moving its apps to a newer system called UXP. The Colour add-on already uses UXP.
+Cutline's panel uses Adobe's CEP extension system. Adobe plans to turn CEP off by default in December 2028, when you can still turn it back on, and to leave it out of new versions from December 2029. The newer system is called UXP, and Cutline's panel has to move to it before then. [The dates, and how to check your other plugins](/guides/cep-to-uxp-premiere-pro-after-effects.html). The Colour add-on already uses UXP.
 
 ## Help
 
