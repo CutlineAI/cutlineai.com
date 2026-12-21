@@ -19,7 +19,7 @@ Cutline is independent. It isn't made by Adobe or Anthropic. It works with Premi
 
 ### What are add-ons?
 
-Extra tools you switch on in the panel's **Add-ons** tab. They're off until you add them.
+Extra tools you switch on in the panel's **Add-ons** page. They're off until you add them.
 
 - **Context** reads your briefs and house rules before it edits.
 - **Colour** measures, matches and grades the way a colourist does, in Premiere Pro. Coming soon.
@@ -92,6 +92,28 @@ Not really. Claude runs online, so it needs the internet, and so do Cutline's up
 ### What happens to my projects if I stop using Cutline?
 
 Nothing. Everything Cutline did is ordinary Premiere Pro and After Effects edits, so your projects open and work as before.
+
+## Podcast Cut
+
+### What happened to Auto Cut?
+
+It has a new name: Podcast Cut. It's the same tool.
+
+### What does Podcast Cut do?
+
+It takes the silences out of every mic and switches cameras to whoever is talking. It's made for interviews and podcasts.
+
+### Who gets Podcast Cut?
+
+People who were members or on a free trial before Cutline 1.2 came out on 21 December 2026, and everyone with the Founding Edition. If your free trial ends without becoming a membership, Podcast Cut ends with it.
+
+### Is the "first 100 members" offer still on?
+
+No, that offer has ended.
+
+### How do I switch it on?
+
+Cutline updates itself within about 6 hours, or when you restart the Claude app. Then close and reopen the Cutline panel and open Add-ons from the menu at the top right.
 
 ## Updates and the future
 

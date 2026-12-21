@@ -5,7 +5,7 @@ Find your symptom and try the fix, from a panel that won't connect to an edit in
 
 Find your symptom and try the fix. None of these need Terminal or editing settings files.
 
-If you're still stuck, email [hello@cutlineai.com](mailto:hello@cutlineai.com) with your Mac's macOS version, your Premiere Pro or After Effects version, what you typed and what happened. A screenshot of the panel's **Settings** tab (the last button at the top right) helps a lot.
+If you're still stuck, email [hello@cutlineai.com](mailto:hello@cutlineai.com) with your Mac's macOS version, your Premiere Pro or After Effects version, what you typed and what happened. A screenshot of the panel's **Settings** page (the last button at the top right) helps a lot.
 
 ## The panel
 
@@ -136,5 +136,5 @@ Start a new conversation in Claude.
 
 ## Still stuck?
 
-1. In the panel's **Settings** tab, under Troubleshooting, click the button that opens Cutline's folder. The log file there records what Cutline did. Attach it to your email if we ask for it.
+1. In the panel's **Settings** page, under Troubleshooting, click the button that opens Cutline's folder. The log file there records what Cutline did. Attach it to your email if we ask for it.
 2. Email [hello@cutlineai.com](mailto:hello@cutlineai.com).

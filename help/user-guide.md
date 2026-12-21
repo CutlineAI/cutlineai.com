@@ -192,7 +192,7 @@ To switch one off, click **Remove** in the same place.
 
 Briefs, handbooks, scripts and notes that Cutline reads before it edits.
 
-- Open the **Context** tab. Drop in a file or click to choose one: PDF, Word (.docx), RTF, HTML, text, Markdown, CSV, subtitle files (.srt, .vtt) or reference images (PNG, JPEG, GIF, WebP).
+- Open the **Context** page. Drop in a file or click to choose one: PDF, Word (.docx), RTF, HTML, text, Markdown, CSV, subtitle files (.srt, .vtt) or reference images (PNG, JPEG, GIF, WebP).
 - You can also write a note, or paste a YouTube link to keep a video's details and transcript as a reference.
 - Choose who each item is for. **This project** means the project you have open, so save the project first. **All projects** means everything from now on. **Next request only** is read once, then moved to Used, and **Use again** brings it back.
 - Cutline reads your items before it edits and tells you which ones it's following. Each item has a button that shows exactly what Claude reads.

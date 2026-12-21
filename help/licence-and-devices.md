@@ -32,7 +32,7 @@ You can move your key up to 3 times in any 30 days. That covers a new Mac, swapp
 
 ### Deactivating
 
-Selling or wiping a computer? Free your key first. In the panel's **Settings** tab, click **Deactivate on this computer**. Your key is then free for another computer.
+Selling or wiping a computer? Free your key first. In the panel's **Settings** page, click **Deactivate on this computer**. Your key is then free for another computer.
 
 To take Cutline off a computer completely, choose **Remove from this computer** in **Settings**. That frees your key and deletes the panel and Cutline's data. Then remove Cutline in the Claude desktop app under **Settings**, **Extensions**.
 

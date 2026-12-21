@@ -8,7 +8,7 @@ This is a whole short-form job in one message: tighten a talking head, hide the 
 
 - A Mac.
 - Premiere Pro, with your talking head sequence open.
-- The Claude desktop app, signed in on a paid Claude plan.
+- The Claude desktop app, signed in to your Claude account. A paid plan is best.
 - Adobe Media Encoder, because the export goes through it.
 - Cutline installed, with the Cutline panel open in Premiere Pro (**Window > Extensions > Cutline**). The [setup guide](/guides/edit-premiere-pro-with-claude.html) shows how.
 

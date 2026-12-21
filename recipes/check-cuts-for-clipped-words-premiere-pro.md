@@ -8,7 +8,7 @@ After a rough cut, or after taking the pauses out, some edits land a few frames 
 
 - A Mac.
 - Premiere Pro, with your sequence open and the dialogue on its own track.
-- The Claude desktop app, signed in on a paid Claude plan.
+- The Claude desktop app, signed in to your Claude account. A paid plan is best.
 - Cutline installed and up to date, with the Cutline panel open in Premiere Pro (**Window > Extensions > Cutline**). The [setup guide](/guides/edit-premiere-pro-with-claude.html) shows how.
 
 ## The prompt

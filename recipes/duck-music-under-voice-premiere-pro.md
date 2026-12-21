@@ -8,7 +8,7 @@ Ducking means the music drops when someone speaks and comes back when they stop.
 
 - A Mac.
 - Premiere Pro, with your sequence open and the music and dialogue on separate audio tracks.
-- The Claude desktop app, signed in on a paid Claude plan.
+- The Claude desktop app, signed in to your Claude account. A paid plan is best.
 - Cutline installed, with the Cutline panel open in Premiere Pro (**Window > Extensions > Cutline**). The [setup guide](/guides/edit-premiere-pro-with-claude.html) shows how.
 
 ## The prompt
