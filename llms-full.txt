@@ -948,7 +948,7 @@ The connection between Claude and Premiere Pro is a local one on your Mac. Your 
 
 - A Mac. Cutline is tested on Apple silicon. Windows is coming soon.
 - Premiere Pro, the current version from Creative Cloud. Cutline is tested on the latest versions (October 2026); tell us if your version gives you trouble.
-- The Claude desktop app, signed in on a paid Claude plan. Pro suits most editors, and Max suits heavy daily use.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is best: Pro suits most editors, and Max suits heavy daily use.
 - A Cutline plan. Plans start with a 7-day free trial; cancel before day 7 and you pay nothing.
 
 You don't need Terminal, Adobe debug mode or any coding. Adobe Media Encoder is only needed for queued exports. The full list is on the [requirements](/help/requirements.html) page.
@@ -1020,7 +1020,7 @@ Know these limits before you rely on it.
 
 - **Mac only.** Windows is coming soon.
 - **Claude only.** ChatGPT support is coming soon.
-- **It needs a paid Claude plan.** The AI usage comes from your own plan. Looking at frames and reading very long timelines use more of it.
+- **It runs on your own Claude plan.** A paid one is best, because the AI usage comes from it. Looking at frames and reading very long timelines use more of it.
 - **It's new.** Check each change, and keep your usual backups.
 - **The AI can misunderstand.** A vague request can land on the wrong clip or the wrong range. Check each edit, especially on real client work.
 - **Adobe's scripting has gaps.** Scripts can't create adjustment layers, so Cutline reuses one from your project. It can make a caption track from a caption file but can't read the caption text back. Some Premiere versions don't let scripts remove effects. When something isn't possible, Cutline says so and explains how to do it by hand.
@@ -1103,7 +1103,7 @@ You still design the motion. Cutline moves the values so you don't have to dig t
 
 - A Mac. Cutline is tested on Apple silicon. Windows is coming soon.
 - After Effects, the current version from Creative Cloud. Cutline is tested on the latest versions (October 2026); tell us if your version gives you trouble.
-- The Claude desktop app, signed in on a paid Claude plan.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is best.
 - A Cutline plan. Plans start with a 7-day free trial; cancel before day 7 and you pay nothing.
 - Adobe Media Encoder, only if you want Cutline to send renders there.
 
@@ -1265,7 +1265,7 @@ For example, this takes every long pause out of an interview:
 
 The cuts are ordinary cuts you can change by hand. One click on **Undo last change** takes the whole change back. In Premiere Pro, Cutline also copies your sequence before a big batch of edits.
 
-It has limits too. It's Mac only. It works with the Claude desktop app and needs a paid Claude plan. It costs $14 a month or $120 a year after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
+It has limits too. It's Mac only. It works with the Claude desktop app, and a paid Claude plan is best. It costs $14 a month or $120 a year after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
 
 [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers the setup and the full list of limits.
 
@@ -1417,7 +1417,7 @@ So the choice is mostly about which allowance you'd rather spend.
 - **If you have Creative Cloud Pro and don't pay for Claude,** try Adobe's Assistant first. It's already in your plan, and it does things Cutline doesn't, such as transcripts and generated video.
 - **If you already pay for Claude and have a 25-credit Adobe plan,** routine timeline work through Cutline won't touch your Adobe credits. For example: `Remove every pause longer than 0.4 seconds on A1 in this sequence and close the gaps.`
 
-Cutline's limits: it's Mac only, it works with the Claude desktop app, it needs a paid Claude plan, and it costs $14 a month or $120 a year after a 7-day free trial that asks for a card. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) has the full list.
+Cutline's limits: it's Mac only, it works with the Claude desktop app, a paid Claude plan is best, and it costs $14 a month or $120 a year after a 7-day free trial that asks for a card. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) has the full list.
 
 ## Questions people ask
 
@@ -1508,7 +1508,7 @@ You could type, for example:
 
 The same limits apply: Claude is still looking at frames, not playing the video, so it can miss something that happens between two of them.
 
-Cutline is Mac only, works with the Claude desktop app and needs a paid Claude plan. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers setup.
+Cutline is Mac only, works with the Claude desktop app. A paid Claude plan is best. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers setup.
 
 ## Questions people ask
 
@@ -1614,7 +1614,7 @@ Start with Pro. If you use Claude for a few repetitive jobs on each edit, it may
 
 Think about Max when you reach the weekly limit most weeks and you've already tried the list above. If you only run out in one busy week a month, usage credits with a spending limit may cost less than five times the plan.
 
-Cutline's price doesn't include any Claude usage. It needs a paid Claude plan, it's Mac only, and it can't raise your Claude limits.
+Cutline's price doesn't include any Claude usage. It runs on your own Claude plan (a paid one is best), it's Mac only, and it can't raise your Claude limits.
 
 ## Questions people ask
 
@@ -1711,7 +1711,7 @@ Cutline answers the checklist above like this.
 - Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
 
-Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app on a paid Claude plan. As of December 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
+Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app. A paid Claude plan is best. As of December 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
 
 ## Questions people ask
 
@@ -1814,7 +1814,7 @@ Cutline is a plugin that connects the Claude desktop app to Premiere Pro and Aft
 - **A history you can read.** The panel's History tab lists everything Cutline looked at or changed this session, marked Edit, Look or Failed.
 - **Your media stays local.** Cutline talks to Premiere Pro and After Effects over a local connection on your Mac. What you type, plus the clip names, times and frames it reports, goes to your AI provider under that provider's terms.
 
-Cutline is independent. It isn't made by Adobe or Anthropic. As of October 2026 it's available for Mac, with a 7-day free trial, and needs the Claude desktop app on a paid Claude plan. See the [features](/features.html) page for everything it does.
+Cutline is independent. It isn't made by Adobe or Anthropic. As of October 2026 it's available for Mac, with a 7-day free trial, and needs the Claude desktop app. A paid Claude plan is best. See the [features](/features.html) page for everything it does.
 
 ## Questions people ask
 

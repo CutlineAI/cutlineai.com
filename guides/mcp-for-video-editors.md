@@ -65,7 +65,7 @@ Cutline answers the checklist above like this.
 - Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
 
-Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app on a paid Claude plan. As of December 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
+Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app. A paid Claude plan is best. As of December 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
 
 ## Questions people ask
 

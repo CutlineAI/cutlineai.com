@@ -55,7 +55,7 @@ You could type, for example:
 
 The same limits apply: Claude is still looking at frames, not playing the video, so it can miss something that happens between two of them.
 
-Cutline is Mac only, works with the Claude desktop app and needs a paid Claude plan. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers setup.
+Cutline is Mac only, works with the Claude desktop app. A paid Claude plan is best. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers setup.
 
 ## Questions people ask
 

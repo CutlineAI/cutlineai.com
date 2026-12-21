@@ -33,7 +33,7 @@ The connection between Claude and Premiere Pro is a local one on your Mac. Your 
 
 - A Mac. Cutline is tested on Apple silicon. Windows is coming soon.
 - Premiere Pro, the current version from Creative Cloud. Cutline is tested on the latest versions (October 2026); tell us if your version gives you trouble.
-- The Claude desktop app, signed in on a paid Claude plan. Pro suits most editors, and Max suits heavy daily use.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is best: Pro suits most editors, and Max suits heavy daily use.
 - A Cutline plan. Plans start with a 7-day free trial; cancel before day 7 and you pay nothing.
 
 You don't need Terminal, Adobe debug mode or any coding. Adobe Media Encoder is only needed for queued exports. The full list is on the [requirements](/help/requirements.html) page.
@@ -105,7 +105,7 @@ Know these limits before you rely on it.
 
 - **Mac only.** Windows is coming soon.
 - **Claude only.** ChatGPT support is coming soon.
-- **It needs a paid Claude plan.** The AI usage comes from your own plan. Looking at frames and reading very long timelines use more of it.
+- **It runs on your own Claude plan.** A paid one is best, because the AI usage comes from it. Looking at frames and reading very long timelines use more of it.
 - **It's new.** Check each change, and keep your usual backups.
 - **The AI can misunderstand.** A vague request can land on the wrong clip or the wrong range. Check each edit, especially on real client work.
 - **Adobe's scripting has gaps.** Scripts can't create adjustment layers, so Cutline reuses one from your project. It can make a caption track from a caption file but can't read the caption text back. Some Premiere versions don't let scripts remove effects. When something isn't possible, Cutline says so and explains how to do it by hand.

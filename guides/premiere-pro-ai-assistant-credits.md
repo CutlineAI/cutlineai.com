@@ -91,7 +91,7 @@ So the choice is mostly about which allowance you'd rather spend.
 - **If you have Creative Cloud Pro and don't pay for Claude,** try Adobe's Assistant first. It's already in your plan, and it does things Cutline doesn't, such as transcripts and generated video.
 - **If you already pay for Claude and have a 25-credit Adobe plan,** routine timeline work through Cutline won't touch your Adobe credits. For example: `Remove every pause longer than 0.4 seconds on A1 in this sequence and close the gaps.`
 
-Cutline's limits: it's Mac only, it works with the Claude desktop app, it needs a paid Claude plan, and it costs $14 a month or $120 a year after a 7-day free trial that asks for a card. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) has the full list.
+Cutline's limits: it's Mac only, it works with the Claude desktop app, a paid Claude plan is best, and it costs $14 a month or $120 a year after a 7-day free trial that asks for a card. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) has the full list.
 
 ## Questions people ask
 

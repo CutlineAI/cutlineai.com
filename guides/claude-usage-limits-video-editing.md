@@ -74,7 +74,7 @@ Start with Pro. If you use Claude for a few repetitive jobs on each edit, it may
 
 Think about Max when you reach the weekly limit most weeks and you've already tried the list above. If you only run out in one busy week a month, usage credits with a spending limit may cost less than five times the plan.
 
-Cutline's price doesn't include any Claude usage. It needs a paid Claude plan, it's Mac only, and it can't raise your Claude limits.
+Cutline's price doesn't include any Claude usage. It runs on your own Claude plan (a paid one is best), it's Mac only, and it can't raise your Claude limits.
 
 ## Questions people ask
 

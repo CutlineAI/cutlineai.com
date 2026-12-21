@@ -1,6 +1,6 @@
 # System requirements
 
-What you need to run Cutline: a Mac, Premiere Pro or After Effects, and the Claude desktop app on a paid Claude plan.
+What you need to run Cutline: a Mac, Premiere Pro or After Effects, and the Claude desktop app, ideally on a paid Claude plan.
 
 
 ## Computer

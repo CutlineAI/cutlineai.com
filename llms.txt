@@ -36,7 +36,7 @@
 - [Commands](https://cutlineai.com/help/commands.md): Example requests to type into Claude for Premiere Pro, After Effects, the add-ons and YouTube.
 - [FAQ](https://cutlineai.com/help/faq.md): Short answers to the questions editors ask most about Cutline.
 - [Troubleshooting](https://cutlineai.com/help/troubleshooting.md): Find your symptom and try the fix, from a panel that won't connect to an edit in the wrong place.
-- [System requirements](https://cutlineai.com/help/requirements.md): What you need to run Cutline: a Mac, Premiere Pro or After Effects, and the Claude desktop app on a paid Claude plan.
+- [System requirements](https://cutlineai.com/help/requirements.md): What you need to run Cutline: a Mac, Premiere Pro or After Effects, and the Claude desktop app, ideally on a paid Claude plan.
 - [Licence and devices](https://cutlineai.com/help/licence-and-devices.md): Start a 7-day free trial, activate your licence key, and move it between computers. Each key works on one computer at a time.
 
 ## Legal
