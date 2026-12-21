@@ -29,7 +29,7 @@ The light next to the name is hollow, and hovering over it says Not connected. T
 
 The panel can see that Claude isn't running. Open the Claude desktop app and the light turns green.
 
-### The Home tab says Claude is open but Cutline isn't running
+### The Home page says Claude is open but Cutline isn't running
 
 Cutline isn't switched on in Claude. In Claude, go to **Settings > Extensions** and switch Cutline on. If it isn't listed, double-click the installer again.
 
@@ -37,9 +37,9 @@ Cutline isn't switched on in Claude. In Claude, go to **Settings > Extensions** 
 
 The panel is connected, but its scripts didn't load in the Adobe app. In the panel, go to **Settings** and click **Reload panel**. If it keeps happening, double-click the installer again and restart the Adobe app.
 
-### A tab failed to load
+### A page failed to load
 
-In the panel, go to **Settings** and click **Reload panel**. If an add-on's tab keeps failing, remove that add-on in the **Add-ons** tab, then add it again.
+In the panel, go to **Settings** and click **Reload panel**. If an add-on's page keeps failing, remove that add-on in the **Add-ons** page, then add it again.
 
 ### The panel is blank or frozen
 

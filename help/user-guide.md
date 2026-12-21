@@ -49,7 +49,7 @@ The panel looks the same in Premiere Pro and After Effects. It rearranges itself
 
 ### The top bar
 
-Along the top are the Cutline name, a status light, and the tab buttons on the right. Hover over a tab button to see its name.
+Along the top are the Cutline name, a status light, and a menu on the right. The menu button shows which page you're on.
 
 ### The status light
 
@@ -64,20 +64,20 @@ The small light next to the name tells you whether Cutline can work in this app.
 | Hollow | **Claude closed** | The panel can see that Claude isn't running. Open it and the light turns green. |
 | Hollow | **Not ready** | Connected, but the panel's scripts didn't load. Try **Reload panel** in Settings. |
 
-Click the light to jump to the Home tab, which says what to do.
+Click the light to jump to the Home page, which says what to do.
 
 ### The status bar
 
-Along the bottom of the panel, on every tab:
+Along the bottom of the panel, on every page:
 
 - The sequence (Premiere Pro) or comp (After Effects) that's open, so you can see what Cutline is looking at.
 - The playhead timecode. Click it to copy it.
 - How many clips or layers are selected.
 - **Undo last change**. Hover over it to see what it will undo. It's greyed out until Cutline has changed something.
 
-### Tabs
+### The menu
 
-From left to right: **Home**, a tab for each add-on you've switched on that has one, then **Add-ons**, **History** and **Settings**.
+Click the menu at the top right to change page. It lists **Home**, a page for each add-on you've switched on that has one, then **Add-ons**, **History** and **Settings**. The panel opens on the page you used last.
 
 **Home**
 
@@ -184,7 +184,7 @@ Each Cutline change is exactly one undo step. One Cmd+Z takes back the whole cha
 
 Add-ons give Cutline extra tools. They're off until you switch them on.
 
-To switch one on, open the panel's **Add-ons** tab and click **Add**. The panel reloads, and the add-on's tab appears if it has one. Claude picks up the new tools straight away. If it doesn't seem to, start a new conversation in Claude.
+To switch one on, open the panel's **Add-ons** page and click **Add**. The panel reloads, and the add-on's page appears in the menu if it has one. Claude picks up the new tools straight away. If it doesn't seem to, start a new conversation in Claude.
 
 To switch one off, click **Remove** in the same place.
 
@@ -220,9 +220,9 @@ Skin decides the grade. If something looks too dark or too colourful to you, say
 
 ### Review
 
-For Premiere Pro. Coming soon. A review tab for your revision notes.
+For Premiere Pro. Coming soon. A review page for your revision notes.
 
-- Open the **Review** tab with a sequence open. Choose **Linked to timeline**, where the player follows Premiere's playhead, or **Independent**, where you play and scrub here without moving Premiere.
+- Open the **Review** page with a sequence open. Choose **Linked to timeline**, where the player follows Premiere's playhead, or **Independent**, where you play and scrub here without moving Premiere.
 - Click **Render preview** for smooth playback. It renders through Adobe Media Encoder while you keep editing. Without a preview, you see Premiere's frame.
 - Type a note at any moment. It's stamped with the time.
 - You can show open notes as markers on the timeline.
@@ -279,7 +279,7 @@ Cutline's panel uses Adobe's CEP extension system. Adobe plans to turn CEP off b
 
 New tools and fixes install themselves in the background while Claude is open. The panel reloads on its own when an update arrives.
 
-- To check now, click **Check for updates** in the panel's Settings tab, or ask Claude to "check for Cutline updates".
+- To check now, click **Check for updates** in the panel's Settings page, or ask Claude to "check for Cutline updates".
 - Updates are signed. Cutline only installs an update that carries Cutline's signature and matches its checksum.
 - Updates wait until Cutline isn't in the middle of an edit.
 - Now and then a bigger update needs a new installer. Cutline tells you when that happens.
@@ -290,7 +290,7 @@ New tools and fixes install themselves in the background while Claude is open. T
 1. In Claude, go to **Settings > Extensions**, find Cutline and uninstall it.
 2. If you'd also like the panel and Cutline's saved data removed from your Mac, email [hello@cutlineai.com](mailto:hello@cutlineai.com) and we'll help.
 
-Cutline keeps its settings, logs, Context items, Review notes and saved Colour references in its own folder. The button under Troubleshooting in the panel's Settings tab shows you where.
+Cutline keeps its settings, logs, Context items, Review notes and saved Colour references in its own folder. The button under Troubleshooting in the panel's Settings page shows you where.
 
 Uninstalling never touches your projects, sequences or media. Anything Cutline already did in a project stays as normal Premiere Pro or After Effects edits.
 

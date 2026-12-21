@@ -19,7 +19,7 @@ Gumroad sells Cutline on our behalf as the merchant of record, so your purchase,
 - **Prices** are shown on the checkout page before you pay, including any tax.
 - **Subscriptions** renew automatically at the end of each month or year until you cancel. Cancel any time from the link in your Gumroad receipt or your Gumroad library. Cutline keeps working until the end of the period you've paid for.
 - **Price changes.** If we change a subscription price, we'll email you at least 30 days before it affects you, and you can cancel before then.
-- **Founding Edition** is a one-off payment for a lifetime licence, limited to the first 50 sold. It includes every future update to Cutline and the Context and Auto Cut add-ons. The [licence agreement](licence.html) explains what "lifetime" covers, including when Adobe or AI apps change.
+- **Founding Edition** is a one-off payment for a lifetime licence, limited to the first 50 sold. It includes every future update to Cutline and the Context and Podcast Cut add-ons. The [licence agreement](licence.html) explains what "lifetime" covers, including when Adobe or AI apps change.
 - **Add-ons.** The Cutline membership includes the Context add-on. Add-ons bought on their own unlock automatically when you buy them with the same email address as your main licence.
 - **Free trials** last for the period shown at checkout. If a trial asks for payment details and you don't cancel before it ends, your first payment is taken when it ends.
 

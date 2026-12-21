@@ -20,30 +20,54 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="home5/fonts.css?v=1797772784">
-<link rel="stylesheet" href="home5/home5.css?v=1797772784">
+<link rel="stylesheet" href="home5/fonts.css?v=1797876901">
+<link rel="stylesheet" href="home5/home5.css?v=1797876901">
+<link rel="stylesheet" href="home5/home-out.css?v=1797876901">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 
 <header class="nav"><div class="nav-in">
  <a class="brand" href="#top" aria-label="Cutline home"><svg viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#F5F5F7"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#F5F5F7"/></svg><span>Cutline</span></a>
- <nav aria-label="Main"><a href="#jobs">Features</a><a href="#panel">Plugin</a><a href="#addons">Add-ons</a><a href="#prices">Prices</a></nav>
+ <nav aria-label="Main"><a href="#new">New in 1.2</a><a href="#jobs">Features</a><a href="#panel">Plugin</a><a href="#addons">Add-ons</a><a href="#prices">Prices</a></nav>
  <a class="btn pill sm" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free</a>
 </div></header>
 
 <main id="main">
 
-<!-- 1. Opening -->
-<section class="hero" id="top">
- <video  src="home5/media/red.mp4" poster="home5/media/red.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-lazy></video>
- <div class="hero-in">
-<!--soon-->  <div class="soon" id="soon" data-at="2026-12-21T18:00:00Z"><b>Cutline 1.2</b><span id="soon-t">arrives Monday 21 December, 6pm UK time</span></div><!--/soon-->
-  <h1>Type the edit.</h1>
-  <p>Cutline makes it in your Premiere Pro or After Effects timeline, while you watch.</p>
-  <a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free for 7 days</a>
+<!-- 1. Opening: Cutline 1.2 is out, hero B (no pill, no picture labels; the film behind, everything on the first screen) -->
+<section class="hero-b" id="top">
+ <video src="home5/media/red.mp4" poster="home5/media/red.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-lazy></video>
+ <div class="wrap wide hb-in">
+  <div class="hb-t">
+   <h1>Cutline 1.2</h1>
+   <p class="hb-lede"><b>Type the edit.</b> Cutline makes it in your Premiere Pro or After Effects timeline, while you watch.</p>
+   <div class="hb-act"><a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free for 7 days</a><a class="hb-link" href="#new">See what&rsquo;s new</a></div>
+   <p class="hb-member">Already a member? It installs itself.</p>
+  </div>
+  <div class="hb-p">
+   <span class="pc one"><img src="home5/media/panel-home@2x.png" width="880" height="1520" alt="The new Cutline panel, with the page menu at the top right and picture cards for common edits"></span>
+   <span class="pc two"><img src="home5/media/panel-autocut@2x.png" width="880" height="1520" alt="The Podcast Cut page of the Cutline panel, with its silence settings and the Cut them button"></span>
+  </div>
  </div>
 </section>
+
+<!-- Cutline 1.2, in full (B: six lines) -->
+<section class="new new-b" id="new" aria-labelledby="new-h">
+ <div class="wrap">
+  <h2 id="new-h" class="rv">In Cutline 1.2.</h2>
+  <ol class="nrows">
+   <li class="rv" id="new-1"><span class="nn">1</span><h3>A new look for the panel</h3><p>Every page is in one menu.</p></li>
+   <li class="rv" id="new-2"><span class="nn">2</span><h3>Styled captions</h3><p>Edit them as normal Premiere text.</p></li>
+   <li class="rv" id="new-3"><span class="nn">3</span><h3>Copy clips to another sequence</h3><p>Their effects and keyframes come with them.</p></li>
+   <li class="rv" id="new-4"><span class="nn">4</span><h3>Podcast Cut keeps short words</h3><p>It no longer clips them. It keeps to your shortest shot, stays on whoever is talking, and shows the wide shot when two people talk at once. Podcast Cut is an add-on for members and trial users from before Cutline 1.2, and with the Founding Edition.</p></li>
+   <li class="rv" id="new-5"><span class="nn">5</span><h3>Undo is safer</h3><p>It won&rsquo;t step back over an edit you made yourself. In After Effects, it tells you when a change did not come off.</p></li>
+   <li class="rv" id="new-6"><span class="nn">6</span><h3>Fixes</h3><p>Moved clips no longer come up black when you reopen a project, and Cutline tells you if it can't fix a track. Also placing clips, effects, and set in and out.</p></li>
+  </ol>
+  <p class="nfoot rv">Already a member? It installs itself. You do not buy again.</p>
+ </div>
+</section>
+
 
 <!-- 2. The signature moment -->
 <section class="sig" id="sig" aria-labelledby="sig-h">
@@ -142,7 +166,7 @@
   </div>
   <div class="panel-p rv" id="panel-pics">
    <img class="pp one" src="home5/media/panel-home@2x.png" width="880" height="1520" loading="lazy" alt="The Cutline panel: picture cards for requests such as Cut a section, Remove gaps and Duck the music, with the open sequence and an Undo button along the bottom">
-   <img class="pp two" src="home5/media/panel-autocut@2x.png" width="880" height="1520" loading="lazy" alt="The Auto Cut page in the Cutline panel, with its silence settings, a strip showing where the silences are and a Cut them button">
+   <img class="pp two" src="home5/media/panel-autocut@2x.png" width="880" height="1520" loading="lazy" alt="The Podcast Cut page in the Cutline panel, with its silence settings, a strip showing where the silences are and a Cut them button">
   </div>
  </div>
 </section>
@@ -152,8 +176,9 @@
  <div class="wrap wide">
   <h2 id="addons-h" class="rv">Add-ons. <span class="g">Bought once, yours to keep.</span></h2>
   <p class="sub rv">Come back after a break with the same email and they&rsquo;re still yours.</p>
+  
   <div class="cells rv">
-   <article class="cell">
+   <article class="cell" data-kind="paid">
     <div class="art art-cut" aria-hidden="true">
      <div class="mini">
       <p class="mh">Silences</p>
@@ -165,9 +190,9 @@
       <div class="btns"><span>Find again</span><span class="w">Cut them</span></div>
      </div>
     </div>
-    <div class="txt"><p><b>Auto Cut.</b> Takes the silences out of every mic in an interview or podcast, then switches cameras to whoever is talking. $19.99 once, after the first 100 members.</p><p class="tag">Included for the first 100 members</p></div>
+    <div class="txt"><p><b>Podcast Cut.</b> Takes the silences out of every mic in an interview or podcast, then switches cameras to whoever is talking. </p><p class="tag">For members and trial users from before Cutline 1.2, and with the Founding Edition</p></div>
    </article>
-   <article class="cell">
+   <article class="cell" data-kind="free">
     <div class="art art-ctx" aria-hidden="true">
      <div class="mini">
       <p class="mh">Context</p>
@@ -179,7 +204,7 @@
     </div>
     <div class="txt"><p><b>Context.</b> Add a client&rsquo;s brand guide, a script or your own notes. Cutline reads them before it edits and says which rules it&rsquo;s following.</p><p class="tag">Included with every plan</p></div>
    </article>
-   <article class="cell next">
+   <article class="cell next" data-kind="soon">
     <div class="art art-next" aria-hidden="true">
      <div class="mini">
       <div class="pair"><span style="background-image:url(/home5/media/red.jpg)"></span><span style="background-image:url(/home5/media/dune.jpg)"></span></div>
@@ -199,8 +224,8 @@
  <div class="wrap">
   <h2 id="prices-h">Try it free for 7 days.</h2>
   <div class="plans rv">
-   <article class="plan main"><h3>Cutline</h3><p class="amount">$14 <span>a month</span></p><p class="alt">or $120 a year</p><p class="body">Free for 7 days. Cancel before day 7 and you pay nothing. Includes Context. The first 100 members also get Auto Cut, to keep.</p><a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Start the free trial</a></article>
-   <article class="plan"><h3>Founding Edition</h3><p class="amount">$89 <span>once</span></p><p class="alt">for the first 50 editors</p><p class="body">Every future update for as long as Cutline is made, plus Context and Auto Cut.</p><a class="btn pill line" href="https://cutlineai.gumroad.com/l/cutline-founding?wanted=true">Buy the Founding Edition</a></article>
+   <article class="plan main"><h3>Cutline</h3><p class="amount">$14 <span>a month</span></p><p class="alt">or $120 a year</p><p class="body">Free for 7 days. Cancel before day 7 and you pay nothing. Includes Context.</p><a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Start the free trial</a></article>
+   <article class="plan"><h3>Founding Edition</h3><p class="amount">$89 <span>once</span></p><p class="alt">for the first 50 editors</p><p class="body">Every future update for as long as Cutline is made, plus Context and Podcast Cut.</p><a class="btn pill line" href="https://cutlineai.gumroad.com/l/cutline-founding?wanted=true">Buy the Founding Edition</a></article>
   </div>
   <div class="need rv"><h3>What you need</h3><ul><li>A Mac</li><li>The current Premiere Pro or After Effects</li><li>The Claude desktop app on a paid Claude plan</li></ul><p>Windows and ChatGPT support are coming. Prices are in US dollars, and Gumroad adds any tax at checkout.</p></div>
  </div>
@@ -223,6 +248,6 @@
  </div>
  <p class="tm">Cutline is independent software. Adobe, Premiere Pro and After Effects are trademarks of Adobe. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI. Cutline isn&rsquo;t made, endorsed or sponsored by any of them. &copy; 2026 Cutline.</p>
 </div></footer>
-<script src="home5/home5.js?v=1797780337" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "fc5957d68960450e87d6f04d354fc29d"}'></script>
+<script src="home5/home5.js?v=1797876901" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "fc5957d68960450e87d6f04d354fc29d"}'></script>
 </body>
 </html>
