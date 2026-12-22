@@ -42,6 +42,7 @@ Cutline's licence service runs on Cloudflare (Workers and KV storage) at updates
 - **Gumroad's answer** about whether your key and subscription are valid, cached for 12 hours so Cutline doesn't ask Gumroad every time.
 - **Your acceptance of these terms**: the terms version, when you accepted, and on which computer.
 - **Free trials**: the device ID, the computer name, when the trial started and ends, and a SHA-256 hash of your network's IP address. The hashed IP is used only to limit free trials to 3 per network.
+- **Add-ons you buy on their own:** a hash (a scrambled copy) of the email you bought with, which add-on it was, its licence key, and when you bought it and we last checked it, so the add-on unlocks by itself. Gumroad sends us your email with the sale; we use it to make the hash and don't save the email itself.
 
 **Licence checks** also ask Gumroad's licence service whether your key is valid. **Update checks** send your licence key and device ID, so signed updates and add-ons only go to valid licences. They never include your projects, files or conversations.
 
@@ -92,6 +93,7 @@ We'll only send you marketing email if you've asked for it, and you can stop it 
 | Gumroad's licence answer | 12 hours |
 | Free trial records, including the hashed network IP | 31 days |
 | Record of accepting these terms | While your licence is active, then 6 years |
+| Hashed email, add-on name, add-on licence key and dates, for an add-on you bought on its own | Until you ask us to delete it |
 | Purchase and tax records | 6 years, as UK tax law requires |
 | Support emails | 2 years after the conversation ends |
 | Instagram comment IDs from keyword comments | 8 days |
