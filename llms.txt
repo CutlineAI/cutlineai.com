@@ -21,6 +21,10 @@
 - [AI editing without losing control](https://cutlineai.com/guides/ai-editing-without-losing-control.md): How to use AI in Premiere Pro and After Effects while you keep the creative decisions: practical habits, and how Cutline is built for them.
 - [Can I use AI on client footage under an NDA? What to check, and what to ask the client](https://cutlineai.com/guides/ai-client-footage-nda.md): Often yes, if the client agrees and you know what the tool sends. Here's how to find out, what Claude and Adobe say they keep, what Cutline sends, and a message you can copy to your client.
 - [Will my Premiere Pro and After Effects plugins stop working? Adobe's move from CEP to UXP in plain words](https://cutlineai.com/guides/cep-to-uxp-premiere-pro-after-effects.md): Not yet. Adobe plans to switch off its older panel system by default in December 2028 and remove it from new versions a year later. Here's which of your tools are affected, how to check, and what to ask the maker.
+- [Remove silences in Premiere Pro by typing one sentence](https://cutlineai.com/guides/remove-silences-premiere-pro.md): Ask for the silences to come out, and Cutline cuts the pauses from your open Premiere Pro timeline and closes the gaps. A real run, before and after.
+- [How to close all the gaps in a Premiere Pro timeline](https://cutlineai.com/guides/close-gaps-premiere-pro.md): Close the gaps across a Premiere Pro sequence by typing one sentence, with picture and sound kept together. A real run on ten clips, before and after.
+- [Organise a messy Premiere Pro Project panel with AI](https://cutlineai.com/guides/organise-premiere-pro-project-panel.md): Ask Cutline to file the loose clips, sound, graphics and sequences in your Premiere Pro project into bins. A real run on 22 loose items, before and after.
+- [Cut clips to the beat in Premiere Pro with AI](https://cutlineai.com/guides/cut-to-the-beat-premiere-pro.md): Give Cutline the tempo and it puts your clips on the beat in Premiere Pro, one after another, in the order you ask. A real run with 16 clips.
 
 ## Recipes
 

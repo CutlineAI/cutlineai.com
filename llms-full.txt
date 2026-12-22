@@ -2216,6 +2216,271 @@ If something here is wrong or out of date, tell us at [hello@cutlineai.com](mail
 
 ---
 
+# Remove silences in Premiere Pro by typing one sentence
+
+Source: https://cutlineai.com/guides/remove-silences-premiere-pro.html
+
+You can take the silences out of a Premiere Pro timeline by asking for it. With Cutline connected to the Claude desktop app, you type one sentence and the cuts are made in the sequence you have open. Here is one run.
+
+## The run
+
+On 22 December 2026, on a Mac in Premiere Pro (Beta), we sent this to a fresh Claude agent told to use only Cutline's tools.
+
+```
+Take out the silences in this timeline
+```
+
+The sequence was one clip, 21.9 seconds long. It's a test clip we made ourselves: bursts of sound with real silent pauses between them, not a person talking.
+
+**Before.** One clip, with the silent stretches visible in the waveform on A1.
+
+![A Premiere Pro timeline with one long clip on V1 and A1. The waveform has five silent stretches.](../img/buyer/silences-before.jpg)
+
+**After.** Six pieces, closed up.
+
+![The same timeline cut into six short pieces, with the silences gone and no gaps between them.](../img/buyer/silences-after.jpg)
+
+Cutline found 5 silences, 9.9 seconds in all, took them out and closed the gaps. The sequence went from 21.9 seconds to 12. It counted any quiet stretch of half a second or more, and left 0.1 seconds either side of the sound. It kept a backup copy of the sequence first. Afterwards it listened to the 5 joins and flagged none of them.
+
+## Say what should happen to the pauses
+
+Taking them out is one choice. You can ask for any of these instead.
+
+| What you type | What happens |
+| --- | --- |
+| `Find the silences on A1 and remove them.` | The pauses come out and the gaps close. |
+| `Lift the silences on A1 but leave the gaps.` | The pauses come out and nothing after them moves. |
+| `Switch off the silent parts on A1 instead of deleting them.` | Each pause is cut at both ends and disabled, so you can switch any of them back on. |
+| `Mark every pause longer than a second. Don't cut anything.` | A marker goes on each long pause and the edit stays as it was. |
+
+## Settings you can ask for
+
+- **How long a pause has to be.** Half a second unless you say otherwise.
+- **How much to keep around the words.** 0.1 seconds each side unless you say otherwise.
+- **How quiet counts.** Cutline sets a level for each file by itself. In a noisy room you can give it a level in dB.
+- **Which tracks it listens to.** With two microphones, a stretch counts as silent only when every track it listens to is quiet.
+
+## What it doesn't do
+
+- Ums, repeated words and false starts stay in. It listens for quiet, not for words.
+- Some pauses are part of the delivery. Play the result back before you move on.
+- If you have music or b-roll on other tracks, play those stretches too. Cutline warns you when a track may be out of sync.
+
+## What you need
+
+- A Mac with Premiere Pro.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is recommended.
+- Cutline installed, with its panel open in Premiere Pro (**Window > Extensions > Cutline**).
+
+To take a change back, type "undo that" or click **Undo last change** in the panel.
+
+## Try it on your own timeline
+
+Removing silences by asking is part of the ordinary Cutline membership. It's free for 7 days, then $14 a month.
+
+[Start the free trial](https://cutlineai.gumroad.com/l/cutline?wanted=true): free for 7 days, then $14 a month.
+
+## Related
+
+- [Remove the pauses from a talking head: the ready-made prompt](/recipes/remove-pauses-from-talking-head-premiere-pro.html)
+- [Check every cut for clipped words](/recipes/check-cuts-for-clipped-words-premiere-pro.html)
+- [Close all the gaps in a Premiere Pro timeline](/guides/close-gaps-premiere-pro.html)
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+
+---
+
+# How to close all the gaps in a Premiere Pro timeline
+
+Source: https://cutlineai.com/guides/close-gaps-premiere-pro.html
+
+For one gap, click it and press Delete. When a sequence is full of them, after pulling selects or cutting out bad takes, you can ask for them all to be closed at once. This guide uses Cutline, a plugin we make that lets the Claude desktop app work in your open Premiere Pro project.
+
+## The run
+
+On 22 December 2026, on a Mac in Premiere Pro (Beta), we sent this to a fresh Claude agent told to use only Cutline's tools.
+
+```
+Close all the gaps and tighten this up
+```
+
+The sequence had 10 clips on V1 with 9 gaps between them, and no sound. The clips are our own renders.
+
+**Before.**
+
+![A Premiere Pro timeline with ten short clips on V1, each separated by a gap.](../img/buyer/gaps-before.jpg)
+
+**After.**
+
+![The same ten clips butted together at the start of the timeline.](../img/buyer/gaps-after.jpg)
+
+All 9 gaps closed, and the sequence went from 22 seconds to 13.3. The ten clips stayed in the same order. None was trimmed: Claude said that how long each shot holds is for the editor to decide, and offered to shorten them if asked. Cutline kept a backup copy of the sequence in the project before it moved anything.
+
+## Picture and sound stay together
+
+Unless you say otherwise, Cutline only closes a gap where every track is empty. That way your dialogue, music and b-roll don't slide against each other. It also says where it left a gap on a single track, and why.
+
+You can be more exact.
+
+| What you type | What happens |
+| --- | --- |
+| `Close all the gaps, keeping picture and sound in sync.` | Closes the gaps that run across every track. |
+| `List the gaps in this sequence. Don't move anything.` | Tells you where they are, with timecodes. |
+| `Close the gaps between 1:00 and 2:00 only.` | Leaves the rest of the sequence alone. |
+| `Close the gaps on each track separately.` | Closes every track on its own. Check sync afterwards. |
+| `Close the gaps but leave any shorter than half a second.` | Keeps your short breaths between shots. |
+
+## Check it
+
+- Play the joins. A gap that was there on purpose, such as a beat before a title, goes too unless you say.
+- The gap before the first clip is closed as well.
+- To take it back, type "undo that" or click **Undo last change** in the Cutline panel.
+
+## What you need
+
+- A Mac with Premiere Pro.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is recommended.
+- Cutline installed, with its panel open in Premiere Pro (**Window > Extensions > Cutline**).
+
+## Try it on your own timeline
+
+Closing gaps is part of the ordinary Cutline membership. It's free for 7 days, then $14 a month.
+
+[Start the free trial](https://cutlineai.gumroad.com/l/cutline?wanted=true): free for 7 days, then $14 a month.
+
+## Related
+
+- [Remove silences in Premiere Pro](/guides/remove-silences-premiere-pro.html)
+- [Organise a messy Project panel](/guides/organise-premiere-pro-project-panel.html)
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+
+---
+
+# Organise a messy Premiere Pro Project panel with AI
+
+Source: https://cutlineai.com/guides/organise-premiere-pro-project-panel.html
+
+A Project panel full of loose files slows down every search. With Cutline connected to the Claude desktop app, you can ask for it to be filed into bins, and the work happens in the project you have open.
+
+## The run
+
+On 22 December 2026, on a Mac in Premiere Pro (Beta), we sent this to a fresh Claude agent told to use only Cutline's tools.
+
+```
+Organise my project
+```
+
+The project held 22 loose items: 14 video clips, 3 still pictures, 4 sound files and 1 sequence. All of them were test files of our own.
+
+**Before.** Everything at the top level, in alphabetical order.
+
+![The Premiere Pro Project panel with 22 loose items: video clips, PNG stills, sound files and a sequence.](../img/buyer/organise-before.jpg)
+
+**After.** Four bins.
+
+![The same Project panel showing only four bins: Audio, Footage, Graphics and Sequences.](../img/buyer/organise-after.jpg)
+
+| Bin | What went in |
+| --- | --- |
+| Footage | The 14 video clips |
+| Audio | 1 music track in Music, 3 sound effects in SFX |
+| Graphics | The 3 PNG stills |
+| Sequences | The sequence |
+
+Nothing was deleted or renamed. Claude said the stills had gone into Graphics because they were PNG files, and that it could move them to a Stills bin if we preferred. That is the kind of thing to tell it: your way of filing comes first.
+
+## How it decides
+
+- It files by what each item is: sequences, footage, b-roll, graphics, stills, sound and captions.
+- If you already have a bin that matches, such as "01_Footage" or "GFX", it uses yours.
+- Items you have already filed stay where they are.
+- It only moves things.
+
+To see the plan before anything moves, type `Show me what you'd move before you move it.` To put it all back, type "undo that".
+
+The Cutline panel also has an **Organise Project** button on its Home page, which files the panel in one click with no typing.
+
+## Check it
+
+It goes by file type and name, so look through the bins afterwards. A voice recording with an unhelpful name, or a picture that's really a reference and not a graphic, may need dragging somewhere else.
+
+## What you need
+
+- A Mac with Premiere Pro.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is recommended.
+- Cutline installed, with its panel open in Premiere Pro (**Window > Extensions > Cutline**).
+
+## Try it on your own project
+
+Organising the Project panel is part of the ordinary Cutline membership. It's free for 7 days, then $14 a month.
+
+[Start the free trial](https://cutlineai.gumroad.com/l/cutline?wanted=true): free for 7 days, then $14 a month.
+
+## Related
+
+- [Close all the gaps in a Premiere Pro timeline](/guides/close-gaps-premiere-pro.html)
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+- [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
+
+---
+
+# Cut clips to the beat in Premiere Pro with AI
+
+Source: https://cutlineai.com/guides/cut-to-the-beat-premiere-pro.html
+
+Cutting to music means working out the length of a beat, then trimming and moving every clip to match. With Cutline connected to the Claude desktop app, you can give the tempo and the order and have the clips placed for you.
+
+## The run
+
+On 20 December 2026, on a Mac in Premiere Pro (Beta), we sent this once to a fresh Claude agent told to use only the tools of our test build of Cutline.
+
+```
+In Premiere, cut these to the beat, 130 BPM, in rainbow order.
+```
+
+The sequence held 16 clips we had rendered ourselves, 15 about 1.3 seconds long and one 2.5 and in no particular order, with a music track already on A1.
+
+**Before.** The start of the timeline: clips of equal length, out of order.
+
+![A Premiere Pro timeline with clips in a mixed order above a music track.](../img/buyer/beat-before.jpg)
+
+**After.** All 16, one to a beat.
+
+![The same timeline with sixteen short clips of equal length, running from red through to pink, ending with the music.](../img/buyer/beat-after.jpg)
+
+The result was 16 clips, one on each beat, 7.4 seconds in all, sorted by colour. Claude looked at frames from the sequence to work out the colours, then trimmed and moved the clips.
+
+## What to tell it
+
+- **The tempo.** Cutline doesn't find the beat for you. Give it the BPM from wherever you got the track.
+- **Where the first beat is.** The music in this run started on a beat. If yours doesn't, say where the first one falls, for example `the first beat is at 0:01:12`.
+- **The order.** By colour, by name, by the order in a bin, or a list you write yourself.
+- **The length.** One beat a clip is fast. Ask for two or four beats a clip for something calmer.
+
+## Check it
+
+Play it with the sound up. A tempo that's slightly wrong drifts further out with each cut, so listen to the last few most carefully. Colour and "best shot" are judgements, so change anything you'd have chosen differently. Undo takes back only one trim or move at a time, so duplicate the sequence first.
+
+## What you need
+
+- A Mac with Premiere Pro.
+- The Claude desktop app, signed in to your Claude account. A paid Claude plan is recommended.
+- Cutline installed, with its panel open in Premiere Pro (**Window > Extensions > Cutline**).
+- Your clips and a music track in a sequence, and the track's tempo.
+
+## Try it on your own music
+
+Trimming and moving clips by asking is part of the ordinary Cutline membership. It's free for 7 days, then $14 a month.
+
+[Start the free trial](https://cutlineai.gumroad.com/l/cutline?wanted=true): free for 7 days, then $14 a month.
+
+## Related
+
+- [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html)
+- [Duck the music under the voice](/recipes/duck-music-under-voice-premiere-pro.html)
+- [AI editing without losing control](/guides/ai-editing-without-losing-control.html)
+
+---
+
 # Remove the pauses from a talking head in Premiere Pro with Claude
 
 Source: https://cutlineai.com/recipes/remove-pauses-from-talking-head-premiere-pro.html
