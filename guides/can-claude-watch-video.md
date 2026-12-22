@@ -19,7 +19,7 @@ So the question to ask isn't "can Claude watch this?" but "which frames and whic
 
 One image with many frames on it is the cheapest way to let Claude see a whole clip. If you have [ffmpeg](https://ffmpeg.org/) installed, this makes one from any video:
 
-`ffmpeg -i clip.mp4 -vf "fps=1/5,scale=480:-1,tile=4x3" -frames:v 1 sheet.jpg`
+`ffmpeg -i clip.mp4 -vf "fps=1/5, scale=480:-1, tile=4x3" -frames:v 1 sheet.jpg`
 
 That takes a frame every 5 seconds, shrinks each to 480 pixels wide and lays 12 of them out in a 4 by 3 grid, reading left to right. We ran it on a 60-second 1080p test clip: it made one 1920 by 810 image with all 12 frames, one every 5 seconds from the start.
 
@@ -39,7 +39,7 @@ This lists the time of every shot change in seconds:
 
 And this puts the first frame of the clip and the first frame after each cut on one sheet:
 
-`ffmpeg -i clip.mp4 -vf "select='eq(n\,0)+gt(scene\,0.3)',scale=480:-1,tile=4x3" -fps_mode vfr -frames:v 1 shots.jpg`
+`ffmpeg -i clip.mp4 -vf "select='eq(n\,0)+gt(scene\,0.3)', scale=480:-1, tile=4x3" -fps_mode vfr -frames:v 1 shots.jpg`
 
 We tried both on a 60-second test clip with hard cuts at 20 and 40 seconds. The first printed 20 and 40, and the second made one sheet with the three shots in order (the tiles it had no shot for came out black). Paste the list of times into your message with the sheet, so Claude knows which frame is which.
 
