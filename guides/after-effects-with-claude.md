@@ -79,7 +79,7 @@ For more on working this way, see [AI editing without losing control](/guides/ai
 
 ## Limits to know about
 
-- **Mac only** for now, and **Claude only** until ChatGPT support arrives.
+- **Mac only** for now.
 - **It's new.** Check each change, and keep your usual backups.
 - **The AI can misunderstand.** If a request is vague, it may change the wrong layer or property. Read the report and look at the frame.
 - **Masks are rectangles and ellipses.** Custom mask shapes are still drawn by hand.
@@ -107,7 +107,7 @@ Yes. Each Cutline change is one undo step in After Effects, so a single Cmd+Z ta
 
 ### Does it work with ChatGPT?
 
-Not yet. As of December 2026 Cutline works with the Claude desktop app only. ChatGPT support is coming soon.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 

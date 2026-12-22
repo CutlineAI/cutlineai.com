@@ -5,7 +5,7 @@
 - How it works: Cutline is an MCP server (Model Context Protocol) installed as a Claude desktop extension, plus a panel inside Premiere Pro and After Effects. It talks to the apps over a local connection on the Mac; media files stay on the computer, and still frames go to Claude only when it needs to see a shot.
 - What it does: more than 160 tools across both apps: cuts, trims, ripples, gaps and silences, markers, titles, effects, keyframes, audio ducking, project housekeeping, exports, and After Effects comps, layers, keyframes, expressions and the render queue.
 - Requirements: a Mac; the current Premiere Pro or After Effects from Creative Cloud (tested on the latest versions, October 2026); the Claude desktop app on a paid Claude plan.
-- Availability (October 2026): on sale now for Mac. $14 a month or $120 a year, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Coming soon: ChatGPT support, Windows, Cutline Colour, Cutline Review, an auto rough cut.
+- Availability (October 2026): on sale now for Mac. $14 a month or $120 a year, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, Cutline Review, an auto rough cut.
 - Contact: hello@cutlineai.com. Website: https://cutlineai.com
 - Cutline is independent software, not made by Adobe or Anthropic.
 
@@ -56,6 +56,39 @@ Don't like a change? Say "undo that" in Claude, or click **Undo last change** at
 - For more things to ask for, see [Commands](commands.html).
 - The [User guide](user-guide.html) covers everything in detail.
 - Email [hello@cutlineai.com](mailto:hello@cutlineai.com) with your Premiere Pro or After Effects version, what you typed and what happened.
+
+---
+
+# Cutline in ChatGPT
+
+Source: https://cutlineai.com/help/chatgpt.html
+
+Type the edit you want into the ChatGPT desktop app, and Cutline makes it in Premiere Pro or After Effects. You need a Mac, the ChatGPT desktop app, and Cutline already set up in the Claude app. The ChatGPT website and phone app can't reach Cutline.
+
+## Connect it
+
+1. In Premiere Pro or After Effects, choose **Window > Extensions > Cutline**. Open **Settings** from the page menu at the top right and click **Check for updates**. Quit Claude and open it again. Then go back to the panel's **Settings** and click **Reload panel**.
+2. In the panel, open **Settings** again, and click **Connect ChatGPT** on the ChatGPT row.
+3. Quit ChatGPT fully, not just the window, and open it again.
+4. Keep the panel open. In a ChatGPT chat, start with "Use Cutline to" and type your edit.
+
+## Try it
+
+Type this into ChatGPT:
+
+```
+Use Cutline to add a red marker at the playhead called "check audio"
+```
+
+Then type "undo that" and the marker goes.
+
+## Good to know
+
+- No ChatGPT row? Download Cutline again from your Gumroad library, double-click it to install it, then do step 1 again.
+- ChatGPT's own limits apply.
+- To disconnect, open **Settings**, click **Disconnect** on the ChatGPT row, then quit ChatGPT and open it again.
+- If you're happy using Claude, nothing changes.
+- Stuck? Email [hello@cutlineai.com](mailto:hello@cutlineai.com).
 
 ---
 
@@ -583,7 +616,11 @@ It can search YouTube, read a video's details and transcript, and watch a video 
 
 ### Which AI apps does it work with?
 
-The Claude desktop app. ChatGPT support is coming soon.
+The Claude desktop app, and the ChatGPT desktop app on a Mac.
+
+### Does it work with ChatGPT?
+
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Which Claude plan do I need?
 
@@ -855,7 +892,7 @@ Cutline runs on your own AI account. AI usage isn't included with Cutline.
 | --- | --- | --- |
 | **Claude desktop app** | Supported | A paid Claude plan is best: Pro, or Max for heavy editing. |
 
-ChatGPT support is coming soon.
+On a Mac, it also works with the ChatGPT desktop app. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 Tips for your AI allowance:
 
@@ -1041,7 +1078,6 @@ Before big batch edits, such as removing all the silences, Cutline saves a backu
 Know these limits before you rely on it.
 
 - **Mac only.** Windows is coming soon.
-- **Claude only.** ChatGPT support is coming soon.
 - **It runs on your own Claude plan.** A paid one is best, because the AI usage comes from it. Looking at frames and reading very long timelines use more of it.
 - **It's new.** Check each change, and keep your usual backups.
 - **The AI can misunderstand.** A vague request can land on the wrong clip or the wrong range. Check each edit, especially on real client work.
@@ -1067,7 +1103,7 @@ No. You double-click an installer, restart Premiere Pro and open the panel from 
 
 ### Does it work with ChatGPT?
 
-Not yet. As of December 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 
@@ -1181,7 +1217,7 @@ For more on working this way, see [AI editing without losing control](/guides/ai
 
 ## Limits to know about
 
-- **Mac only** for now, and **Claude only** until ChatGPT support arrives.
+- **Mac only** for now.
 - **It's new.** Check each change, and keep your usual backups.
 - **The AI can misunderstand.** If a request is vague, it may change the wrong layer or property. Read the report and look at the frame.
 - **Masks are rectangles and ellipses.** Custom mask shapes are still drawn by hand.
@@ -1209,7 +1245,7 @@ Yes. Each Cutline change is one undo step in After Effects, so a single Cmd+Z ta
 
 ### Does it work with ChatGPT?
 
-Not yet. As of December 2026 Cutline works with the Claude desktop app only. ChatGPT support is coming soon.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 
@@ -1767,7 +1803,7 @@ Cutline answers the checklist above like this.
 - Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
 
-Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app. A paid Claude plan is best. As of December 2026 it's available with a 7-day free trial, and ChatGPT support and Windows are coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
+Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app. A paid Claude plan is best. As of December 2026 it's available with a 7-day free trial, and Windows support is coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
 
 ## Questions people ask
 
@@ -1793,7 +1829,7 @@ That depends on the MCP server you install. Cutline keeps your media on your Mac
 
 ### Does MCP work with ChatGPT?
 
-MCP is an open standard that several AI apps support. As of December 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
+MCP is an open standard that several AI apps support. Cutline works with the Claude desktop app, and with the ChatGPT desktop app on a Mac. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ## Related guides
 

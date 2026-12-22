@@ -33,7 +33,7 @@ Cutline runs on your own AI account. AI usage isn't included with Cutline.
 | --- | --- | --- |
 | **Claude desktop app** | Supported | A paid Claude plan is best: Pro, or Max for heavy editing. |
 
-ChatGPT support is coming soon.
+On a Mac, it also works with the ChatGPT desktop app. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 Tips for your AI allowance:
 

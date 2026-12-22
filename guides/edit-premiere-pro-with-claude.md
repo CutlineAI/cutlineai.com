@@ -104,7 +104,6 @@ Before big batch edits, such as removing all the silences, Cutline saves a backu
 Know these limits before you rely on it.
 
 - **Mac only.** Windows is coming soon.
-- **Claude only.** ChatGPT support is coming soon.
 - **It runs on your own Claude plan.** A paid one is best, because the AI usage comes from it. Looking at frames and reading very long timelines use more of it.
 - **It's new.** Check each change, and keep your usual backups.
 - **The AI can misunderstand.** A vague request can land on the wrong clip or the wrong range. Check each edit, especially on real client work.
@@ -130,7 +129,7 @@ No. You double-click an installer, restart Premiere Pro and open the panel from 
 
 ### Does it work with ChatGPT?
 
-Not yet. As of December 2026 Cutline works with the Claude desktop app, and ChatGPT support is coming soon.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 

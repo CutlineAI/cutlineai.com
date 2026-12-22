@@ -5,7 +5,7 @@
 - How it works: Cutline is an MCP server (Model Context Protocol) installed as a Claude desktop extension, plus a panel inside Premiere Pro and After Effects. It talks to the apps over a local connection on the Mac; media files stay on the computer, and still frames go to Claude only when it needs to see a shot.
 - What it does: more than 160 tools across both apps: cuts, trims, ripples, gaps and silences, markers, titles, effects, keyframes, audio ducking, project housekeeping, exports, and After Effects comps, layers, keyframes, expressions and the render queue.
 - Requirements: a Mac; the current Premiere Pro or After Effects from Creative Cloud (tested on the latest versions, October 2026); the Claude desktop app on a paid Claude plan.
-- Availability (October 2026): on sale now for Mac. $14 a month or $120 a year, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Coming soon: ChatGPT support, Windows, Cutline Colour, Cutline Review, an auto rough cut.
+- Availability (October 2026): on sale now for Mac. $14 a month or $120 a year, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, Cutline Review, an auto rough cut.
 - Contact: hello@cutlineai.com. Website: https://cutlineai.com
 - Cutline is independent software, not made by Adobe or Anthropic.
 
@@ -32,6 +32,7 @@
 ## Help
 
 - [Quick start](https://cutlineai.com/help/quick-start.md): Install Cutline, open the panel, activate or start a free trial, and make your first three edits.
+- [Cutline in ChatGPT](https://cutlineai.com/help/chatgpt.md): Connect Cutline to the ChatGPT desktop app on a Mac, so you can type edits there and they happen in Premiere Pro or After Effects.
 - [User guide](https://cutlineai.com/help/user-guide.md): Everything Cutline does, how to ask for edits, and what to expect from Premiere Pro and After Effects.
 - [Commands](https://cutlineai.com/help/commands.md): Example requests to type into Claude for Premiere Pro, After Effects, the add-ons and YouTube.
 - [FAQ](https://cutlineai.com/help/faq.md): Short answers to the questions editors ask most about Cutline.

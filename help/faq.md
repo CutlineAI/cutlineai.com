@@ -37,7 +37,11 @@ It can search YouTube, read a video's details and transcript, and watch a video 
 
 ### Which AI apps does it work with?
 
-The Claude desktop app. ChatGPT support is coming soon.
+The Claude desktop app, and the ChatGPT desktop app on a Mac.
+
+### Does it work with ChatGPT?
+
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Which Claude plan do I need?
 
