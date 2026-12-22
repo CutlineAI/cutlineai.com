@@ -1,0 +1,28 @@
+/* Email sign-up forms. Own colours, so it reads the same on the home page and the tool pages. */
+.cl-card{position:relative;box-sizing:border-box;background:#141417;color:#F5F5F7;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:28px;margin:28px 0 0;text-align:left;font-family:inherit}
+.cl-card h2{margin:0;font-family:inherit;font-size:clamp(22px,2.4vw,28px)!important;line-height:1.15;letter-spacing:-.022em;text-transform:none;color:#F5F5F7}
+.cl-card p{margin:10px 0 0;font-size:16px;line-height:1.45;color:#A4A6AD;max-width:none}
+.cl-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.cl-field{flex:1 1 220px;display:block;font-size:14px;color:#A4A6AD}
+.cl-field span{display:block;margin-bottom:6px}
+.cl-field input{box-sizing:border-box;width:100%;font:inherit;font-size:16px;color:#F5F5F7;background:#000;border:1px solid rgba(255,255,255,.24);border-radius:10px;padding:11px 12px}
+.cl-tick{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:15px;line-height:1.4;color:#F5F5F7;cursor:pointer}
+.cl-tick input{width:20px;height:20px;flex:none;margin:0;accent-color:#fff}
+.cl-check:not(:empty){margin-top:14px}
+.cl-btn{margin-top:18px;font:inherit;font-weight:600;font-size:17px;color:#000;background:#fff;border:0;border-radius:999px;padding:12px 26px;cursor:pointer}
+.cl-btn[disabled]{opacity:.5;cursor:default}
+.cl-card .cl-small{font-size:13px;margin-top:12px}
+.cl-card .cl-small a{color:inherit}
+.cl-card .cl-err{color:#FF8A8D}
+.cl-card :focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cl-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cl-done{color:#F5F5F7;font-size:17px}
+.cl-dialog{margin:auto;border:0;padding:0;background:transparent;width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:20px}
+.cl-dialog::backdrop{background:rgba(0,0,0,.72)}
+.cl-dialog .cl-card{margin:0;background:#141417}
+.cl-x{position:absolute;right:10px;top:10px;width:36px;height:36px;font:400 24px/1 sans-serif;color:#A4A6AD;background:none;border:0;cursor:pointer}
+.cl-dialog h2{padding-right:30px}
+.cl-home{padding:24px 0 72px}
+.cl-home .cl-card{max-width:680px;margin:0 auto}
+@media (max-width:520px){.cl-card{padding:22px 18px}.cl-btn{width:100%}}
+@media print{.cl-forms,.cl-dialog,#cl-ex-all{display:none!important}}

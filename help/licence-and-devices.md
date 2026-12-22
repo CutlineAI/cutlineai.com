@@ -5,7 +5,7 @@ Start a 7-day free trial, activate your licence key, and move it between compute
 
 ## The free trial
 
-Monthly and yearly plans start with a 7-day free trial on Gumroad. You enter a card at checkout but pay nothing today, and your licence key arrives straight away. Cancel before day 7 in your Gumroad library and you won't be charged.
+The monthly plan starts with a 7-day free trial on Gumroad. You enter a card at checkout but pay nothing today, and your licence key arrives straight away. Cancel before day 7 in your Gumroad library and you won't be charged.
 
 ## Your licence key
 

@@ -41,7 +41,7 @@ The Claude desktop app, and the ChatGPT desktop app on a Mac.
 
 ### Does it work with ChatGPT?
 
-Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. Start your request with "Use Cutline to". [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Which Claude plan do I need?
 
@@ -61,7 +61,7 @@ No. You double-click the installer, restart your Adobe app, and open the panel f
 
 ### Do I need a licence key?
 
-Yes. Your licence key is in your Gumroad receipt and library, and it works on one computer at a time. Monthly and yearly plans start with a 7-day free trial, and you get your key straight away. See [Licence and devices](licence-and-devices.html).
+Yes. Your licence key is in your Gumroad receipt and library, and it works on one computer at a time. The monthly plan starts with a 7-day free trial, and you get your key straight away. See [Licence and devices](licence-and-devices.html).
 
 ## Your work and your data
 

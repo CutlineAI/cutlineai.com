@@ -52,7 +52,7 @@ For example, this takes every long pause out of an interview:
 
 The cuts are ordinary cuts you can change by hand. One click on **Undo last change** takes the whole change back. In Premiere Pro, Cutline also copies your sequence before a big batch of edits.
 
-It has limits too. It's Mac only. It works with the Claude desktop app, and a paid Claude plan is best. It costs $14 a month or $120 a year after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
+It has limits too. It's Mac only. It works with the Claude desktop app, and a paid Claude plan is best. It costs $14 a month after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
 
 [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers the setup and the full list of limits.
 

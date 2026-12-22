@@ -107,7 +107,7 @@ Yes. Each Cutline change is one undo step in After Effects, so a single Cmd+Z ta
 
 ### Does it work with ChatGPT?
 
-Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. Start your request with "Use Cutline to". [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 

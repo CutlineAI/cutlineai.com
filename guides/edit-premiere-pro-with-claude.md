@@ -129,7 +129,7 @@ No. You double-click an installer, restart Premiere Pro and open the panel from 
 
 ### Does it work with ChatGPT?
 
-Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. Start your request with "Use Cutline to". [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 

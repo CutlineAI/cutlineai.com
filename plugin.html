@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>The Cutline panel for Premiere Pro and After Effects | Cutline</title>
+<meta name="description" content="What the Cutline panel is: it sits beside your timeline in Premiere Pro and After Effects, makes the edits you ask Claude or ChatGPT for, and undoes the last in one click.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://cutlineai.com/plugin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cutline">
+<meta property="og:url" content="https://cutlineai.com/plugin.html">
+<meta property="og:title" content="The Cutline panel for Premiere Pro and After Effects | Cutline">
+<meta property="og:description" content="What the Cutline panel is: it sits beside your timeline in Premiere Pro and After Effects, makes the edits you ask Claude or ChatGPT for, and undoes the last in one click.">
+<meta property="og:image" content="https://cutlineai.com/img/og5.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@editcutline">
+<meta name="twitter:title" content="The Cutline panel for Premiere Pro and After Effects | Cutline">
+<meta name="twitter:description" content="What the Cutline panel is: it sits beside your timeline in Premiere Pro and After Effects, makes the edits you ask Claude or ChatGPT for, and undoes the last in one click.">
+<link rel="alternate" type="text/plain" href="https://cutlineai.com/llms.txt" title="Cutline for AI assistants"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cutlineai.com/#org","name":"Cutline","url":"https://cutlineai.com/","email":"hello@cutlineai.com","logo":"https://cutlineai.com/img/logo.png","sameAs":["https://www.instagram.com/editcutline/","https://x.com/editcutline","https://www.youtube.com/@CutlineAI","https://github.com/CutlineAI"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cutline","item":"https://cutlineai.com/"},{"@type":"ListItem","position":2,"name":"Plugin","item":"https://cutlineai.com/plugin.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"The Claude desktop app","acceptedAnswer":{"@type":"Answer","text":"This is where you type. The AI runs on your own account and plan. On a Mac, Cutline also works with the ChatGPT desktop app."}},{"@type":"Question","name":"The Cutline extension in Claude","acceptedAnswer":{"@type":"Answer","text":"A small background program that Claude starts for you. It passes requests between Claude and your Adobe apps, and installs updates. It has no window."}},{"@type":"Question","name":"The Cutline panel","acceptedAnswer":{"@type":"Answer","text":"A panel inside Premiere Pro and After Effects. It carries out each edit in the app and shows you what’s going on."}},{"@type":"Question","name":"A status light","acceptedAnswer":{"@type":"Answer","text":"Next to the name at the top. Green and Ready means Cutline can work in this app. Click it to jump to the Home page, which says what to do if it isn’t."}},{"@type":"Question","name":"A menu","acceptedAnswer":{"@type":"Answer","text":"At the top right, showing which page you’re on. It lists Home, a page for each add-on you’ve switched on that has one, then Add-ons, History and Settings."}},{"@type":"Question","name":"What Cutline is looking at","acceptedAnswer":{"@type":"Answer","text":"The bar along the bottom shows the open sequence or comp, the playhead timecode (click it to copy), and how many clips or layers are selected."}},{"@type":"Question","name":"Undo last change","acceptedAnswer":{"@type":"Answer","text":"Also in the bottom bar, greyed out until Cutline has changed something. It takes back the whole last change in one go, even if it was dozens of cuts."}},{"@type":"Question","name":"Add-ons","acceptedAnswer":{"@type":"Answer","text":"Lists the add-ons you can use. Nothing is on until you click Add, and Remove takes it away again."}},{"@type":"Question","name":"History","acceptedAnswer":{"@type":"Answer","text":"Everything Cutline looked at or changed in this app this session, newest first. Each line says Edit, Look or Failed."}},{"@type":"Question","name":"Settings","acceptedAnswer":{"@type":"Answer","text":"The connection status and versions, a Check for updates button, and Reload panel if something looks stuck."}},{"@type":"Question","name":"Do I have to keep the panel open?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cutline can only work in an app while its panel is open there. Docked is fine."}},{"@type":"Question","name":"Does it work in both Premiere Pro and After Effects?","acceptedAnswer":{"@type":"Answer","text":"Yes. The panel looks the same in both and rearranges itself for however you dock it: narrow, wide, or short under the timeline. You can use one app or both."}},{"@type":"Question","name":"Does the panel upload my footage?","acceptedAnswer":{"@type":"Answer","text":"No. Cutline never uploads your media files, and the connection between your AI app and your Adobe apps stays on your computer. What you type and the results of each step go to your own AI provider, because that’s where the AI runs."}},{"@type":"Question","name":"Will it save over my project?","acceptedAnswer":{"@type":"Answer","text":"No. Cutline only saves when you ask it to."}},{"@type":"Question","name":"How do updates work?","acceptedAnswer":{"@type":"Answer","text":"Automatically, in the background. Updates are signed, so only genuine Cutline updates install, and the panel reloads itself when one arrives."}},{"@type":"Question","name":"What do I need to run it?","acceptedAnswer":{"@type":"Answer","text":"A Mac, Premiere Pro or After Effects, and the Claude desktop app, with a paid Claude plan recommended. On a Mac, it also works with the ChatGPT desktop app. See the requirements, or the prices."}}]}]}</script>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="home5/fonts.css?v=1797963752">
+<link rel="stylesheet" href="home5/home5.css?v=1797963752">
+<link rel="stylesheet" href="home5/more-pages.css?v=1797963752">
+</head>
+<body class="mp">
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="nav"><div class="nav-in">
+ <a class="brand" href="index.html" aria-label="Cutline home"><svg viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#F5F5F7"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#F5F5F7"/></svg><span>Cutline</span></a>
+ <nav aria-label="Main"><a href="index.html#new">New in 1.2</a><a href="index.html#jobs">Features</a><a href="index.html#panel">Plugin</a><a href="index.html#addons">Add-ons</a><a href="index.html#prices">Prices</a></nav>
+ <a class="btn pill sm" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free</a>
+</div></header>
+<template id="boxing-t"><aside id="boxing" aria-label="Boxing Day offer"><div class="bx"><p><strong>Boxing Day: your first month is $7.</strong><span>Then $14 a month. Ends Monday 28 December.</span></p><a href="https://cutlineai.gumroad.com/l/cutline/BOXING7">Start free</a></div></aside></template>
+<style>#boxing{padding:12px 16px;position:relative;z-index:1}header.nav+#boxing{padding-top:68px;background:#000}#boxing .bx{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:16px 22px;border:1px solid #2a2a2d;border-radius:16px;background:#141417;color:#f5f5f7;text-align:left}#boxing p{margin:0;font-size:17px;line-height:1.45}#boxing strong{display:block;font-weight:600}#boxing span{color:#a5a7ae}#boxing a{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#f5f5f7;color:#000;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}</style>
+<script>(function(){var from=Date.UTC(2026,11,26),to=Date.UTC(2026,11,28,23,59,59);
+var now0=Date.now();if(now0<from||now0>to)return;
+var t=document.getElementById("boxing-t");t.parentNode.insertBefore(t.content.cloneNode(true),t);
+function fix(a){try{var now=Date.now();if(now>to){if(a.dataset.was)a.href=a.dataset.was;return}
+var u=new URL(a.href);if(now<from||u.hostname!=="cutlineai.gumroad.com"||u.pathname!=="/l/cutline")return;
+a.dataset.was=a.href;u.searchParams.delete("wanted");u.pathname="/l/cutline/BOXING7";a.href=u.href}catch(e){}}
+function all(){Array.prototype.forEach.call(document.querySelectorAll("a[href]"),fix)}
+document.addEventListener("DOMContentLoaded",all);
+["pointerdown","click","auxclick","contextmenu"].forEach(function(n){document.addEventListener(n,function(e){var a=e.target.closest&&e.target.closest("a[href]");if(a)fix(a)},true)})})()</script>
+
+<main id="main">
+<section class="m-head">
+ <div class="wrap wide">
+  <h1>The Cutline panel.</h1>
+  <p class="lede">It sits next to your timeline in Premiere Pro and After Effects. It carries out each edit you ask Claude or ChatGPT for, and shows you what it did.</p>
+  <div class="m-acts"><a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free for 7 days</a><a class="alt" href="features.html">See everything it can do</a></div>
+ </div>
+</section>
+
+<section class="m-sec" aria-labelledby="home-h">
+ <div class="wrap wide">
+  <div class="m-split">
+   <div>
+    <h2 id="home-h">Pick a picture. <span class="g">Paste it into Claude or ChatGPT.</span></h2>
+    <p class="what">The Home page is full of ideas for things to ask, shown as tiles with a small picture of the edit. Search them, or pick a category: All, Cutting, Audio, Graphics, Output or Ask. Click a tile to copy its request, then paste it into Claude or ChatGPT and reword it to suit.</p>
+    <ul class="m-list"><li><b>The tiles are only examples.</b> You can ask for any edit in your own words.</li><li><b>Your last change</b> is one click from undone.</li><li><b>Every edit is normal clips,</b> keyframes and markers, so you can change any of it by hand.</li></ul>
+   </div>
+   <figure class="m-pic"><img src="home5/media/panel-home@2x.png" width="880" height="1520" alt="The Cutline panel: picture cards for requests such as Cut a section, Close the gaps and Duck the music, with the open sequence and an Undo button along the bottom"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="m-sec" aria-labelledby="parts-h">
+ <div class="wrap">
+  <h2 id="parts-h">Three parts. <span class="g">One place to type.</span></h2>
+  <dl class="m-three">
+   <div><dt>The Claude desktop app</dt><dd>This is where you type. The AI runs on your own account and plan. On a Mac, Cutline also works with the ChatGPT desktop app.</dd></div>
+   <div><dt>The Cutline extension in Claude</dt><dd>A small background program that Claude starts for you. It passes requests between Claude and your Adobe apps, and installs updates. It has no window.</dd></div>
+   <div><dt>The Cutline panel</dt><dd>A panel inside Premiere Pro and After Effects. It carries out each edit in the app and shows you what&rsquo;s going on.</dd></div>
+  </dl>
+  <p class="m-note">Open it from <b>Window &gt; Extensions &gt; Cutline</b> in each app, dock it somewhere out of the way, and keep it open while you work. Cutline can only work in an app while its panel is open there. Installing is a double-click: no Terminal and no Adobe developer settings. The steps are in the <a href="help/quick-start.html">quick start</a>.</p>
+ </div>
+</section>
+
+<section class="m-sec" aria-labelledby="bar-h">
+ <div class="wrap">
+  <h2 id="bar-h">Always in view. <span class="g">Top and bottom.</span></h2>
+  <dl class="m-pages">
+   <div><dt>A status light</dt><dd>Next to the name at the top. Green and <b>Ready</b> means Cutline can work in this app. Click it to jump to the Home page, which says what to do if it isn&rsquo;t.</dd></div>
+   <div><dt>A menu</dt><dd>At the top right, showing which page you&rsquo;re on. It lists Home, a page for each add-on you&rsquo;ve switched on that has one, then Add-ons, History and Settings.</dd></div>
+   <div><dt>What Cutline is looking at</dt><dd>The bar along the bottom shows the open sequence or comp, the playhead timecode (click it to copy), and how many clips or layers are selected.</dd></div>
+   <div><dt>Undo last change</dt><dd>Also in the bottom bar, greyed out until Cutline has changed something. It takes back the whole last change in one go, even if it was dozens of cuts.</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="m-sec" aria-labelledby="pages-h">
+ <div class="wrap wide">
+  <div class="m-split flip">
+   <div>
+    <h2 id="pages-h">Every page <span class="g">is in one menu.</span></h2>
+    <dl class="m-pages" style="grid-template-columns:minmax(0,1fr);margin-top:28px">
+     <div><dt>Add-ons</dt><dd>Lists the add-ons you can use. Nothing is on until you click Add, and Remove takes it away again.</dd></div>
+     <div><dt>History</dt><dd>Everything Cutline looked at or changed in this app this session, newest first. Each line says Edit, Look or Failed.</dd></div>
+     <div><dt>Settings</dt><dd>The connection status and versions, a Check for updates button, and Reload panel if something looks stuck.</dd></div>
+    </dl>
+   </div>
+   <figure class="m-pic"><img src="img/more/context.png" width="880" height="1520" loading="lazy" alt="The Context page in the Cutline panel: a place to drop briefs and notes, and the three files it reads for this project"></figure>
+  </div>
+  <p class="m-note">Add-ons get their own page in the menu once they&rsquo;re on. The picture is Context, which reads your briefs before it edits. <a href="index.html#addons">See the add-ons</a>.</p>
+ </div>
+</section>
+
+<section class="m-sec m-qa" aria-labelledby="qa-h">
+ <div class="wrap">
+  <h2 id="qa-h">Questions about the panel.</h2>
+  <dl>
+   <dt>Do I have to keep the panel open?</dt>
+   <dd>Yes. Cutline can only work in an app while its panel is open there. Docked is fine.</dd>
+   <dt>Does it work in both Premiere Pro and After Effects?</dt>
+   <dd>Yes. The panel looks the same in both and rearranges itself for however you dock it: narrow, wide, or short under the timeline. You can use one app or both.</dd>
+   <dt>Does the panel upload my footage?</dt>
+   <dd>No. Cutline never uploads your media files, and the connection between your AI app and your Adobe apps stays on your computer. What you type and the results of each step go to your own AI provider, because that&rsquo;s where the AI runs.</dd>
+   <dt>Will it save over my project?</dt>
+   <dd>No. Cutline only saves when you ask it to.</dd>
+   <dt>How do updates work?</dt>
+   <dd>Automatically, in the background. Updates are signed, so only genuine Cutline updates install, and the panel reloads itself when one arrives.</dd>
+   <dt>What do I need to run it?</dt>
+   <dd>A Mac, Premiere Pro or After Effects, and the Claude desktop app, with a paid Claude plan recommended. On a Mac, it also works with the ChatGPT desktop app. See the <a href="help/requirements.html">requirements</a>, or the <a href="index.html#prices">prices</a>.</dd>
+  </dl>
+ </div>
+</section>
+
+<section class="m-close" aria-labelledby="close-h">
+ <div class="wrap">
+  <h2 id="close-h">Try it free for 7 days.</h2>
+  <a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Start the free trial</a>
+  <p>Cancel before day 7 and you pay nothing. <a href="index.html#prices">See the prices</a>.</p>
+ </div>
+</section>
+
+</main>
+
+<footer class="foot"><div class="wrap">
+ <div class="cols">
+  <div class="fb"><a class="brand" href="index.html" aria-label="Cutline home"><svg viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#F5F5F7"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#F5F5F7"/></svg><span>Cutline</span></a></div>
+  <nav aria-label="Product"><h3>Product</h3><a href="features.html">Features</a><a href="plugin.html">Plugin</a><a href="index.html#addons">Add-ons</a><a href="index.html#prices">Prices</a><a href="whats-new.html">What&rsquo;s new</a></nav>
+  <nav aria-label="Learn"><h3>Learn</h3><a href="guides/index.html">Guides</a><a href="recipes/index.html">Recipes</a><a href="help/index.html">Help</a><a href="help/requirements.html">Requirements</a></nav>
+  <nav aria-label="Legal"><h3>Legal</h3><a href="legal/terms.html">Terms</a><a href="legal/licence.html">Licence</a><a href="legal/privacy.html">Privacy</a><a href="legal/refunds.html">Refunds</a></nav>
+  <div><h3>Contact</h3><a href="mailto:hello@cutlineai.com">hello@cutlineai.com</a><a href="https://www.instagram.com/editcutline/" rel="me">Instagram</a><a href="https://x.com/editcutline" rel="me">X</a><a href="https://www.youtube.com/@CutlineAI" rel="me">YouTube</a></div>
+ </div>
+ <p class="tm">Cutline is independent software. Adobe, Premiere Pro and After Effects are trademarks of Adobe. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI. Cutline isn&rsquo;t made, endorsed or sponsored by any of them. &copy; 2026 Cutline.</p>
+</div></footer><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
+<script src="/assets/utm.js?v=1797963752" defer></script>
+</body>
+</html>

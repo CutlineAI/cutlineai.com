@@ -3,13 +3,13 @@
 What Cutline and this website collect, why, and what you can ask us to do with it.
 
 
-Version 2026-11-30. Last updated 30 November 2026.
+Version 2026-12-22. Last updated 22 December 2026.
 
 ## The short version
 
 - Your footage and projects stay on your computer. Cutline never uploads your media.
 - What you type, and what Cutline reports back, goes to your own AI provider, because that's where the AI runs. We never see it.
-- We see very little: your email if you buy or write to us, and a scrambled (hashed) copy of your licence key, a random device ID and your computer's name when Cutline checks your licence.
+- We see very little: your email if you buy or write to us, your name and email if you sign up for something free, and a scrambled (hashed) copy of your licence key, a random device ID and your computer's name when Cutline checks your licence.
 - No cookies and no advertising, on this site or in Cutline. Cutline itself has no analytics. This website counts page views without cookies, and we only see totals.
 
 ## Who we are
@@ -60,9 +60,27 @@ There are **no usage analytics**. Cutline doesn't report how you use it.
 
 Gumroad sells Cutline and takes your payment. Gumroad shares your name, email address, country, what you bought and your licence key with us. We never see your card details. We use this to give you your licence, send you important emails about it (such as price changes or problems with an update), and keep tax and accounting records.
 
+## News and offers by email
+
+If you buy Cutline or start a free trial, we may email you news and offers about Cutline and its add-ons, unless you tick the box at checkout that says you don't want them. We use your name, email address and country, what you bought and your answer to the box, which Gumroad shares with us. Every email has a link to stop them, or you can email hello@cutlineai.com. If you start a free trial at checkout and don't join, we keep your name and email address for this until you ask us to stop. If you stop, we keep your address marked so that we don't email you again. If you bought or started a trial before we added the box, we won't send you offers unless you ask for them. If we use a mailing service to send these, we'll name it here first.
+
 ## This website
 
-This site is hosted on GitHub Pages. GitHub records visitors' IP addresses in its server logs for security. The fonts come from Google Fonts, so your browser sends your IP address to Google when a page loads. The home page loads Gumroad's checkout script, so the buy buttons can open Gumroad's checkout on our page; Gumroad's privacy policy covers anything you enter there. The site sets no cookies. To see how many people visit and which pages they read, it uses Cloudflare Web Analytics, which works without cookies. When a page loads, your browser sends Cloudflare the page address, the page you came from, your browser and device type, and your IP address, which Cloudflare uses to work out your country. Cloudflare says it does not use this to identify or follow individual visitors. We only see totals.
+This site is hosted on GitHub Pages. GitHub records visitors' IP addresses in its server logs for security. The fonts come from Google Fonts, so your browser sends your IP address to Google when a page loads. The buy buttons take you to Gumroad's checkout; Gumroad's privacy policy covers anything you enter there. The site sets no cookies. If you arrive from one of our links or ads, we add its name to the Buy button's address, so Gumroad can show which one led to a sale. This site stores nothing to do that. To see how many people visit and which pages they read, it uses Cloudflare Web Analytics, which works without cookies. When a page loads, your browser sends Cloudflare the page address, the page you came from, your browser and device type, and your IP address, which Cloudflare uses to work out your country. Cloudflare says it does not use this to identify or follow individual visitors. We only see totals.
+
+If you ask to hear about Cutline for Windows, we keep your email address, the date and the words shown on the box, to tell you. We don't send you offers. It's stored with Cloudflare, with a copy on our own computer, and you can ask us to delete it.
+
+Whichever list you're on, if you ask us to delete you, we delete your details and keep only the date and a scrambled code made from your address, so an old file can't add you back.
+
+## Free tools and sign-ups
+
+Some free things ask for your name and email before you take them, and you can also sign up on the home page, at the end of an article or beside a free tool. We keep your name, your email address, the date, which form you used, the words shown on it, and whether you said yes to marketing. The list is stored with Cloudflare, with a copy on our own computer. We don't keep your IP address with it; it's used briefly to stop abuse of the forms.
+
+For these sign-ups, we only send news and offers if you asked for them, by ticking the box or pressing a button that says so, and each one has a way to stop. If you stop, we keep your address marked so that we don't email you again. You can ask us to delete it. If we use a mailing service to send these, we'll name it here first.
+
+To keep bots out, the forms use Cloudflare Turnstile. When you use one, your browser loads it from Cloudflare, which receives your IP address and details about your browser and the page, and uses them to tell people from bots. Cloudflare also uses them to improve that check, as its [Turnstile privacy terms](https://www.cloudflare.com/turnstile-privacy-policy/) explain.
+
+Your browser remembers that you've signed up, so the page doesn't ask again. That note stays on your device. It isn't a cookie and isn't sent to us.
 
 ## Instagram comments and messages
 
@@ -80,9 +98,13 @@ If you write to hello@cutlineai.com, we use what you send to answer you. If you 
 - To keep tax and accounting records: because the law requires it.
 - To answer your emails and keep Cutline secure: because we have a legitimate interest in doing so.
 - To read and fix the bug reports and suggestions you choose to send: because we have a legitimate interest in improving Cutline.
+- To send customers news and offers about our own products: because we have a legitimate interest in telling them about what we make, and the email rules allow it when they could say no.
 - To send the link you asked for when you comment a keyword on Instagram: because you asked for it, and we have a legitimate interest in answering.
+- To give you a free download and keep a record of who has it: because we have a legitimate interest in knowing who uses our free things.
+- To send you news and offers: because you said yes, which you can take back at any time.
+- To keep bots off the sign-up forms: because we have a legitimate interest in stopping abuse.
 
-We'll only send you marketing email if you've asked for it, and you can stop it at any time.
+We'll only send you marketing email if you've asked for it, or if you're a customer who could have said no at checkout and didn't. You can stop it at any time.
 
 ## How long we keep it
 
@@ -92,16 +114,18 @@ We'll only send you marketing email if you've asked for it, and you can stop it 
 | Licence move times | 30 days, rolling |
 | Gumroad's licence answer | 12 hours |
 | Free trial records, including the hashed network IP | 31 days |
+| Name and email address, for news and offers | Until you ask us to stop, then only the stop mark |
 | Record of accepting these terms | While your licence is active, then 6 years |
 | Hashed email, add-on name, add-on licence key and dates, for an add-on you bought on its own | Until you ask us to delete it |
 | Purchase and tax records | 6 years, as UK tax law requires |
 | Support emails | 2 years after the conversation ends |
 | Instagram comment IDs from keyword comments | 8 days |
+| Free download and sign-up records | Until you ask us to delete them. If you stop our emails, your address stays marked so we don't email you again |
 | Bug reports and suggestions you send | Until we've read them, at most 180 days |
 
 ## Who else handles it
 
-We use a few providers to run Cutline: Gumroad (sales), Cloudflare (licence service, website visit counts, Instagram link replies and email forwarding), Meta (Instagram), GitHub (updates and this website) and Google (fonts). Some of them process data in the United States. Where they do, they protect it with the safeguards UK law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.
+We use a few providers to run Cutline: Gumroad (sales), Cloudflare (licence service, the sign-up list and its bot check, website visit counts, Instagram link replies and email forwarding), Meta (Instagram), GitHub (updates and this website) and Google (fonts). Some of them process data in the United States. Where they do, they protect it with the safeguards UK law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.
 
 We never sell your data.
 

@@ -5,7 +5,7 @@
 - How it works: Cutline is an MCP server (Model Context Protocol) installed as a Claude desktop extension, plus a panel inside Premiere Pro and After Effects. It talks to the apps over a local connection on the Mac; media files stay on the computer, and still frames go to Claude only when it needs to see a shot.
 - What it does: more than 160 tools across both apps: cuts, trims, ripples, gaps and silences, markers, titles, effects, keyframes, audio ducking, project housekeeping, exports, and After Effects comps, layers, keyframes, expressions and the render queue.
 - Requirements: a Mac; the current Premiere Pro or After Effects from Creative Cloud (tested on the latest versions, October 2026); the Claude desktop app on a paid Claude plan.
-- Availability (October 2026): on sale now for Mac. $14 a month or $120 a year, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, Cutline Review, an auto rough cut.
+- Availability (October 2026): on sale now for Mac. $14 a month, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, Cutline Review, an auto rough cut.
 - Contact: hello@cutlineai.com. Website: https://cutlineai.com
 - Cutline is independent software, not made by Adobe or Anthropic.
 
@@ -620,7 +620,7 @@ The Claude desktop app, and the ChatGPT desktop app on a Mac.
 
 ### Does it work with ChatGPT?
 
-Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. Start your request with "Use Cutline to". [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Which Claude plan do I need?
 
@@ -640,7 +640,7 @@ No. You double-click the installer, restart your Adobe app, and open the panel f
 
 ### Do I need a licence key?
 
-Yes. Your licence key is in your Gumroad receipt and library, and it works on one computer at a time. Monthly and yearly plans start with a 7-day free trial, and you get your key straight away. See [Licence and devices](licence-and-devices.html).
+Yes. Your licence key is in your Gumroad receipt and library, and it works on one computer at a time. The monthly plan starts with a 7-day free trial, and you get your key straight away. See [Licence and devices](licence-and-devices.html).
 
 ## Your work and your data
 
@@ -917,7 +917,7 @@ Source: https://cutlineai.com/help/licence-and-devices.html
 
 ## The free trial
 
-Monthly and yearly plans start with a 7-day free trial on Gumroad. You enter a card at checkout but pay nothing today, and your licence key arrives straight away. Cancel before day 7 in your Gumroad library and you won't be charged.
+The monthly plan starts with a 7-day free trial on Gumroad. You enter a card at checkout but pay nothing today, and your licence key arrives straight away. Cancel before day 7 in your Gumroad library and you won't be charged.
 
 ## Your licence key
 
@@ -1103,7 +1103,7 @@ No. You double-click an installer, restart Premiere Pro and open the panel from 
 
 ### Does it work with ChatGPT?
 
-Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. Start your request with "Use Cutline to". [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 
@@ -1245,7 +1245,7 @@ Yes. Each Cutline change is one undo step in After Effects, so a single Cmd+Z ta
 
 ### Does it work with ChatGPT?
 
-Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
+Yes, on a Mac, with the ChatGPT desktop app, not the website or phone app. In the panel, open Settings and click Connect ChatGPT, quit ChatGPT fully, open it again and keep the panel open. Start your request with "Use Cutline to". [Cutline in ChatGPT](/help/chatgpt.html) has the steps.
 
 ### Is my footage uploaded?
 
@@ -1323,7 +1323,7 @@ For example, this takes every long pause out of an interview:
 
 The cuts are ordinary cuts you can change by hand. One click on **Undo last change** takes the whole change back. In Premiere Pro, Cutline also copies your sequence before a big batch of edits.
 
-It has limits too. It's Mac only. It works with the Claude desktop app, and a paid Claude plan is best. It costs $14 a month or $120 a year after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
+It has limits too. It's Mac only. It works with the Claude desktop app, and a paid Claude plan is best. It costs $14 a month after a 7-day free trial, and the trial asks for a card. For a single cut, your keyboard is quicker.
 
 [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) covers the setup and the full list of limits.
 
@@ -1475,7 +1475,7 @@ So the choice is mostly about which allowance you'd rather spend.
 - **If you have Creative Cloud Pro and don't pay for Claude,** try Adobe's Assistant first. It's already in your plan, and it does things Cutline doesn't, such as transcripts and generated video.
 - **If you already pay for Claude and have a 25-credit Adobe plan,** routine timeline work through Cutline won't touch your Adobe credits. For example: `Remove every pause longer than 0.4 seconds on A1 in this sequence and close the gaps.`
 
-Cutline's limits: it's Mac only, it works with the Claude desktop app, a paid Claude plan is best, and it costs $14 a month or $120 a year after a 7-day free trial that asks for a card. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) has the full list.
+Cutline's limits: it's Mac only, it works with the Claude desktop app, a paid Claude plan is best, and it costs $14 a month after a 7-day free trial that asks for a card. [How to edit in Premiere Pro with Claude](/guides/edit-premiere-pro-with-claude.html) has the full list.
 
 ## Questions people ask
 

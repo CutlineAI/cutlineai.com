@@ -3,7 +3,7 @@
 How buying Cutline works, and the rules for using this website.
 
 
-Last updated 28 October 2026.
+Last updated 22 December 2026.
 
 These terms cover this website and buying Cutline. Using Cutline itself is covered by the [licence agreement](licence.html). Questions go to hello@cutlineai.com.
 
@@ -22,6 +22,7 @@ Gumroad sells Cutline on our behalf as the merchant of record, so your purchase,
 - **Founding Edition** is a one-off payment for a lifetime licence, limited to the first 50 sold. It includes every future update to Cutline and the Context and Podcast Cut add-ons. The [licence agreement](licence.html) explains what "lifetime" covers, including when Adobe or AI apps change.
 - **Add-ons.** The Cutline membership includes the Context add-on. Add-ons bought on their own unlock automatically when you buy them with the same email address as your main licence.
 - **Free trials** last for the period shown at checkout. If a trial asks for payment details and you don't cancel before it ends, your first payment is taken when it ends.
+- **News and offers.** When you buy Cutline or start a free trial, we may email you about Cutline and its add-ons, unless you tick the box at checkout that says you don't want them. Every email has a link to stop them. Our [privacy policy](privacy.html) says more.
 
 ## Your right to cancel
 
