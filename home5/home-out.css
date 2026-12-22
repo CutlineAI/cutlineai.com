@@ -67,6 +67,7 @@
   .hero-b h1{font-size:clamp(56px,9.4vw,108px)}
 }
 @media (max-width:860px){
+  .hb-mac{display:block}
   .hero-b{height:auto;min-height:100vh;min-height:100svh;max-height:none;padding:calc(var(--nav) + 14px) 0 22px}
   .hero-b::after{background:linear-gradient(180deg,rgba(0,0,0,.3) 0,rgba(0,0,0,.14) 40%,rgba(0,0,0,.45) 78%,#000 100%)}
   .hb-in{grid-template-columns:1fr;gap:clamp(18px,3svh,36px);text-align:center}

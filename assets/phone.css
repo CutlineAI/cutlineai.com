@@ -1,0 +1,33 @@
+/* Phone-only extras. Put on the pages by site-build/phone.py. Nothing here shows or changes on a desktop. */
+.to-mac,.ph-end,.top nav a.ph-prices{display:none}
+
+/* Send it to my Mac: touch phones only */
+@media (pointer:coarse) and (max-width:760px),(pointer:coarse) and (max-height:500px){
+  .to-mac{display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:#fff;font-size:17px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:rgba(255,255,255,.5)}
+  .ph-end{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:36px}
+  .hb-act .to-mac{flex-basis:100%;margin-top:-6px}
+}
+
+@media (max-width:760px){
+  .ph-end{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:36px}
+  .ph-end .ph-trial{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:#F5F5F7;color:#000;font-size:17px;font-weight:500;text-decoration:none;white-space:nowrap}
+  /* the trial link inside a guide's text: a taller tap area, same layout */
+  body article a[href^="https://cutlineai.gumroad.com/l/cutline"]:not(.plan):not(.ph-trial){padding-block:14px}
+}
+
+@media (max-width:640px){
+  .top nav a.ph-prices{display:inline-flex;align-items:center;min-height:44px}
+  /* the features list: each row stacks, so nothing runs off the side */
+  .edl-scroll{overflow:visible}
+  .edl,.edl tbody{display:block;width:100%;min-width:0}
+  .edl thead{display:none}
+  .edl tr{display:grid;grid-template-columns:auto auto minmax(0,1fr);column-gap:10px;padding:12px 0;border-bottom:1px solid #1C1C20}
+  .edl tr td:nth-child(n){display:block;width:auto;min-width:0;padding:0;border:0;white-space:normal;font-size:13px}
+  .edl tr td:nth-child(3){grid-column:1/-1;grid-row:1;margin-bottom:4px;font-size:16px}
+  .edl tr.cmt{display:block;padding:26px 0 10px}
+}
+
+@media (max-width:860px){
+  /* guides, recipes, free tools: the article first, the list after it */
+  .docgrid .side[aria-label="Guides"],.docgrid .side[aria-label="Recipes"],.docgrid .side[aria-label="Free tools"]{order:2;margin-top:28px}
+}
