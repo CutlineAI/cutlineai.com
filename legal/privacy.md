@@ -3,7 +3,7 @@
 What Cutline and this website collect, why, and what you can ask us to do with it.
 
 
-Version 2026-12-22. Last updated 22 December 2026.
+Version 2026-12-22. Last updated 23 December 2026.
 
 ## The short version
 
@@ -62,7 +62,7 @@ Gumroad sells Cutline and takes your payment. Gumroad shares your name, email ad
 
 ## News and offers by email
 
-If you buy Cutline or start a free trial, we may email you news and offers about Cutline and its add-ons, unless you tick the box at checkout that says you don't want them. We use your name, email address and country, what you bought and your answer to the box, which Gumroad shares with us. Every email has a link to stop them, or you can email hello@cutlineai.com. If you start a free trial at checkout and don't join, we keep your name and email address for this until you ask us to stop. If you stop, we keep your address marked so that we don't email you again. If you bought or started a trial before we added the box, we won't send you offers unless you ask for them. If we use a mailing service to send these, we'll name it here first.
+If you buy Cutline or start a free trial, we may email you news and offers about Cutline and its add-ons, unless you tick the box at checkout that says you don't want them. We use your name, email address and country, what you bought and your answer to the box, which Gumroad shares with us. Every email has a link to stop them, or you can email hello@cutlineai.com. If you start a free trial at checkout and don't join, we keep your name and email address for this until you ask us to stop. If you stop, we keep your address marked so that we don't email you again. If you bought or started a trial before we added the box, we won't send you offers unless you ask for them. We send them with Kit (kit.com). Kit keeps your email address for us, in the United States, and shows us whether an email arrived, was opened or clicked, and whether you unsubscribed.
 
 ## This website
 
@@ -76,7 +76,7 @@ Whichever list you're on, if you ask us to delete you, we delete your details an
 
 Some free things ask for your name and email before you take them, and you can also sign up on the home page, at the end of an article or beside a free tool. We keep your name, your email address, the date, which form you used, the words shown on it, and whether you said yes to marketing. The list is stored with Cloudflare, with a copy on our own computer. We don't keep your IP address with it; it's used briefly to stop abuse of the forms.
 
-For these sign-ups, we only send news and offers if you asked for them, by ticking the box or pressing a button that says so, and each one has a way to stop. If you stop, we keep your address marked so that we don't email you again. You can ask us to delete it. If we use a mailing service to send these, we'll name it here first.
+For these sign-ups, we only send news and offers if you asked for them, by ticking the box or pressing a button that says so, and each one has a way to stop. If you stop, we keep your address marked so that we don't email you again. You can ask us to delete it.
 
 To keep bots out, the forms use Cloudflare Turnstile. When you use one, your browser loads it from Cloudflare, which receives your IP address and details about your browser and the page, and uses them to tell people from bots. Cloudflare also uses them to improve that check, as its [Turnstile privacy terms](https://www.cloudflare.com/turnstile-privacy-policy/) explain.
 
@@ -125,7 +125,7 @@ We'll only send you marketing email if you've asked for it, or if you're a custo
 
 ## Who else handles it
 
-We use a few providers to run Cutline: Gumroad (sales), Cloudflare (licence service, the sign-up list and its bot check, website visit counts, Instagram link replies and email forwarding), Meta (Instagram), GitHub (updates and this website) and Google (fonts). Some of them process data in the United States. Where they do, they protect it with the safeguards UK law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.
+We use a few providers to run Cutline: Gumroad (sales), Cloudflare (licence service, the sign-up list and its bot check, website visit counts, Instagram link replies and email forwarding), Kit (news and offer emails), Meta (Instagram), GitHub (updates and this website) and Google (fonts). Some of them process data in the United States. Where they do, they protect it with the safeguards UK law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.
 
 We never sell your data.
 
