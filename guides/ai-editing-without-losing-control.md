@@ -2,7 +2,7 @@
 
 How to use AI in Premiere Pro and After Effects while you keep the creative decisions: practical habits, and how Cutline is built for them.
 
-The way to use AI in an edit without losing control is to keep the decisions and hand off the clicks. You decide what the cut should be, ask for it in specific terms, and check each change before moving on. Cutline is built for this: you type requests into the Claude desktop app, it makes them as ordinary edits in your open Premiere Pro or After Effects project, reports what changed, and lets you undo the whole change in one click.
+The way to use AI in an edit without losing control is to keep the decisions and hand off the clicks. You decide what the cut should be, ask for it in specific terms, and check each change before moving on. Cutline is built for this: you type requests into the Claude desktop app, it makes them as ordinary edits in your open Premiere Pro or After Effects project, reports what changed, and can take back its cuts, trims and moves in one click.
 
 ## Three ways to work
 
@@ -22,7 +22,7 @@ Control comes down to four things.
 
 - **You make the creative calls.** What stays, what goes, where the cut lands, how the music sits.
 - **You can see what changed.** Every change is visible and explained, with nothing hidden in a new file.
-- **You can take it back.** Any change can be undone cleanly, even a big one.
+- **You can get back.** You know how to return to where you were, by undoing the change, setting it back, or opening a copy made first.
 - **The result is yours to finish.** The edit is made of ordinary clips, keyframes and markers you can adjust by hand.
 
 ## Practical habits
@@ -36,7 +36,7 @@ These habits work with any AI editing assistant. The examples are Cutline reques
 5. **Keep steps small.** One clear change per request is easier to check and easier to undo than a long list of instructions.
 6. **Duplicate before big changes.** "Duplicate this sequence and call it 'v2 client notes'" gives you a clean fallback before anything destructive.
 7. **Read the report.** After each change, read what it says it did. If there's a warning, such as a track that might be out of sync, check that spot by eye.
-8. **Undo without hesitating.** If a change isn't right, take it back and ask again more precisely. It's quicker than fixing a wrong edit by hand.
+8. **Go back without hesitating.** If a change isn't right, undo it or set it back, and ask again more precisely. It's quicker than fixing a wrong edit by hand.
 9. **Save on your own terms.** Save when you're happy, the same as always.
 10. **Write down your house rules.** If a client hates wipes, say so once. Cutline's Context add-on keeps briefs and notes like this and follows them on later requests.
 
@@ -57,7 +57,7 @@ Cutline is a plugin that connects the Claude desktop app to Premiere Pro and Aft
 
 - **It edits your real project.** Every change lands as ordinary clips, keyframes and markers in the sequence or comp you have open. Nothing depends on Cutline afterwards.
 - **It reads back and reports.** After every change it reads the result from the app and tells you what moved, with any warnings.
-- **One-click undo.** Say "undo that" or click **Undo last change** in the panel, and Cutline takes back its whole last change, even dozens of cuts. In After Effects each change is one undo step.
+- **One-click undo.** Say "undo that" or click **Undo last change** in the panel. In Premiere Pro it takes back cuts, trims, moves, placed clips, sequence markers and removed silences, even dozens of cuts at once. It can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names: when it can't, it says so and changes nothing. In After Effects each change is one undo step.
 - **Backups before batch edits.** In Premiere Pro, Cutline saves a copy of the sequence into your project before big batch edits, such as removing every silence.
 - **It offers to duplicate first.** Before anything destructive, Cutline offers to duplicate the sequence.
 - **It never saves unless you ask.**
@@ -75,7 +75,7 @@ It depends on who makes the decisions. One-click tools apply the same logic to e
 
 ### Can I undo what the AI did?
 
-Yes, with Cutline. Say "undo that" in Claude or click Undo last change in the panel, and it takes back its whole last change in one go. In Premiere Pro it also backs up the sequence before big batch edits.
+Much of it, with Cutline. Say "undo that" in Claude or click Undo last change in the panel. In Premiere Pro it takes back cuts, trims, moves, placed clips, sequence markers and removed silences, but not levels, looks or other settings. It also backs up the sequence before big batch edits. In After Effects each change is one undo step.
 
 ### Does the AI save over my project?
 

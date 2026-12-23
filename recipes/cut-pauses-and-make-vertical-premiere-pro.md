@@ -38,7 +38,7 @@ Remove every pause longer than 0.4 seconds on A1 and close the gaps, leaving 0.1
 
 ## Undo it
 
-The cuts and punch-ins are normal, editable clips and settings in your timeline. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it. The vertical copy is a separate sequence, and an export file is a file on your disk, so delete those yourself if you don't want them.
+The cuts and punch-ins are normal, editable clips and settings in your timeline. Before it takes the pauses out, Cutline saves a copy of your sequence in a backups bin, so to get back to how you started, open that copy. **Undo last change** can't take back the punch-ins: to remove them and keep the cuts, set Scale back to 100% by hand, or tell your AI to. The vertical copy is a separate sequence, and an export file is a file on your disk, so delete those yourself if you don't want them.
 
 
 ## Related

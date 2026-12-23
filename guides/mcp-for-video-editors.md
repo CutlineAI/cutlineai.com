@@ -42,7 +42,7 @@ If you're choosing an AI tool for Premiere Pro or After Effects, these are the q
 
 1. **Does it edit the real project?** Changes should land in the sequence or comp you have open, as ordinary clips, keyframes and markers. You shouldn't need to export, round-trip or rebuild anything.
 2. **Does it report what changed?** A good tool reads the result back after every change and tells you, including warnings such as a track that might now be out of sync.
-3. **Can you undo the whole change in one go?** In Premiere Pro, one scripted change can be many History steps. A tool should be able to take back its whole last change with one action.
+3. **Can you undo the whole change in one go?** In Premiere Pro, one scripted change can be many History steps. A tool should be able to take back a big change with one action, and say plainly what it can't undo.
 4. **Does it back up before big edits?** Removing every silence in an interview is a big change. A copy of the sequence first is a sensible safety net.
 5. **Does it save without asking?** It shouldn't. Saving should stay your decision.
 6. **Does your media stay on your computer?** The connection to your editing app should be local, with nothing uploaded unless you choose to.
@@ -62,7 +62,7 @@ Cutline answers the checklist above like this.
 - A panel docks inside each Adobe app. It shows the connection status, idea tiles, the open sequence or comp, the playhead timecode and an **Undo last change** button. You open it from **Window > Extensions > Cutline**.
 - The panel talks to Premiere Pro and After Effects through Adobe's own scripting, ExtendScript and UXP, over a local connection on your Mac. Your media files stay there.
 - What you type, plus the clip names, times and frames Cutline reports, goes to your AI provider under that provider's terms.
-- Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
+- Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back cuts, trims and moves in one click. In Premiere Pro it can't take back levels, looks or other settings, and says so.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
 
 Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app. A paid Claude plan is best. As of December 2026 it's available with a 7-day free trial, and Windows support is coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
@@ -83,7 +83,7 @@ No. With a desktop extension, you double-click an installer and the Claude app h
 
 ### Is MCP safe to use with client projects?
 
-It depends on the server you install. Choose one that keeps media on your computer, reports every change, offers a full undo and never saves without asking, and only install servers from sources you trust. If the job is under an NDA, read [Can I use AI on client footage under an NDA?](/guides/ai-client-footage-nda.html) first.
+It depends on the server you install. Choose one that keeps media on your computer, reports every change, says clearly what it can undo and never saves without asking, and only install servers from sources you trust. If the job is under an NDA, read [Can I use AI on client footage under an NDA?](/guides/ai-client-footage-nda.html) first.
 
 ### Does MCP upload my footage?
 

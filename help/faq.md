@@ -67,9 +67,9 @@ Yes. Your licence key is in your Gumroad receipt and library, and it works on on
 
 ### Can I undo what it does?
 
-Yes. Say "undo that", or click **Undo last change** at the bottom of the panel. Either one takes back Cutline's whole last change in one go, even if it was dozens of cuts. Your own Cmd+Z works too.
+Much of it. Say "undo that", or click **Undo last change** at the bottom of the panel.
 
-In After Effects, each Cutline change is exactly one undo step. In Premiere Pro, one change can be several History steps, which is why the one-click undo exists. Before big batch edits in Premiere Pro, Cutline also keeps a backup copy of the sequence.
+In After Effects, each Cutline change is exactly one undo step, and your own Cmd+Z works too. In Premiere Pro, Undo takes back cuts, trims, moves, placed clips, sequence markers and removed silences, even dozens of cuts at once. It can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When it can't, it says so and changes nothing, so save your project first where that matters. Before big batch edits in Premiere Pro, Cutline also keeps a backup copy of the sequence.
 
 ### Will it save over my project?
 

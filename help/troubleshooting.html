@@ -19,9 +19,9 @@
 <link rel="alternate" type="text/plain" href="https://cutlineai.com/llms.txt" title="Cutline for AI assistants"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cutline","item":"https://cutlineai.com/"},{"@type":"ListItem","position":2,"name":"Help","item":"https://cutlineai.com/help/index.html"},{"@type":"ListItem","position":3,"name":"Troubleshooting","item":"https://cutlineai.com/help/troubleshooting.html"}]}]}</script>
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../home5/fonts.css">
-<link rel="stylesheet" href="../assets/site.css?v=1797999107">
-<link rel="stylesheet" href="../assets/look5.css?v=1797999107">
-<link rel="stylesheet" href="/assets/phone.css?v=1797999107">
+<link rel="stylesheet" href="../assets/site.css?v=1798014761">
+<link rel="stylesheet" href="../assets/look5.css?v=1798014761">
+<link rel="stylesheet" href="/assets/phone.css?v=1798014761">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -68,8 +68,10 @@ document.addEventListener("DOMContentLoaded",all);
 <h2 id="editing" data-marker="Editing">Editing</h2>
 <h3 id="an-edit-landed-in-the-wrong-place">An edit landed in the wrong place</h3>
 <ol><li>Say "undo that", or click <strong>Undo last change</strong> at the bottom of the panel.</li><li>Be more specific. Give timecodes, track names like V1 or A2, and clip names.</li><li>Check the sequence's start timecode. Cutline allows for it, but on 29.97 or 59.94 drop-frame sequences, or ones with an unusual start timecode, check cuts by eye. Cutline reports every cut it makes, so you can see where each one went.</li><li>Ask it to look first: "show me the frame at the playhead" or "what's on V2 at 1:10?"</li></ol>
-<h3 id="cmd-z-didn-t-undo-the-whole-change-in-premiere-pro">Cmd+Z didn't undo the whole change in Premiere Pro</h3>
-<p>In Premiere Pro, one Cutline change can be several History steps. Say "undo that" or click <strong>Undo last change</strong> at the bottom of the panel instead. They take back the whole change in one go. For big batch edits, the original sequence is also kept in the backups bin in your project.</p>
+<h3 id="cmd-z-didn-t-undo-the-change-in-premiere-pro">Cmd+Z didn't undo the change in Premiere Pro</h3>
+<p>Premiere keeps no history for many changes made by a script, so don't use Cmd+Z for Cutline's edits: it can take back your own earlier work. Say "undo that" or click <strong>Undo last change</strong> at the bottom of the panel. They take back cuts, trims, moves, placed clips, sequence markers and removed silences. For big batch edits, the original sequence is also kept in the backups bin in your project.</p>
+<h3 id="undo-says-it-can-t-take-a-change-back">Undo says it can't take a change back</h3>
+<p>In Premiere Pro, Undo can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. It says so and changes nothing. Tell your AI the value you want, or change it by hand. Where it matters, save your project first.</p>
 <h3 id="nothing-to-undo-after-restarting-the-app">Nothing to undo after restarting the app</h3>
 <p>Cutline only remembers its changes since the app was last opened. Use the app's own undo history, or the backups bin.</p>
 <h3 id="effects-disappeared-after-moving-or-replacing-a-clip">Effects disappeared after moving or replacing a clip</h3>
@@ -111,8 +113,8 @@ document.addEventListener("DOMContentLoaded",all);
  </div>
  <p class="tm">Cutline is independent software. Adobe, Premiere Pro and After Effects are trademarks of Adobe. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI. Cutline isn't made, endorsed or sponsored by any of them. &copy; 2026 Cutline.</p>
 </div></footer>
-<script src="../assets/site.js?v=1797999107" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
-<script src="/assets/phone.js?v=1797999107" defer></script>
-<script src="/assets/utm.js?v=1797999107" defer></script>
+<script src="../assets/site.js?v=1798014761" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
+<script src="/assets/phone.js?v=1798014761" defer></script>
+<script src="/assets/utm.js?v=1798014761" defer></script>
 </body>
 </html>

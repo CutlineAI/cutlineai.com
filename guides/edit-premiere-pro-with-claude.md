@@ -89,13 +89,12 @@ For habits that keep you in charge of the edit, see [AI editing without losing c
 
 ## Undo and safety
 
-You have three ways back.
+You have two ways back.
 
 1. Say "undo that" in Claude.
 2. Click **Undo last change** at the bottom of the panel.
-3. Press Cmd+Z in Premiere Pro as normal.
 
-The first two take back Cutline's whole last change in one go, even if it was dozens of cuts. That matters because one scripted change in Premiere Pro can be several steps in the History panel.
+Both take back cuts, trims, moves, placed clips, sequence markers and removed silences in one go, even if it was dozens of cuts. They can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When they can't, they say so and change nothing, so save your project first where that matters. Don't rely on Cmd+Z instead: Premiere keeps no history for many changes made by a script. That matters because one scripted change in Premiere Pro can be several steps in the History panel.
 
 Before big batch edits, such as removing all the silences, Cutline saves a backup copy of the sequence in your project. It offers to duplicate the sequence before anything destructive. It never saves your project unless you ask, and it refuses risky deletes, such as bins with clips in them, unless you confirm.
 
@@ -137,7 +136,7 @@ No. Your media files stay on your Mac. What you type and the clip names, times a
 
 ### Can I undo what the AI did?
 
-Yes. Say "undo that" in Claude or click Undo last change in the panel, and Cutline takes back its whole last change in one go. Cutline also backs up the sequence before big batch edits.
+Much of it. Say "undo that" in Claude or click Undo last change in the panel. It takes back cuts, trims, moves, placed clips, sequence markers and removed silences, but not levels, looks or other settings. Cutline also backs up the sequence before big batch edits.
 
 ### Does it work on Windows?
 

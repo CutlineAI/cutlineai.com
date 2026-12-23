@@ -34,7 +34,7 @@ Duck the music on A3 by 12 dB under the dialogue on A1.
 
 ## Undo it
 
-The level changes are ordinary edits on your music clips, and you can adjust them by hand. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it.
+The level changes are ordinary volume changes on your music clips. **Undo last change** can't take them back in Premiere Pro. To set them back, tell your AI the level you want, or change it by hand. If it matters, save your project or duplicate the sequence before you start.
 
 
 ## Related

@@ -155,21 +155,22 @@ For more examples, see [Commands](commands.html).
 
 ## Undo
 
-You have three ways back.
-
 1. Say "undo that" in Claude.
 2. Click **Undo last change** at the bottom of the panel.
-3. Press Cmd+Z in the app as normal.
 
-The first two take back Cutline's whole last change in one go, even if it was dozens of cuts, and tell you what they undid.
+Either one tells you what it undid. In After Effects you can also press Cmd+Z as normal. What they can take back in Premiere Pro is listed below.
 
 ### Undo in Premiere Pro
+
+**It takes back** cuts, trims, moves, placed clips, sequence markers and removed silences, in one go, even if there were dozens.
+
+**It can't take back** keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When it can't, it says so and changes nothing. To set those back, tell your AI the value you want, or change it by hand. Where it matters, save your project first. Camera switching by Podcast Cut can be undone, because Cutline copies the sequence before it.
 
 Premiere's scripting can't group changes, so one Cutline change can be several steps in Premiere's History panel. That's why "undo that" and **Undo last change** exist. They step Premiere back until the timeline matches how it was just before Cutline's change, and tell you if they couldn't.
 
 For big batch edits, like removing all the silences, Cutline first saves a copy of the sequence into a backups bin in your project. Undo swaps the original back in and keeps Cutline's version in that bin, so you can even undo the undo.
 
-If you press Cmd+Z yourself after a Cutline change, you may need to press it a few times. Check the timeline as you go.
+Don't rely on Cmd+Z for Cutline's edits in Premiere Pro. Premiere keeps no history for many changes made by a script, so Cmd+Z can skip Cutline's change and take back your own earlier one.
 
 ### Undo in After Effects
 
@@ -247,7 +248,7 @@ Adobe's scripting can't do everything. When Cutline can't do something, it tells
 
 - **The panel must be open** in an app for Cutline to work there. Docked is fine.
 - **Claude must be running.** The panel only connects while it is.
-- **Undo in Premiere Pro** can be several History steps per Cutline change. See the undo section above.
+- **Undo in Premiere Pro** doesn't cover levels, looks and some other settings. See the Undo section above.
 - **Undo only covers this session.** Cutline remembers its changes since the app was last opened.
 - **Very long results get cut short.** On a long timeline, ask about a time range or fewer tracks.
 - **Check unusual timecode.** Sequences with a non-zero start timecode, and 29.97 or 59.94 drop-frame sequences, are supported. Check cuts by eye on real projects. Every cut is read back and reported, so a miss shows up in the report.

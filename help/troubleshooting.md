@@ -71,9 +71,13 @@ The Cutline panel isn't open in that app, or the app is closed. Open **Window > 
 3. Check the sequence's start timecode. Cutline allows for it, but on 29.97 or 59.94 drop-frame sequences, or ones with an unusual start timecode, check cuts by eye. Cutline reports every cut it makes, so you can see where each one went.
 4. Ask it to look first: "show me the frame at the playhead" or "what's on V2 at 1:10?"
 
-### Cmd+Z didn't undo the whole change in Premiere Pro
+### Cmd+Z didn't undo the change in Premiere Pro
 
-In Premiere Pro, one Cutline change can be several History steps. Say "undo that" or click **Undo last change** at the bottom of the panel instead. They take back the whole change in one go. For big batch edits, the original sequence is also kept in the backups bin in your project.
+Premiere keeps no history for many changes made by a script, so don't use Cmd+Z for Cutline's edits: it can take back your own earlier work. Say "undo that" or click **Undo last change** at the bottom of the panel. They take back cuts, trims, moves, placed clips, sequence markers and removed silences. For big batch edits, the original sequence is also kept in the backups bin in your project.
+
+### Undo says it can't take a change back
+
+In Premiere Pro, Undo can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. It says so and changes nothing. Tell your AI the value you want, or change it by hand. Where it matters, save your project first.
 
 ### Nothing to undo after restarting the app
 

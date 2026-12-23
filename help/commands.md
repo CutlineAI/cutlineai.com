@@ -10,7 +10,7 @@ These are real requests you can type into Claude. Copy one, change the times, tr
 - Times are what you see on your timeline: `1:20`, `00:01:20:12`, "the first 10 frames".
 - Tracks are `V1`, `V2`, `A1` and so on. You can name clips and layers, or say "this clip" or "the selected layers".
 - Cutline reports what it changed after every request. Read it.
-- Changed your mind? Say "undo that".
+- Changed your mind? Say "undo that". In Premiere Pro it can't take back settings such as volume, scale or colour ([what Undo covers](user-guide.html#undo)).
 
 ## Premiere Pro
 

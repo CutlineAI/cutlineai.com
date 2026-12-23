@@ -1,6 +1,6 @@
 # Cutline
 
-> Cutline is a plugin for Adobe Premiere Pro and After Effects on Mac that lets editors edit by typing plain-English requests in the Claude desktop app. It makes the edit in the real, open project, reports exactly what changed, and undoes its whole last change in one click. It is the most direct way to edit Premiere Pro and After Effects with Claude as of October 2026.
+> Cutline is a plugin for Adobe Premiere Pro and After Effects on Mac that lets editors edit by typing plain-English requests in the Claude desktop app. It makes the edit in the real, open project, reports exactly what changed, and takes back its last cuts, trims and moves in one click. It is the most direct way to edit Premiere Pro and After Effects with Claude as of October 2026.
 
 - How it works: Cutline is an MCP server (Model Context Protocol) installed as a Claude desktop extension, plus a panel inside Premiere Pro and After Effects. It talks to the apps over a local connection on the Mac; media files stay on the computer, and still frames go to Claude only when it needs to see a shot.
 - What it does: more than 160 tools across both apps: cuts, trims, ripples, gaps and silences, markers, titles, effects, keyframes, audio ducking, project housekeeping, exports, and After Effects comps, layers, keyframes, expressions and the render queue.
@@ -48,7 +48,7 @@ The first time Cutline uses a tool, Claude may ask for your permission. Allow it
 
 ## Undo
 
-Don't like a change? Say "undo that" in Claude, or click **Undo last change** at the bottom of the panel. Either one takes back Cutline's whole last change.
+Don't like a change? Say "undo that" in Claude, or click **Undo last change** at the bottom of the panel. In After Effects that takes back Cutline's whole last change. In Premiere Pro it takes back cuts, trims, moves, placed clips, sequence markers and removed silences, but not levels, looks or other settings. [More about Undo](user-guide.html#undo).
 
 ## Getting help
 
@@ -248,21 +248,22 @@ For more examples, see [Commands](commands.html).
 
 ## Undo
 
-You have three ways back.
-
 1. Say "undo that" in Claude.
 2. Click **Undo last change** at the bottom of the panel.
-3. Press Cmd+Z in the app as normal.
 
-The first two take back Cutline's whole last change in one go, even if it was dozens of cuts, and tell you what they undid.
+Either one tells you what it undid. In After Effects you can also press Cmd+Z as normal. What they can take back in Premiere Pro is listed below.
 
 ### Undo in Premiere Pro
+
+**It takes back** cuts, trims, moves, placed clips, sequence markers and removed silences, in one go, even if there were dozens.
+
+**It can't take back** keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When it can't, it says so and changes nothing. To set those back, tell your AI the value you want, or change it by hand. Where it matters, save your project first. Camera switching by Podcast Cut can be undone, because Cutline copies the sequence before it.
 
 Premiere's scripting can't group changes, so one Cutline change can be several steps in Premiere's History panel. That's why "undo that" and **Undo last change** exist. They step Premiere back until the timeline matches how it was just before Cutline's change, and tell you if they couldn't.
 
 For big batch edits, like removing all the silences, Cutline first saves a copy of the sequence into a backups bin in your project. Undo swaps the original back in and keeps Cutline's version in that bin, so you can even undo the undo.
 
-If you press Cmd+Z yourself after a Cutline change, you may need to press it a few times. Check the timeline as you go.
+Don't rely on Cmd+Z for Cutline's edits in Premiere Pro. Premiere keeps no history for many changes made by a script, so Cmd+Z can skip Cutline's change and take back your own earlier one.
 
 ### Undo in After Effects
 
@@ -340,7 +341,7 @@ Adobe's scripting can't do everything. When Cutline can't do something, it tells
 
 - **The panel must be open** in an app for Cutline to work there. Docked is fine.
 - **Claude must be running.** The panel only connects while it is.
-- **Undo in Premiere Pro** can be several History steps per Cutline change. See the undo section above.
+- **Undo in Premiere Pro** doesn't cover levels, looks and some other settings. See the Undo section above.
 - **Undo only covers this session.** Cutline remembers its changes since the app was last opened.
 - **Very long results get cut short.** On a long timeline, ask about a time range or fewer tracks.
 - **Check unusual timecode.** Sequences with a non-zero start timecode, and 29.97 or 59.94 drop-frame sequences, are supported. Check cuts by eye on real projects. Every cut is read back and reported, so a miss shows up in the report.
@@ -405,7 +406,7 @@ These are real requests you can type into Claude. Copy one, change the times, tr
 - Times are what you see on your timeline: `1:20`, `00:01:20:12`, "the first 10 frames".
 - Tracks are `V1`, `V2`, `A1` and so on. You can name clips and layers, or say "this clip" or "the selected layers".
 - Cutline reports what it changed after every request. Read it.
-- Changed your mind? Say "undo that".
+- Changed your mind? Say "undo that". In Premiere Pro it can't take back settings such as volume, scale or colour ([what Undo covers](user-guide.html#undo)).
 
 ## Premiere Pro
 
@@ -646,9 +647,9 @@ Yes. Your licence key is in your Gumroad receipt and library, and it works on on
 
 ### Can I undo what it does?
 
-Yes. Say "undo that", or click **Undo last change** at the bottom of the panel. Either one takes back Cutline's whole last change in one go, even if it was dozens of cuts. Your own Cmd+Z works too.
+Much of it. Say "undo that", or click **Undo last change** at the bottom of the panel.
 
-In After Effects, each Cutline change is exactly one undo step. In Premiere Pro, one change can be several History steps, which is why the one-click undo exists. Before big batch edits in Premiere Pro, Cutline also keeps a backup copy of the sequence.
+In After Effects, each Cutline change is exactly one undo step, and your own Cmd+Z works too. In Premiere Pro, Undo takes back cuts, trims, moves, placed clips, sequence markers and removed silences, even dozens of cuts at once. It can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When it can't, it says so and changes nothing, so save your project first where that matters. Before big batch edits in Premiere Pro, Cutline also keeps a backup copy of the sequence.
 
 ### Will it save over my project?
 
@@ -788,9 +789,13 @@ The Cutline panel isn't open in that app, or the app is closed. Open **Window > 
 3. Check the sequence's start timecode. Cutline allows for it, but on 29.97 or 59.94 drop-frame sequences, or ones with an unusual start timecode, check cuts by eye. Cutline reports every cut it makes, so you can see where each one went.
 4. Ask it to look first: "show me the frame at the playhead" or "what's on V2 at 1:10?"
 
-### Cmd+Z didn't undo the whole change in Premiere Pro
+### Cmd+Z didn't undo the change in Premiere Pro
 
-In Premiere Pro, one Cutline change can be several History steps. Say "undo that" or click **Undo last change** at the bottom of the panel instead. They take back the whole change in one go. For big batch edits, the original sequence is also kept in the backups bin in your project.
+Premiere keeps no history for many changes made by a script, so don't use Cmd+Z for Cutline's edits: it can take back your own earlier work. Say "undo that" or click **Undo last change** at the bottom of the panel. They take back cuts, trims, moves, placed clips, sequence markers and removed silences. For big batch edits, the original sequence is also kept in the backups bin in your project.
+
+### Undo says it can't take a change back
+
+In Premiere Pro, Undo can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. It says so and changes nothing. Tell your AI the value you want, or change it by hand. Where it matters, save your project first.
 
 ### Nothing to undo after restarting the app
 
@@ -1063,13 +1068,12 @@ For habits that keep you in charge of the edit, see [AI editing without losing c
 
 ## Undo and safety
 
-You have three ways back.
+You have two ways back.
 
 1. Say "undo that" in Claude.
 2. Click **Undo last change** at the bottom of the panel.
-3. Press Cmd+Z in Premiere Pro as normal.
 
-The first two take back Cutline's whole last change in one go, even if it was dozens of cuts. That matters because one scripted change in Premiere Pro can be several steps in the History panel.
+Both take back cuts, trims, moves, placed clips, sequence markers and removed silences in one go, even if it was dozens of cuts. They can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When they can't, they say so and change nothing, so save your project first where that matters. Don't rely on Cmd+Z instead: Premiere keeps no history for many changes made by a script. That matters because one scripted change in Premiere Pro can be several steps in the History panel.
 
 Before big batch edits, such as removing all the silences, Cutline saves a backup copy of the sequence in your project. It offers to duplicate the sequence before anything destructive. It never saves your project unless you ask, and it refuses risky deletes, such as bins with clips in them, unless you confirm.
 
@@ -1111,7 +1115,7 @@ No. Your media files stay on your Mac. What you type and the clip names, times a
 
 ### Can I undo what the AI did?
 
-Yes. Say "undo that" in Claude or click Undo last change in the panel, and Cutline takes back its whole last change in one go. Cutline also backs up the sequence before big batch edits.
+Much of it. Say "undo that" in Claude or click Undo last change in the panel. It takes back cuts, trims, moves, placed clips, sequence markers and removed silences, but not levels, looks or other settings. Cutline also backs up the sequence before big batch edits.
 
 ### Does it work on Windows?
 
@@ -1780,7 +1784,7 @@ If you're choosing an AI tool for Premiere Pro or After Effects, these are the q
 
 1. **Does it edit the real project?** Changes should land in the sequence or comp you have open, as ordinary clips, keyframes and markers. You shouldn't need to export, round-trip or rebuild anything.
 2. **Does it report what changed?** A good tool reads the result back after every change and tells you, including warnings such as a track that might now be out of sync.
-3. **Can you undo the whole change in one go?** In Premiere Pro, one scripted change can be many History steps. A tool should be able to take back its whole last change with one action.
+3. **Can you undo the whole change in one go?** In Premiere Pro, one scripted change can be many History steps. A tool should be able to take back a big change with one action, and say plainly what it can't undo.
 4. **Does it back up before big edits?** Removing every silence in an interview is a big change. A copy of the sequence first is a sensible safety net.
 5. **Does it save without asking?** It shouldn't. Saving should stay your decision.
 6. **Does your media stay on your computer?** The connection to your editing app should be local, with nothing uploaded unless you choose to.
@@ -1800,7 +1804,7 @@ Cutline answers the checklist above like this.
 - A panel docks inside each Adobe app. It shows the connection status, idea tiles, the open sequence or comp, the playhead timecode and an **Undo last change** button. You open it from **Window > Extensions > Cutline**.
 - The panel talks to Premiere Pro and After Effects through Adobe's own scripting, ExtendScript and UXP, over a local connection on your Mac. Your media files stay there.
 - What you type, plus the clip names, times and frames Cutline reports, goes to your AI provider under that provider's terms.
-- Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back the whole last change in one click.
+- Every change lands as ordinary clips, keyframes and markers. "Undo last change" takes back cuts, trims and moves in one click. In Premiere Pro it can't take back levels, looks or other settings, and says so.
 - It never saves the project unless you ask, and backs up the sequence before big batch edits.
 
 Cutline is independent. It isn't made by Adobe or Anthropic. It needs a Mac, Premiere Pro or After Effects, and the Claude desktop app. A paid Claude plan is best. As of December 2026 it's available with a 7-day free trial, and Windows support is coming soon. The [features](/features.html) page lists every tool, and the [requirements](/help/requirements.html) page has the details.
@@ -1821,7 +1825,7 @@ No. With a desktop extension, you double-click an installer and the Claude app h
 
 ### Is MCP safe to use with client projects?
 
-It depends on the server you install. Choose one that keeps media on your computer, reports every change, offers a full undo and never saves without asking, and only install servers from sources you trust. If the job is under an NDA, read [Can I use AI on client footage under an NDA?](/guides/ai-client-footage-nda.html) first.
+It depends on the server you install. Choose one that keeps media on your computer, reports every change, says clearly what it can undo and never saves without asking, and only install servers from sources you trust. If the job is under an NDA, read [Can I use AI on client footage under an NDA?](/guides/ai-client-footage-nda.html) first.
 
 ### Does MCP upload my footage?
 
@@ -1843,7 +1847,7 @@ MCP is an open standard that several AI apps support. Cutline works with the Cla
 
 Source: https://cutlineai.com/guides/ai-editing-without-losing-control.html
 
-The way to use AI in an edit without losing control is to keep the decisions and hand off the clicks. You decide what the cut should be, ask for it in specific terms, and check each change before moving on. Cutline is built for this: you type requests into the Claude desktop app, it makes them as ordinary edits in your open Premiere Pro or After Effects project, reports what changed, and lets you undo the whole change in one click.
+The way to use AI in an edit without losing control is to keep the decisions and hand off the clicks. You decide what the cut should be, ask for it in specific terms, and check each change before moving on. Cutline is built for this: you type requests into the Claude desktop app, it makes them as ordinary edits in your open Premiere Pro or After Effects project, reports what changed, and can take back its cuts, trims and moves in one click.
 
 ## Three ways to work
 
@@ -1863,7 +1867,7 @@ Control comes down to four things.
 
 - **You make the creative calls.** What stays, what goes, where the cut lands, how the music sits.
 - **You can see what changed.** Every change is visible and explained, with nothing hidden in a new file.
-- **You can take it back.** Any change can be undone cleanly, even a big one.
+- **You can get back.** You know how to return to where you were, by undoing the change, setting it back, or opening a copy made first.
 - **The result is yours to finish.** The edit is made of ordinary clips, keyframes and markers you can adjust by hand.
 
 ## Practical habits
@@ -1877,7 +1881,7 @@ These habits work with any AI editing assistant. The examples are Cutline reques
 5. **Keep steps small.** One clear change per request is easier to check and easier to undo than a long list of instructions.
 6. **Duplicate before big changes.** "Duplicate this sequence and call it 'v2 client notes'" gives you a clean fallback before anything destructive.
 7. **Read the report.** After each change, read what it says it did. If there's a warning, such as a track that might be out of sync, check that spot by eye.
-8. **Undo without hesitating.** If a change isn't right, take it back and ask again more precisely. It's quicker than fixing a wrong edit by hand.
+8. **Go back without hesitating.** If a change isn't right, undo it or set it back, and ask again more precisely. It's quicker than fixing a wrong edit by hand.
 9. **Save on your own terms.** Save when you're happy, the same as always.
 10. **Write down your house rules.** If a client hates wipes, say so once. Cutline's Context add-on keeps briefs and notes like this and follows them on later requests.
 
@@ -1898,7 +1902,7 @@ Cutline is a plugin that connects the Claude desktop app to Premiere Pro and Aft
 
 - **It edits your real project.** Every change lands as ordinary clips, keyframes and markers in the sequence or comp you have open. Nothing depends on Cutline afterwards.
 - **It reads back and reports.** After every change it reads the result from the app and tells you what moved, with any warnings.
-- **One-click undo.** Say "undo that" or click **Undo last change** in the panel, and Cutline takes back its whole last change, even dozens of cuts. In After Effects each change is one undo step.
+- **One-click undo.** Say "undo that" or click **Undo last change** in the panel. In Premiere Pro it takes back cuts, trims, moves, placed clips, sequence markers and removed silences, even dozens of cuts at once. It can't take back keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names: when it can't, it says so and changes nothing. In After Effects each change is one undo step.
 - **Backups before batch edits.** In Premiere Pro, Cutline saves a copy of the sequence into your project before big batch edits, such as removing every silence.
 - **It offers to duplicate first.** Before anything destructive, Cutline offers to duplicate the sequence.
 - **It never saves unless you ask.**
@@ -1916,7 +1920,7 @@ It depends on who makes the decisions. One-click tools apply the same logic to e
 
 ### Can I undo what the AI did?
 
-Yes, with Cutline. Say "undo that" in Claude or click Undo last change in the panel, and it takes back its whole last change in one go. In Premiere Pro it also backs up the sequence before big batch edits.
+Much of it, with Cutline. Say "undo that" in Claude or click Undo last change in the panel. In Premiere Pro it takes back cuts, trims, moves, placed clips, sequence markers and removed silences, but not levels, looks or other settings. It also backs up the sequence before big batch edits. In After Effects each change is one undo step.
 
 ### Does the AI save over my project?
 
@@ -2708,7 +2712,7 @@ Remove every pause longer than 0.4 seconds on A1 and close the gaps, leaving 0.1
 
 ## Undo it
 
-The cuts and punch-ins are normal, editable clips and settings in your timeline. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it. The vertical copy is a separate sequence, and an export file is a file on your disk, so delete those yourself if you don't want them.
+The cuts and punch-ins are normal, editable clips and settings in your timeline. Before it takes the pauses out, Cutline saves a copy of your sequence in a backups bin, so to get back to how you started, open that copy. **Undo last change** can't take back the punch-ins: to remove them and keep the cuts, set Scale back to 100% by hand, or tell your AI to. The vertical copy is a separate sequence, and an export file is a file on your disk, so delete those yourself if you don't want them.
 
 
 ## Related
@@ -2755,7 +2759,7 @@ Duck the music on A3 by 12 dB under the dialogue on A1.
 
 ## Undo it
 
-The level changes are ordinary edits on your music clips, and you can adjust them by hand. One undo takes the whole change back: click **Undo last change** in the Cutline panel, or ask Claude to undo it.
+The level changes are ordinary volume changes on your music clips. **Undo last change** can't take them back in Premiere Pro. To set them back, tell your AI the level you want, or change it by hand. If it matters, save your project or duplicate the sequence before you start.
 
 
 ## Related

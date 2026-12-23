@@ -36,7 +36,7 @@ The first time Cutline uses a tool, Claude may ask for your permission. Allow it
 
 ## Undo
 
-Don't like a change? Say "undo that" in Claude, or click **Undo last change** at the bottom of the panel. Either one takes back Cutline's whole last change.
+Don't like a change? Say "undo that" in Claude, or click **Undo last change** at the bottom of the panel. In After Effects that takes back Cutline's whole last change. In Premiere Pro it takes back cuts, trims, moves, placed clips, sequence markers and removed silences, but not levels, looks or other settings. [More about Undo](user-guide.html#undo).
 
 ## Getting help
 

@@ -19,9 +19,9 @@
 <link rel="alternate" type="text/plain" href="https://cutlineai.com/llms.txt" title="Cutline for AI assistants"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cutline","item":"https://cutlineai.com/"},{"@type":"ListItem","position":2,"name":"Help","item":"https://cutlineai.com/help/index.html"},{"@type":"ListItem","position":3,"name":"User guide","item":"https://cutlineai.com/help/user-guide.html"}]}]}</script>
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../home5/fonts.css">
-<link rel="stylesheet" href="../assets/site.css?v=1797999107">
-<link rel="stylesheet" href="../assets/look5.css?v=1797999107">
-<link rel="stylesheet" href="/assets/phone.css?v=1797999107">
+<link rel="stylesheet" href="../assets/site.css?v=1798014761">
+<link rel="stylesheet" href="../assets/look5.css?v=1798014761">
+<link rel="stylesheet" href="/assets/phone.css?v=1798014761">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -101,13 +101,14 @@ document.addEventListener("DOMContentLoaded",all);
 <p>Looking at frames, watching YouTube videos and reading very long timelines all use more of your Claude allowance. On a long sequence, ask about a range ("what's on the timeline between 10:00 and 12:00?") rather than the whole thing.</p>
 <p>For more examples, see <a href="commands.html">Commands</a>.</p>
 <h2 id="undo" data-marker="Undo">Undo</h2>
-<p>You have three ways back.</p>
-<ol><li>Say "undo that" in Claude.</li><li>Click <strong>Undo last change</strong> at the bottom of the panel.</li><li>Press Cmd+Z in the app as normal.</li></ol>
-<p>The first two take back Cutline's whole last change in one go, even if it was dozens of cuts, and tell you what they undid.</p>
+<ol><li>Say "undo that" in Claude.</li><li>Click <strong>Undo last change</strong> at the bottom of the panel.</li></ol>
+<p>Either one tells you what it undid. In After Effects you can also press Cmd+Z as normal. What they can take back in Premiere Pro is listed below.</p>
 <h3 id="undo-in-premiere-pro">Undo in Premiere Pro</h3>
+<p><strong>It takes back</strong> cuts, trims, moves, placed clips, sequence markers and removed silences, in one go, even if there were dozens.</p>
+<p><strong>It can't take back</strong> keyframes, scale, position, opacity, volume, effect settings, colour, crop, switching clips on or off, or clip names. When it can't, it says so and changes nothing. To set those back, tell your AI the value you want, or change it by hand. Where it matters, save your project first. Camera switching by Podcast Cut can be undone, because Cutline copies the sequence before it.</p>
 <p>Premiere's scripting can't group changes, so one Cutline change can be several steps in Premiere's History panel. That's why "undo that" and <strong>Undo last change</strong> exist. They step Premiere back until the timeline matches how it was just before Cutline's change, and tell you if they couldn't.</p>
 <p>For big batch edits, like removing all the silences, Cutline first saves a copy of the sequence into a backups bin in your project. Undo swaps the original back in and keeps Cutline's version in that bin, so you can even undo the undo.</p>
-<p>If you press Cmd+Z yourself after a Cutline change, you may need to press it a few times. Check the timeline as you go.</p>
+<p>Don't rely on Cmd+Z for Cutline's edits in Premiere Pro. Premiere keeps no history for many changes made by a script, so Cmd+Z can skip Cutline's change and take back your own earlier one.</p>
 <h3 id="undo-in-after-effects">Undo in After Effects</h3>
 <p>Each Cutline change is exactly one undo step. One Cmd+Z takes back the whole change, however many layers it touched.</p>
 <h3 id="good-to-know">Good to know</h3>
@@ -136,7 +137,7 @@ document.addEventListener("DOMContentLoaded",all);
 <h2 id="limits-and-known-issues" data-marker="Limits and known issues">Limits and known issues</h2>
 <p>Adobe's scripting can't do everything. When Cutline can't do something, it tells you and explains how to do it by hand.</p>
 <h3 id="general">General</h3>
-<ul><li><strong>The panel must be open</strong> in an app for Cutline to work there. Docked is fine.</li><li><strong>Claude must be running.</strong> The panel only connects while it is.</li><li><strong>Undo in Premiere Pro</strong> can be several History steps per Cutline change. See the undo section above.</li><li><strong>Undo only covers this session.</strong> Cutline remembers its changes since the app was last opened.</li><li><strong>Very long results get cut short.</strong> On a long timeline, ask about a time range or fewer tracks.</li><li><strong>Check unusual timecode.</strong> Sequences with a non-zero start timecode, and 29.97 or 59.94 drop-frame sequences, are supported. Check cuts by eye on real projects. Every cut is read back and reported, so a miss shows up in the report.</li></ul>
+<ul><li><strong>The panel must be open</strong> in an app for Cutline to work there. Docked is fine.</li><li><strong>Claude must be running.</strong> The panel only connects while it is.</li><li><strong>Undo in Premiere Pro</strong> doesn't cover levels, looks and some other settings. See the Undo section above.</li><li><strong>Undo only covers this session.</strong> Cutline remembers its changes since the app was last opened.</li><li><strong>Very long results get cut short.</strong> On a long timeline, ask about a time range or fewer tracks.</li><li><strong>Check unusual timecode.</strong> Sequences with a non-zero start timecode, and 29.97 or 59.94 drop-frame sequences, are supported. Check cuts by eye on real projects. Every cut is read back and reported, so a miss shows up in the report.</li></ul>
 <h3 id="premiere-pro">Premiere Pro</h3>
 <ul><li>Duplicating clips lays the media down again, so effects, keyframes and speed changes aren't copied. Ask Cutline to copy the effects across afterwards.</li><li>Moving a clip to another track, replacing a clip or un-nesting doesn't carry effects across. Cutline says so in its report.</li><li>Adjustment layers: Cutline reuses one from your project. Scripts can't create them, so if there isn't one, Cutline tells you how to make one.</li><li>Captions: Cutline can make a caption track from an imported caption file, but it can't read the caption text back. Check it in the timeline.</li><li>Some Premiere versions don't let scripts remove effects, set poster frames or detach proxies. Cutline tells you, and you do that step by hand.</li><li>Premiere may refuse to change some settings on an existing sequence, often the frame rate. The fix is a new sequence, and Cutline can make one.</li><li>Scripts can switch Scale to Frame Size on, but they can't switch it off.</li><li>Scene Edit Detection and Auto Reframe keep Premiere busy until they finish. Long clips take minutes.</li><li>EDL import may show Premiere's own settings dialog.</li><li>Export progress is only tracked for exports queued since Premiere or the panel last started.</li></ul>
 <h3 id="after-effects">After Effects</h3>
@@ -163,8 +164,8 @@ document.addEventListener("DOMContentLoaded",all);
  </div>
  <p class="tm">Cutline is independent software. Adobe, Premiere Pro and After Effects are trademarks of Adobe. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI. Cutline isn't made, endorsed or sponsored by any of them. &copy; 2026 Cutline.</p>
 </div></footer>
-<script src="../assets/site.js?v=1797999107" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
-<script src="/assets/phone.js?v=1797999107" defer></script>
-<script src="/assets/utm.js?v=1797999107" defer></script>
+<script src="../assets/site.js?v=1798014761" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
+<script src="/assets/phone.js?v=1798014761" defer></script>
+<script src="/assets/utm.js?v=1798014761" defer></script>
 </body>
 </html>
