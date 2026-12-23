@@ -58,7 +58,10 @@
       sumOut.innerHTML = `<p class="tc-wait">Type a timecode to see the total.</p>`;
     } else {
       copyText = T.format(res.frames, rate);
-      sumOut.innerHTML = card("Total", copyText, res.frames, T.formatReal(res.frames, rate), res.frames < 0 ? "The total is negative: the subtractions come to more than the additions." : "");
+      const day = Math.abs(res.frames) >= T.partsToFrames(rate, 24, 0, 0, 0).frames;
+      const note = [res.frames < 0 ? "The total is negative: the subtractions come to more than the additions." : "",
+        day ? "This is past 24 hours. Timecode itself starts again at zero there, so read it as a length of time." : ""].filter(Boolean).join(" ");
+      sumOut.innerHTML = card("Total", copyText, res.frames, T.formatReal(res.frames, rate), note);
     }
     copyBtn.disabled = !copyText;
   }
@@ -95,20 +98,26 @@
   /* ---------------------------------------------------------------- convert */
   const cin = $("#tc-cin"), cerr = $("#tc-cerr"), cout = $("#tc-conv");
   cin.setAttribute("aria-describedby", "tc-cerr");
-  let convCopy = {};
+  let convCopy = {}, shown = "";
+  // Redraw only when something changed: a redraw as the box loses focus would swallow the click on Copy.
+  function show(html) { if (html !== shown) { shown = html; cout.innerHTML = html; } }
+  const dayNote = (frames, rate) => Math.abs(frames) >= T.partsToFrames(rate, 24, 0, 0, 0).frames ? "This is past 24 hours. Timecode itself starts again at zero there, so read it as a length of time." : "";
   function calcConv() {
     const from = T.getRate(fromEl.value), to = T.getRate(toEl.value);
     cerr.hidden = true; cin.removeAttribute("aria-invalid"); convCopy = {};
-    if (!cin.value.trim()) { cout.innerHTML = `<p class="tc-wait">Type a timecode to convert it.</p>`; return; }
+    if (!cin.value.trim()) { show(`<p class="tc-wait">Type a timecode to convert it.</p>`); return; }
     const p = T.parse(cin.value, from);
-    if (p.error) { cerr.textContent = p.error; cerr.hidden = false; cin.setAttribute("aria-invalid", "true"); cout.innerHTML = `<p class="tc-wait">No result yet. The timecode needs fixing.</p>`; return; }
+    if (p.error) { cerr.textContent = p.error; cerr.hidden = false; cin.setAttribute("aria-invalid", "true"); show(`<p class="tc-wait">No result yet. The timecode needs fixing.</p>`); return; }
     const a = T.convertSameFrames(p.frames, from, to), b = T.convertSameTime(p.frames, from, to);
     convCopy = { a: a.timecode, b: b.timecode };
     const off = Math.abs(b.offMillis);
     const same = from.id === to.id;
-    cout.innerHTML = `${same ? `<p class="tc-note">Both rates are the same, so both answers match.</p>` : ""}
-      <div class="tc-two"><div class="tc-way"><h3>Same frame count</h3><p>Keeps every frame and reads them at ${esc(to.label)}. The picture plays faster or slower, so the real time changes.</p>${card("Result", a.timecode, a.frames, a.real, "")}<button type="button" class="tool-btn main" data-which="a">Copy timecode</button></div>
-      <div class="tc-way"><h3>Same real time</h3><p>Keeps the length in seconds. The frame count changes and is rounded to the nearest frame${off ? ", so the real time is " + off + " ms " + (b.offMillis > 0 ? "longer" : "shorter") : ""}.</p>${card("Result", b.timecode, b.frames, b.real, "")}<button type="button" class="tool-btn main" data-which="b">Copy timecode</button></div></div>`;
+    const speed = from.num * to.den === to.num * from.den
+      ? "Both rates run at the same speed, so the real time stays the same" + (same ? "." : " and only the numbering changes.")
+      : "The picture plays faster or slower, so the real time changes.";
+    show(`${same ? `<p class="tc-note">Both rates are the same, so both answers match.</p>` : ""}
+      <div class="tc-two"><div class="tc-way"><h3>Same frame count</h3><p>Keeps every frame and reads them at ${esc(to.label)}. ${speed}</p>${card("Result", a.timecode, a.frames, a.real, dayNote(a.frames, to))}<button type="button" class="tool-btn main" data-which="a">Copy timecode</button></div>
+      <div class="tc-way"><h3>Same real time</h3><p>Keeps the length in seconds. The frame count changes and is rounded to the nearest frame${off ? ", so the real time is " + off + " ms " + (b.offMillis > 0 ? "longer" : "shorter") : ""}.</p>${card("Result", b.timecode, b.frames, b.real, dayNote(b.frames, to))}<button type="button" class="tool-btn main" data-which="b">Copy timecode</button></div></div>`);
   }
   cout.addEventListener("click", (e) => { const b = e.target.closest("[data-which]"); if (b && convCopy[b.dataset.which]) copyOut(convCopy[b.dataset.which], b, "Copy timecode"); });
   [cin, fromEl, toEl].forEach((el) => { el.addEventListener("input", calcConv); el.addEventListener("change", calcConv); });

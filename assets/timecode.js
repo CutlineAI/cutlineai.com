@@ -75,6 +75,15 @@
     rate = rateOf(rate);
     var t = String(text == null ? "" : text).trim();
     if (!t) return { error: "Type a timecode, for example 01:02:03:04." };
+    // A plus or minus sign and a bare number is that many frames, as in Premiere Pro: +100 is 100 frames.
+    var grouped = /^[0-9]{1,3}(,[0-9]{3})+$/;
+    var count = /^([-+\u2212\u2013])\s*([0-9]+|[0-9]{1,3}(,[0-9]{3})+)$/.exec(t);
+    if (count) {
+      var digits = count[2].replace(/,/g, "");
+      if (digits.length > 8) return { error: "That is too many frames. Use up to 8 digits." };
+      return { frames: (count[1] === "+" ? 1 : -1) * parseInt(digits, 10) };
+    }
+    if (grouped.test(t)) return { error: "For a number of frames, put a plus or minus sign first, such as +" + t + "." };
     var sign = 1;
     if (/^[-\u2212\u2013]/.test(t)) { sign = -1; t = t.slice(1).trim(); }
     else if (t.charAt(0) === "+") t = t.slice(1).trim();
@@ -149,7 +158,7 @@
     var den = BigInt(from.num) * BigInt(to.den);
     var q = (2n * num + den) / (2n * den);
     var out = Number(q) * (neg ? -1 : 1);
-    return { frames: out, timecode: format(out, to), real: formatReal(out, to), offMillis: millis(out, to) - millis(frames, from) };
+    return { frames: out, timecode: format(out, to), real: formatReal(out, to), offMillis: Math.abs(millis(out, to)) - Math.abs(millis(frames, from)) };
   }
 
   return { RATES: RATES, getRate: getRate, parse: parse, format: format, partsToFrames: partsToFrames, millis: millis, formatMillis: formatMillis,
