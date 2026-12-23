@@ -31,3 +31,6 @@
   /* guides, recipes, free tools: the article first, the list after it */
   .docgrid .side[aria-label="Guides"],.docgrid .side[aria-label="Recipes"],.docgrid .side[aria-label="Free tools"]{order:2;margin-top:28px}
 }
+
+/* the narrowest phones: the header's button stays on screen */
+@media (max-width:340px){.top nav{gap:10px}}
