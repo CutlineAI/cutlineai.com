@@ -62,7 +62,7 @@ These are real requests you can type into Claude. Change the times, tracks and n
 | `Razor V1 and A1 at 1:10, 1:32 and 2:05.` | Adds cuts at those three times on those two tracks, then checks each one. |
 | `Trim 12 frames off the end of the clip at the playhead and ripple everything after it.` | Shortens that clip and pulls the following clips back by 12 frames. |
 | `Roll the cut at the playhead 6 frames later.` | Moves the edit point between two clips without changing the sequence length. |
-| `Find the silences on A1 and A2 and remove them.` | Detects pauses on each mic track and removes them in one batch, after backing up the sequence. |
+| `Find the silences on A1 and A2 and remove them.` | Detects the pauses and removes them in one batch, after backing up the sequence. |
 | `Find pauses longer than a second on A1 and just mark them for now.` | Adds a marker at each long pause and leaves the edit alone, so you can decide. |
 | `Close all the gaps, keeping picture and sound in sync.` | Closes the gaps on every track together and reports what moved. |
 | `Duck the music on A3 by 12 dB under the dialogue on A1.` | Adds volume keyframes on the music wherever there's dialogue, with ramps in and out. |

@@ -105,7 +105,7 @@ It has a new name: Podcast Cut. It's the same tool.
 
 ### What does Podcast Cut do?
 
-It takes the silences out of every mic and switches cameras to whoever is talking. It's made for interviews and podcasts.
+It takes the silences out of an interview or podcast, and switches cameras to whoever is talking.
 
 ### Who gets Podcast Cut?
 
