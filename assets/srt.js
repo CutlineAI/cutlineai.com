@@ -9,7 +9,7 @@
   var SEV = { refuse: 0, short: 1, warn: 2, note: 3 };
   var SEV_LABEL = { refuse: "Premiere will refuse this file", short: "Premiere will cut this file short", warn: "Warnings", note: "Notes" };
 
-  var REFUSED = "In our test Premiere refused a file like this. It imported nothing and showed no message.";
+  var REFUSED = "In our test Premiere refused a file like this. It imported nothing.";
   var CUT = "In our test Premiere took a file like this in, but cut it short.";
   var WHOLE = "In our test Premiere took a file like this in whole. We did not read back the words, so it can still come in wrong.";
   var UNTESTED = "We have not tested this in Premiere, so it may come in wrong.";
@@ -48,7 +48,7 @@
     "long-ms": ["warn", "A time has more than three digits of milliseconds", UNTESTED, null],
     "time-range": ["warn", "A time has minutes or seconds of 60 or more", UNTESTED, null],
     "zero-length": ["warn", "A cue ends at the same moment it starts", UNTESTED, null],
-    "bad-timing": ["warn", "A line looks like a time line but cannot be read as one", UNTESTED, null],
+    "bad-timing": ["warn", "A time line this tool cannot read", "SRT times look like 00:00:05,000 --> 00:00:07,000. Correct this line by hand and check the file again. Until then this cue is counted as part of the one before it, so the fix is switched off.", null],
     "junk-before-first-cue": ["warn", "Text before the first cue", UNTESTED, null],
     "cue-label": ["warn", "A cue has a name where its number should be", UNTESTED, "Replaced cue names with numbers."],
     "replacement-char": ["warn", "The text has the replacement character, which marks a letter that was lost", UNTESTED, null],
@@ -161,7 +161,7 @@
     for (var i = headerEnd; i < n; i++) {
       var m = TIMING.exec(lines[i]);
       if (m) T.push({ i: i, m: m });
-      else if (/-{1,2}>/.test(lines[i]) && /\d+:\d+/.test(lines[i])) add("bad-timing", i + 1, null, lines[i].trim().slice(0, 60));
+      else if (/-{1,2}>/.test(lines[i]) && (/\d+:\d+/.test(lines[i]) || /^\s*[\d.,:]+\s*-{1,2}>\s*[\d.,:]+/.test(lines[i]))) add("bad-timing", i + 1, null, lines[i].trim().slice(0, 60));
     }
     if (!T.length) { add("no-cues", null, null); return finish(); }
 
@@ -279,7 +279,8 @@
     return { text: out, bytes: bytes, changes: changes, left: groups(leftF) };
   }
 
-  function canFix(res) { return res.findings.some(function (f) { return !!INFO[f.code][3]; }); }
+  // A time line that can't be read would be folded into the cue before it, so nothing is fixed until it is corrected.
+  function canFix(res) { return !res.findings.some(function (f) { return f.code === "bad-timing"; }) && res.findings.some(function (f) { return !!INFO[f.code][3]; }); }
 
   function fixedName(name) {
     var base = String(name || "captions").replace(/\.[^.\\/]*$/, "");
