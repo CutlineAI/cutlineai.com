@@ -26,6 +26,7 @@
 - [Organise a messy Premiere Pro Project panel with AI](https://cutlineai.com/guides/organise-premiere-pro-project-panel.md): Ask Cutline to file the loose clips, sound, graphics and sequences in your Premiere Pro project into bins. A real run on 22 loose items, before and after.
 - [Cut clips to the beat in Premiere Pro with AI](https://cutlineai.com/guides/cut-to-the-beat-premiere-pro.md): Give Cutline the tempo and it puts your clips on the beat in Premiere Pro, one after another, in the order you ask. A real run with 16 clips.
 - [How to replace a font across every comp in After Effects](https://cutlineai.com/guides/replace-fonts-after-effects.md): Change one font everywhere in an After Effects project with a short script, plus how to find the exact font names. Undo can't reverse it, so save a copy first.
+- [How to edit in Premiere Pro with ChatGPT](https://cutlineai.com/guides/edit-premiere-pro-with-chatgpt.md): Connect the ChatGPT desktop app to Premiere Pro on a Mac with Cutline, what we asked it to do, and the three words to start your request with.
 
 ## Recipes
 
