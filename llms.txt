@@ -57,5 +57,6 @@
 
 - [Features](https://cutlineai.com/features.html): the full list of what Cutline does, as an edit decision list.
 - [Everything in one file](https://cutlineai.com/llms-full.txt): all guides and help pages as plain Markdown.
+- [Add-ons](https://cutlineai.com/addons.html): every add-on you can have today, and what is coming.
 - [Plugin](https://cutlineai.com/plugin.html): what the Cutline panel is and does, next to your timeline in Premiere Pro and After Effects.
 - [What's new](https://cutlineai.com/whats-new.html): what changed in Cutline 1.2.

@@ -1,0 +1,123 @@
+/* Add-ons and Podcast Cut pages, and the buy lines on the home page. Sits on top of home5.css. */
+
+/* On the home page: the Podcast Cut card and the 1.2 list */
+.txt .how{color:var(--tx);white-space:nowrap;text-underline-offset:4px;text-decoration-color:var(--tx3)}
+.txt p.buy{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:15px}
+.txt p.buy .btn{height:40px;color:#000}
+.txt p.tag.had{margin-top:-8px;font-size:13px;line-height:1.45;color:var(--tx2)}
+.nbuy{display:block;margin-top:14px;color:var(--tx)}
+.nbuy a{color:var(--tx);font-weight:600;text-underline-offset:5px}
+.nhad{display:block;margin-top:6px;font-size:15px}
+
+/* Menu: the current page, and the one link that stays on a phone */
+.nav nav a[aria-current]{color:#fff;font-weight:600}
+@media (max-width:760px){
+  .nav nav{display:flex;margin-left:auto}
+  .nav nav a:not(.keep):not([href$="#prices"]):not([href$="prices.html"]){display:none}
+  .nav nav a[href$="prices.html"]{display:inline-flex;align-items:center;min-height:44px}
+  .nav .btn{margin-left:0}
+}
+
+/* The two new pages */
+.sub-page main{padding-top:var(--nav)}
+.ph-head{padding:clamp(56px,8vw,128px) 0 0}
+.ph-head h1,.pc-t h1{font-size:clamp(56px,9vw,144px)}
+.price{margin-top:30px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.price b{font-size:clamp(48px,5vw,76px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.price span{font-size:19px;color:var(--tx2)}
+.acts{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.acts .how{font-size:17px;text-underline-offset:5px;text-decoration-color:var(--tx3);padding:10px 0}
+.had,.need-cl{margin-top:16px;font-size:15px;color:var(--tx2);max-width:32em}
+.need-cl{color:var(--tx)}
+.had+.had,.need-cl+.had{margin-top:6px}
+
+/* A product: words beside its picture, shown at full size */
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,110px);align-items:center;background:var(--s2);border-radius:28px;padding:clamp(28px,4.5vw,72px)}
+.prod+.prod{margin-top:20px}
+.prod h2{font-size:clamp(36px,4.6vw,68px)}
+.prod .what{margin-top:24px;font-size:clamp(18px,1.5vw,22px);line-height:1.42;color:var(--tx2);max-width:28em}
+.prod-p img{width:100%;max-width:440px;margin-inline:auto;border-radius:18px;box-shadow:0 0 0 1px var(--line2)}
+.now{margin-top:clamp(40px,5vw,76px)}
+
+/* Coming soon: clearly apart, outlined, no pictures, nothing to press */
+.later{margin-top:clamp(100px,11vw,180px)}
+.later h2,.qa h2,.steps h2{font-size:clamp(36px,4.6vw,68px)}
+.later ul{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.later li{border:1px dashed var(--line2);border-radius:22px;padding:28px 30px}
+.later h3{font-size:26px;letter-spacing:-.025em;color:var(--tx2)}
+.later li p{margin-top:8px;color:var(--tx2);font-size:18px}
+.later li p.tag{margin-top:22px;font-size:15px;color:var(--tx)}
+
+.qa{margin-top:clamp(100px,11vw,180px);padding-bottom:clamp(100px,11vw,180px)}
+.qa dl{margin-top:40px;border-top:1px solid var(--line2)}
+.qa dt{font-size:clamp(19px,1.6vw,23px);font-weight:600;letter-spacing:-.015em;padding-top:26px}
+.qa dt+dd~dt{border-top:1px solid var(--line)}
+.qa dd{margin:8px 0 0;padding-bottom:26px;color:var(--tx2);font-size:18px;max-width:46em}
+
+/* Podcast Cut */
+.pc-hero{padding:clamp(40px,5vw,72px) 0 0}
+.pc-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,110px);align-items:center}
+.crumb{font-size:15px;margin-bottom:18px}.crumb a{color:var(--tx2);text-underline-offset:4px}
+.pc-t .lede{max-width:24em}
+.steps{margin-top:clamp(100px,11vw,180px)}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:48px}
+.four>div{border-top:1px solid var(--line2);padding-top:20px}
+.four dt{font-size:21px;font-weight:600;letter-spacing:-.015em}
+.four dd{margin:8px 0 0;color:var(--tx2);font-size:17px}
+.cams-sec{margin-top:clamp(100px,11vw,180px)}
+.points{list-style:none;padding:0;margin-top:32px;display:grid;gap:18px;color:var(--tx2);font-size:clamp(17px,1.3vw,19px);max-width:30em}
+.points b{color:var(--tx)}
+.buyband{background:#F5F5F7;color:#0B0B0D;text-align:center;padding:clamp(80px,9vw,150px) 0}
+.buyband h2{font-size:clamp(40px,6vw,96px);margin-bottom:36px}
+.buyband .btn.pill{background:#0B0B0D;color:#fff}
+.buyband p{margin-top:22px;color:#55575e}
+.buyband :focus-visible{outline-color:#0B0B0D}
+
+@media (min-width:901px){.flip .prod-p{order:-1}.prod.flip{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
+@media (max-width:900px){
+  .prod,.pc-in{grid-template-columns:minmax(0,1fr)}
+  .later ul{grid-template-columns:1fr}
+  .four{grid-template-columns:1fr 1fr;gap:28px 20px}
+}
+@media (max-width:760px){
+  .prod{border-radius:22px;padding:26px 18px}
+  .ph-head h1,.pc-t h1{font-size:clamp(52px,16vw,96px)}
+}
+@media (max-width:480px){.four{grid-template-columns:1fr}}
+
+/* The four add-ons of 28 December */
+.pc-in.solo{grid-template-columns:minmax(0,1fr)}
+.credit{margin-top:10px;text-align:center;font-size:13px;color:var(--tx3)}
+.sub-l{margin-top:14px;font-size:19px;color:var(--tx2)}
+.all{margin-top:36px;border-top:1px solid var(--line2)}
+.all>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.all dt{font-weight:600}.all dd{margin:0;color:var(--tx2);line-height:1.6}
+.incl{margin-top:20px}
+.incl h2{font-size:clamp(30px,3.4vw,48px);margin:clamp(40px,5vw,72px) 0 0}
+.incl ul{list-style:none;padding:0;margin-top:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.incl li{background:var(--s2);border-radius:22px;padding:28px 30px;display:flex;flex-direction:column}
+.incl h3{font-size:28px;letter-spacing:-.025em}
+.incl li p{margin-top:10px;color:var(--tx2);font-size:18px}
+.incl li p.acts{margin-top:auto;padding-top:14px}
+.incl li a.how{color:var(--tx)}
+.incl+.prod{margin-top:20px}
+@media (max-width:900px){.incl ul{grid-template-columns:1fr}}
+@media (max-width:600px){.all>div{grid-template-columns:1fr}}
+
+/* Coming soon: a card with its picture for each add-on that isn't out */
+.later.cardset ul.cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+.later.cardset li{border:0;background:var(--s2);padding:14px 14px 22px;display:flex;flex-direction:column}
+.shot{aspect-ratio:880/1520;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line2);background:#232323}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot.ico{position:relative;color:#fff}
+.shot.ico svg{position:absolute;left:50%;top:50%;width:36%;height:auto;transform:translate(-50%,-50%)}
+.prod-p .shot{max-width:440px;margin-inline:auto;border-radius:18px}
+.prod-p .shot img{border-radius:0;box-shadow:none}
+.later.cardset h3{color:var(--tx);margin:18px 8px 0;font-size:24px}
+.later.cardset li p{margin:8px 8px 0;font-size:16px;line-height:1.45}
+.later.cardset li p.tag{margin-top:auto;padding-top:16px;font-size:15px;color:var(--tx)}
+.later.cardset li p.acts{margin-top:6px}
+.later.cardset a.how{color:var(--tx);font-size:15px;padding:6px 0}
+@media (max-width:1100px){.later.cardset ul.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.later.cardset ul.cards{grid-template-columns:minmax(0,1fr)}.shot{aspect-ratio:1/1}}
+.prod-p.wide img{max-width:none}
