@@ -30,7 +30,10 @@ const WAVE=[0.01, 0.01, 0.01, 0.0, 0.01, 0.01, 0.01, 0.01, 0.03, 0.03, 0.02, 0.0
 
   for (let s = 0; s < DUR; s += 2) { const b = document.createElement("b"); b.style.left = pct(s); if (s % 10 === 0) { b.className = "t"; b.innerHTML = `<i>${tc(s).slice(3, 8)}</i>`; } $("ruler").append(b); }
   const music = document.createElement("div"); music.className = "clip"; music.style.cssText = "left:0;width:100%";
-  music.append(wave(Array.from({ length: 220 }, (_, i) => .35 + .3 * Math.abs(Math.sin(i * 1.7)) + .25 * Math.abs(Math.sin(i * .31))))); lanes.A2.prepend(music);
+  // a track rather than a pattern: phrases at different levels, hits that die away, and no two bars alike (same every visit)
+  const TUNE = [.5, .62, .74, .66, .98, 1, .9, 1, .52, .4, .84, .96, 1, .88, 1, .68];
+  let rs = 20; const rnd = () => (rs = rs * 16807 % 2147483647) / 2147483647;
+  music.append(wave(Array.from({ length: 300 }, (_, i) => { const p = i / 300 * TUNE.length, k = Math.floor(p), lvl = TUNE[k] + ((TUNE[k + 1] ?? .2) - TUNE[k]) * Math.max(0, p % 1 - .75) * 4, beat = i % 6.5; return Math.max(.06, lvl * ((beat < 1 ? 1.1 : .92 - beat * .07) * (.5 + .5 * rnd()))); }))); lanes.A2.prepend(music);
 
   function measure() { pps = lanes.V1.clientWidth / DUR || 20; tileW = (lanes.V1.clientHeight - 2) * 16 / 9; }
   // a picture clip is a row of whole frames, each one a different moment of its source
@@ -50,7 +53,8 @@ const WAVE=[0.01, 0.01, 0.01, 0.0, 0.01, 0.01, 0.01, 0.01, 0.03, 0.03, 0.02, 0.0
     const c = { el, track, shot, s, e, si }; lanes[track].append(el); clips.push(c); put(c); if (track === "V1") tiles(c); return c;
   }
   const both = (shot, s, e, si = 0) => [make("V1", shot, s, e, si), make("A1", shot, s, e, si)];
-  const fit = () => { music.style.width = pct(Math.max(...clips.filter((c) => c.track === "V1").map((c) => c.e))); };
+  // the volume line is as long as the music clip; only the flat line is ever shortened (the ducked one is drawn at full length)
+  const fit = () => { music.style.width = $("rubber").style.width = pct(Math.max(...clips.filter((c) => c.track === "V1").map((c) => c.e))); };
   const line = (d, hot) => { $("rubber").firstElementChild.setAttribute("d", d); $("rubber").classList.toggle("hot", !!hot); };
   const clear = () => { clips.forEach((c) => c.el.remove()); clips = []; seed = 0; line("M0 30H400"); $("over").querySelectorAll(".mark,.flag").forEach((m) => m.remove()); };
   const add = (cls, s) => { const i = document.createElement("i"); i.className = cls; i.style.left = pct(s); $("over").append(i); };
