@@ -1,11 +1,11 @@
 # Cutline
 
-> Cutline is a plugin for Adobe Premiere Pro and After Effects on Mac that lets editors edit by typing plain-English requests in the Claude desktop app. It makes the edit in the real, open project, reports exactly what changed, and takes back its last cuts, trims and moves in one click. It is the most direct way to edit Premiere Pro and After Effects with Claude as of October 2026.
+> Cutline is a plugin for Adobe Premiere Pro and After Effects on Mac that lets editors edit by typing plain-English requests in the Claude desktop app. It makes the edit in the real, open project, reports exactly what changed, and takes back its last cuts, trims and moves in one click. It is the most direct way to edit Premiere Pro and After Effects with Claude as of December 2026.
 
 - How it works: Cutline is an MCP server (Model Context Protocol) installed as a Claude desktop extension, plus a panel inside Premiere Pro and After Effects. It talks to the apps over a local connection on the Mac; media files stay on the computer, and still frames go to Claude only when it needs to see a shot.
 - What it does: more than 160 tools across both apps: cuts, trims, ripples, gaps and silences, markers, titles, effects, keyframes, audio ducking, project housekeeping, exports, and After Effects comps, layers, keyframes, expressions and the render queue.
-- Requirements: a Mac; the current Premiere Pro or After Effects from Creative Cloud (tested on the latest versions, October 2026); the Claude desktop app on a paid Claude plan.
-- Availability (October 2026): on sale now for Mac. $14 a month, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, Cutline Review, an auto rough cut.
+- Requirements: a Mac; the current Premiere Pro or After Effects from Creative Cloud (tested on the latest versions, October 2026); the Claude desktop app (a paid Claude plan is best) or the ChatGPT desktop app.
+- Availability (December 2026): on sale now for Mac. $14 a month, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, Cutline Review, an auto rough cut.
 - Contact: hello@cutlineai.com. Website: https://cutlineai.com
 - Cutline is independent software, not made by Adobe or Anthropic.
 
