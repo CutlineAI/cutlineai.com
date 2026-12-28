@@ -27,6 +27,7 @@
 - [Cut clips to the beat in Premiere Pro with AI](https://cutlineai.com/guides/cut-to-the-beat-premiere-pro.md): Give Cutline the tempo and it puts your clips on the beat in Premiere Pro, one after another, in the order you ask. A real run with 16 clips.
 - [How to replace a font across every comp in After Effects](https://cutlineai.com/guides/replace-fonts-after-effects.md): Change one font everywhere in an After Effects project with a short script, plus how to find the exact font names. Undo can't reverse it, so save a copy first.
 - [How to edit in Premiere Pro with ChatGPT](https://cutlineai.com/guides/edit-premiere-pro-with-chatgpt.md): Connect the ChatGPT desktop app to Premiere Pro on a Mac with Cutline, what we asked it to do, and the three words to start your request with.
+- [Claude in the browser, the desktop app or Claude Code: which one for video editing?](https://cutlineai.com/guides/claude-browser-desktop-or-code-for-video-editing.md): To make changes in Premiere Pro or After Effects, open the Claude desktop app. Why a browser tab isn't enough, and where Claude Code fits.
 
 ## Recipes
 
