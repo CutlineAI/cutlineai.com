@@ -108,7 +108,7 @@ Know these limits before you rely on it.
 - **The AI can misunderstand.** A vague request can land on the wrong clip or the wrong range. Check each edit, especially on real client work.
 - **Adobe's scripting has gaps.** Scripts can't create adjustment layers, so Cutline reuses one from your project. It can make a caption track from a caption file but can't read the caption text back. Some Premiere versions don't let scripts remove effects. When something isn't possible, Cutline says so and explains how to do it by hand.
 
-Colour matching, working through review notes and an auto rough cut are coming soon.
+Colour matching and working through review notes are coming soon.
 
 ## Is my footage private?
 
