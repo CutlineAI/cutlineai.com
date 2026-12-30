@@ -158,7 +158,7 @@ Coming soon.
 
 ## Review add-on (Premiere Pro)
 
-Coming soon.
+Included with every plan.
 
 - `Action my review notes.`
 - `Go through my open notes in order and tell me which ones you couldn't do.`

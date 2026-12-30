@@ -221,7 +221,7 @@ Skin decides the grade. If something looks too dark or too colourful to you, say
 
 ### Review
 
-For Premiere Pro. Coming soon. A review page for your revision notes.
+For Premiere Pro. Included with every plan. A review page for your revision notes. Switch it on under Add-ons.
 
 - Open the **Review** page with a sequence open. Choose **Linked to timeline**, where the player follows Premiere's playhead, or **Independent**, where you play and scrub here without moving Premiere.
 - Click **Render preview** for smooth playback. It renders through Adobe Media Encoder while you keep editing. Without a preview, you see Premiere's frame.

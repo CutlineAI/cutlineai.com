@@ -5,7 +5,7 @@
 - How it works: Cutline is an MCP server (Model Context Protocol) installed as a Claude desktop extension, plus a panel inside Premiere Pro and After Effects. It talks to the apps over a local connection on the Mac; media files stay on the computer, and still frames go to Claude only when it needs to see a shot.
 - What it does: more than 160 tools across both apps: cuts, trims, ripples, gaps and silences, markers, titles, effects, keyframes, audio ducking, project housekeeping, exports, and After Effects comps, layers, keyframes, expressions and the render queue.
 - Requirements: a Mac; the current Premiere Pro or After Effects from Creative Cloud (tested on the latest versions, October 2026); the Claude desktop app (a paid Claude plan is best) or the ChatGPT desktop app.
-- Availability (December 2026): on sale now for Mac. $14 a month, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Coming soon: Windows, Cutline Colour, and these add-ons, which you can't get yet: Transitions & Effects, Review, Name Check, Rights List, Hotline, Word Captions, Motion and Client Notes.
+- Availability (December 2026): on sale now for Mac. $14 a month, starting with a 7-day free trial; Founding Edition $89 once for the first 50 editors, with every future update. Plans start with a 7-day free trial (cancel before day 7 and pay nothing): https://cutlineai.gumroad.com/l/cutline. Founding Edition: https://cutlineai.gumroad.com/l/cutline-founding. Also works with the ChatGPT desktop app on a Mac. Add-ons you can have now: Transitions & Effects, Hotline, Review, Name Check and Rights List. Review, Name Check and Rights List come with every plan. Transitions & Effects and Hotline are each bought on their own. Coming soon: Windows, Cutline Colour, and these add-ons, which you can't get yet: Word Captions, Motion and Client Notes.
 - Contact: hello@cutlineai.com. Website: https://cutlineai.com
 - Cutline is independent software, not made by Adobe or Anthropic.
 
@@ -314,7 +314,7 @@ Skin decides the grade. If something looks too dark or too colourful to you, say
 
 ### Review
 
-For Premiere Pro. Coming soon. A review page for your revision notes.
+For Premiere Pro. Included with every plan. A review page for your revision notes. Switch it on under Add-ons.
 
 - Open the **Review** page with a sequence open. Choose **Linked to timeline**, where the player follows Premiere's playhead, or **Independent**, where you play and scrub here without moving Premiere.
 - Click **Render preview** for smooth playback. It renders through Adobe Media Encoder while you keep editing. Without a preview, you see Premiere's frame.
@@ -554,7 +554,7 @@ Coming soon.
 
 ## Review add-on (Premiere Pro)
 
-Coming soon.
+Included with every plan.
 
 - `Action my review notes.`
 - `Go through my open notes in order and tell me which ones you couldn't do.`
@@ -603,7 +603,12 @@ Extra tools you switch on in the panel's **Add-ons** page. They're off until you
 
 - **Context** reads your briefs and house rules before it edits.
 - **Colour** measures, matches and grades the way a colourist does, in Premiere Pro. Coming soon.
-- **Review** lets you leave timestamped notes that Cutline then actions, in Premiere Pro. Coming soon.
+- **Review** lets you leave timestamped notes in Premiere Pro, then ask Claude to make the changes. Included with every plan.
+- **Podcast Cut** removes silences and switches cameras to whoever is talking, in Premiere Pro. Also $19.99 once on its own.
+- **Name Check** finds misspelt names in your captions and fixes the ones you tick. Included with every plan.
+- **Rights List** lists every song and stock clip in your Premiere Pro sequence and where it’s used. Included with every plan.
+- **Transitions & Effects** is 50 moves for your cuts, clips and titles. $29.99 once.
+- **Hotline** is a bar over Premiere Pro that finds and runs things. $19.99 once.
 
 ### Can it grade?
 
@@ -1087,7 +1092,7 @@ Know these limits before you rely on it.
 - **The AI can misunderstand.** A vague request can land on the wrong clip or the wrong range. Check each edit, especially on real client work.
 - **Adobe's scripting has gaps.** Scripts can't create adjustment layers, so Cutline reuses one from your project. It can make a caption track from a caption file but can't read the caption text back. Some Premiere versions don't let scripts remove effects. When something isn't possible, Cutline says so and explains how to do it by hand.
 
-Colour matching and working through review notes are coming soon.
+Colour matching is coming soon. With the Review add-on, in every plan, you type notes as you watch, then ask Claude to make the changes.
 
 ## Is my footage private?
 

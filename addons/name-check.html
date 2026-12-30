@@ -2,8 +2,8 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<title>Name Check for Premiere Pro captions | Cutline</title>
-<meta name="description" content="Find misspelt names in your captions, with timecodes. Coming soon to Cutline.">
+<title>Check names are spelled right in Premiere captions | Cutline</title>
+<meta name="description" content="Keep each client’s names in a list. Name Check finds the misspellings in your Premiere Pro captions or an .srt file.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
@@ -11,18 +11,18 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cutline">
 <meta property="og:url" content="https://cutlineai.com/addons/name-check.html">
-<meta property="og:title" content="Name Check for Premiere Pro captions | Cutline">
-<meta property="og:description" content="Find misspelt names in your captions, with timecodes. Coming soon to Cutline.">
+<meta property="og:title" content="Check names are spelled right in Premiere captions | Cutline">
+<meta property="og:description" content="Keep each client’s names in a list. Name Check finds the misspellings in your Premiere Pro captions or an .srt file.">
 <meta property="og:image" content="https://cutlineai.com/img/og5.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@editcutline">
-<meta name="twitter:title" content="Name Check for Premiere Pro captions | Cutline">
-<meta name="twitter:description" content="Find misspelt names in your captions, with timecodes. Coming soon to Cutline.">
-<link rel="alternate" type="text/plain" href="https://cutlineai.com/llms.txt" title="Cutline for AI assistants"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cutlineai.com/#org","name":"Cutline","url":"https://cutlineai.com/","email":"hello@cutlineai.com","logo":"https://cutlineai.com/img/logo.png","sameAs":["https://www.instagram.com/editcutline/","https://x.com/editcutline","https://www.youtube.com/@CutlineAI","https://github.com/CutlineAI"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cutline","item":"https://cutlineai.com/"},{"@type":"ListItem","position":2,"name":"Add-ons","item":"https://cutlineai.com/addons.html"},{"@type":"ListItem","position":3,"name":"Name Check","item":"https://cutlineai.com/addons/name-check.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What will I need?","acceptedAnswer":{"@type":"Answer","text":"A Mac, Premiere Pro and Cutline."}},{"@type":"Question","name":"Is it a spellchecker?","acceptedAnswer":{"@type":"Answer","text":"No. It only looks for the names on your list."}}]}]}</script>
+<meta name="twitter:title" content="Check names are spelled right in Premiere captions | Cutline">
+<meta name="twitter:description" content="Keep each client’s names in a list. Name Check finds the misspellings in your Premiere Pro captions or an .srt file.">
+<link rel="alternate" type="text/plain" href="https://cutlineai.com/llms.txt" title="Cutline for AI assistants"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cutlineai.com/#org","name":"Cutline","url":"https://cutlineai.com/","email":"hello@cutlineai.com","logo":"https://cutlineai.com/img/logo.png","sameAs":["https://www.instagram.com/editcutline/","https://x.com/editcutline","https://www.youtube.com/@CutlineAI","https://github.com/CutlineAI"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cutline","item":"https://cutlineai.com/"},{"@type":"ListItem","position":2,"name":"Add-ons","item":"https://cutlineai.com/addons.html"},{"@type":"ListItem","position":3,"name":"Name Check","item":"https://cutlineai.com/addons/name-check.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do I need?","acceptedAnswer":{"@type":"Answer","text":"A Mac, Premiere Pro or After Effects for the panel, and Cutline (a membership, its free trial or the Founding Edition)."}},{"@type":"Question","name":"Who fixes captions on a timeline?","acceptedAnswer":{"@type":"Answer","text":"You tick them and Claude makes the fixes. On Premiere Pro’s normal caption tracks it adds a corrected track and keeps the old one. The new track may not keep the old look."}},{"@type":"Question","name":"What about titles?","acceptedAnswer":{"@type":"Answer","text":"Other titles, and anything made in After Effects, are listed with timecodes for you to fix by hand."}},{"@type":"Question","name":"Is it a spellchecker?","acceptedAnswer":{"@type":"Answer","text":"No. It only looks for the names on your list."}},{"@type":"Question","name":"How do I switch it on?","acceptedAnswer":{"@type":"Answer","text":"In the Cutline panel, open Add-ons from the menu at the top right and press Add."}},{"@type":"Question","name":"Which versions has it been tried in?","acceptedAnswer":{"@type":"Answer","text":"So far only the Beta version of Premiere Pro (27.1), on a Mac."}}]}]}</script>
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../home5/fonts.css?v=1798622109">
-<link rel="stylesheet" href="../home5/home5.css?v=1798622109">
-<link rel="stylesheet" href="../home5/pages.css?v=1798622109">
+<link rel="stylesheet" href="../home5/fonts.css?v=1798630871">
+<link rel="stylesheet" href="../home5/home5.css?v=1798630871">
+<link rel="stylesheet" href="../home5/pages.css?v=1798630871">
 <style>@media (max-width:760px){html .nav nav a.keep.keep{display:flex;align-items:center;min-height:44px}}@media (max-width:440px){html .nav .nav-in{gap:10px;padding-inline:16px}html .nav nav{gap:14px}html .nav .brand{flex-shrink:0}}@media (max-width:379px){html .nav nav a.keep.keep{display:none}}</style>
 </head>
 <body class="sub-page">
@@ -30,7 +30,7 @@
 
 <header class="nav"><div class="nav-in">
  <a class="brand" href="../index.html" aria-label="Cutline home"><svg viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#F5F5F7"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#F5F5F7"/></svg><span>Cutline</span></a>
- <nav aria-label="Main"><a href="../index.html#new">New in 1.2</a><a href="../features.html">Features</a><a href="../index.html#panel">Plugin</a><a class="keep" style="white-space:nowrap" href="../addons.html" aria-current="page">Add-ons</a><a href="../index.html#prices">Prices</a></nav>
+ <nav aria-label="Main"><a href="../whats-new.html#v1-3">New in 1.3</a><a href="../features.html">Features</a><a href="../index.html#panel">Plugin</a><a class="keep" style="white-space:nowrap" href="../addons.html" aria-current="page">Add-ons</a><a href="../index.html#prices">Prices</a></nav>
  <a class="btn pill sm" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free</a>
 </div></header>
 
@@ -40,8 +40,10 @@
   <div class="pc-t">
    <p class="crumb"><a href="../addons.html">Add-ons</a></p>
    <h1>Name Check.</h1>
-   <p class="lede">Keep a list of the names each client needs spelled right. It will find the misspellings in your captions, with the timecode for each.</p>
-   <p class="price"><b>Coming soon</b></p>
+   <p class="lede">Keep a list of the names each client needs spelled right. It finds the misspellings in your captions, with the timecode for each.</p>
+   <p class="price"><b>Included</b> <span>with every plan</span></p>
+   <p class="acts"><a class="btn pill" href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try Cutline free for 7 days</a></p>
+   <p class="had">Then $14 a month. Also in the Founding Edition.</p>
   </div>
   <figure class="prod-p"><img src="../img/addons/names.png" width="880" height="1520" alt="The Name Check page in the Cutline panel: three names to fix, each showing the wrong and right spelling, the caption line and its timecode"></figure>
  </div>
@@ -52,9 +54,9 @@
   <h2 id="how-h">Spelled right. <span class="g">You choose what changes.</span></h2>
   <dl class="four">
    <div><dt>A list per client</dt><dd>Add each name and word once, under the client it belongs to.</dd></div>
-   <div><dt>Sure, or please check</dt><dd>Every find will show its timecode and how sure it is.</dd></div>
-   <div><dt>Tick what to fix</dt><dd>Only what you tick will be changed.</dd></div>
-   <div><dt>Or drop in a file</dt><dd>Drop an .srt on the page for a fixed copy with the same timings.</dd></div>
+   <div><dt>Sure, or please check</dt><dd>Every find has its timecode and says how sure it is.</dd></div>
+   <div><dt>Tick what to fix</dt><dd>Only what you tick gets changed.</dd></div>
+   <div><dt>Or drop in a file</dt><dd>Drop an .srt on the page for a fixed copy with the same timings. Your original isn&rsquo;t changed, and no Claude is needed.</dd></div>
   </dl>
  </div>
 </section>
@@ -63,10 +65,18 @@
  <div class="wrap">
   <h2 id="qa-h">Before you start.</h2>
   <dl>
-   <dt>What will I need?</dt>
-   <dd>A Mac, Premiere Pro and Cutline.</dd>
+   <dt>What do I need?</dt>
+   <dd>A Mac, Premiere Pro or After Effects for the panel, and Cutline (a membership, its free trial or the Founding Edition).</dd>
+   <dt>Who fixes captions on a timeline?</dt>
+   <dd>You tick them and Claude makes the fixes. On Premiere Pro&rsquo;s normal caption tracks it adds a corrected track and keeps the old one. The new track may not keep the old look.</dd>
+   <dt>What about titles?</dt>
+   <dd>Other titles, and anything made in After Effects, are listed with timecodes for you to fix by hand.</dd>
    <dt>Is it a spellchecker?</dt>
    <dd>No. It only looks for the names on your list.</dd>
+   <dt>How do I switch it on?</dt>
+   <dd>In the Cutline panel, open Add-ons from the menu at the top right and press Add.</dd>
+   <dt>Which versions has it been tried in?</dt>
+   <dd>So far only the Beta version of Premiere Pro (27.1), on a Mac.</dd>
   </dl>
  </div>
 </section>
@@ -83,6 +93,6 @@
  </div>
  <p class="tm">Cutline is independent software. Adobe, Premiere Pro and After Effects are trademarks of Adobe. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI. Cutline isn&rsquo;t made, endorsed or sponsored by any of them. &copy; 2026 Cutline.</p>
 </div></footer><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
-<script src="/assets/utm.js?v=1798622109" defer></script>
+<script src="/assets/utm.js?v=1798630871" defer></script>
 </body>
 </html>

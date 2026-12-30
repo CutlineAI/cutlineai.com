@@ -23,7 +23,12 @@ Extra tools you switch on in the panel's **Add-ons** page. They're off until you
 
 - **Context** reads your briefs and house rules before it edits.
 - **Colour** measures, matches and grades the way a colourist does, in Premiere Pro. Coming soon.
-- **Review** lets you leave timestamped notes that Cutline then actions, in Premiere Pro. Coming soon.
+- **Review** lets you leave timestamped notes in Premiere Pro, then ask Claude to make the changes. Included with every plan.
+- **Podcast Cut** removes silences and switches cameras to whoever is talking, in Premiere Pro. Also $19.99 once on its own.
+- **Name Check** finds misspelt names in your captions and fixes the ones you tick. Included with every plan.
+- **Rights List** lists every song and stock clip in your Premiere Pro sequence and where it’s used. Included with every plan.
+- **Transitions & Effects** is 50 moves for your cuts, clips and titles. $29.99 once.
+- **Hotline** is a bar over Premiere Pro that finds and runs things. $19.99 once.
 
 ### Can it grade?
 
@@ -109,7 +114,7 @@ It takes the silences out of an interview or podcast, and switches cameras to wh
 
 ### Who gets Podcast Cut?
 
-People who were members or on a free trial before Cutline 1.2 came out on 21 December 2026, and everyone with the Founding Edition. If your free trial ends without becoming a membership, Podcast Cut ends with it.
+Anyone can buy it on its own for $19.99. It is already yours if you were a member or on a free trial before Cutline 1.2 came out on 21 December 2026, or own the Founding Edition. If that free trial ends without becoming a membership, it ends with it.
 
 ### Is the "first 100 members" offer still on?
 
