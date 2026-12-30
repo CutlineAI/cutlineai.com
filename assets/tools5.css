@@ -1,0 +1,65 @@
+/* Look 5 for the free tools. Loads after tools.css. */
+.tool-card{border-radius:18px;background:#0B0B0D}
+.tool input,.tool select,.tool-btn{border-radius:10px}
+.tool input,.tool select{border-color:rgba(255,255,255,.22);background:#000}
+.tool :focus-visible{outline:2px solid #fff;outline-offset:2px}
+.tool-btn.main{font-family:var(--body);font-weight:500;text-transform:none;font-size:17px;border-radius:999px;padding:10px 22px}
+.tool-card h2{font-family:var(--body);font-size:clamp(24px,2.4vw,30px)!important;letter-spacing:-.026em}
+.tc-res dd.tc-big{font-family:var(--body);font-weight:700;letter-spacing:-.03em;font-size:clamp(36px,7vw,56px)}
+.tc-err{border-radius:2px}
+.tool-btn.quiet{border-radius:10px}
+
+/* Look 5: paper edit, expressions, checklist */
+.tool textarea{border-radius:10px;border-color:rgba(255,255,255,.22)}
+.pe-row{border-radius:14px;border-left-width:1px;border-color:rgba(255,255,255,.14);background:#000;position:relative;overflow:hidden}
+.pe-row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grey)}
+.pe-row[data-mark="keep"]::before{background:#fff}
+.pe-row[data-mark="cut"]::before{background:var(--marker)}
+.pe-row[data-mark="keep"],.pe-row[data-mark="cut"]{border-left-color:rgba(255,255,255,.14)}
+.pe-row{padding-left:20px}
+.ex{border-top-color:rgba(255,255,255,.12)}
+.ex h3{font-family:var(--body);letter-spacing:-.02em}
+.ex-code{border-radius:10px;border-color:rgba(255,255,255,.18)}
+.ex .tool-btn.main{font-size:16px;padding:8px 18px}
+.ck-list li{border-top-color:rgba(255,255,255,.1)}
+.tool .ck-list input[type=checkbox]{border-radius:6px}
+@media print{.pe-row::before{display:none}.pe-row{border-radius:0;padding-left:14px}}
+/* one tool live: its own side list would only link to itself */
+.side.one{visibility:hidden}
+@media (max-width:860px){.side.one{display:none}}
+
+/* ---- The approved panel look (21 Dec 2026): each tool is one Cutline panel. Matches pack/panel/panel.css. ---- */
+.tp-panel{max-width:480px;background:#232323;border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;color:#F5F5F7;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.tp-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.09)}
+.tp-brand{display:flex;align-items:center;gap:8px;font-family:'Barlow Condensed',var(--display),sans-serif;font-weight:800;font-size:19px;letter-spacing:.02em}
+.tp-brand .mark{width:27px;height:auto}
+.tp-name{font-size:13px;font-weight:600;background:rgba(255,255,255,.07);border-radius:8px;padding:7px 11px;white-space:nowrap}
+.tp-panel .tool{gap:0;margin:0}
+.tp-panel .tool-help{color:#8E9097;font-size:13px;line-height:1.45;padding:12px 16px 0;order:9;padding-bottom:16px}
+.tp-panel .tool-help code{color:#F5F5F7;font-size:12px}
+.tp-panel .tool-card{background:none;border:0;border-bottom:1px solid rgba(255,255,255,.09);border-radius:0;padding:18px 16px 20px}
+.tp-panel .tool-card h2{font-family:inherit;font-size:19px!important;font-weight:650;letter-spacing:-.01em;margin:0 0 14px!important}
+.tp-panel .tool h3,.tp-panel h3{font-size:16px}
+.tp-panel label:not(.vh){font-size:13px;font-weight:600;color:#F5F5F7}
+.tp-panel input:not([type=checkbox]):not([type=file]),.tp-panel select,.tp-panel textarea{background-color:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:8px;font-family:inherit;font-size:16px;min-height:42px}
+.tp-panel .tool-field,.tp-panel .tool-grid .tool-field{max-width:none}
+.tp-panel .tool-grid,.tp-panel .tc-two{grid-template-columns:minmax(0,1fr)}
+.tp-panel .tc-way>p{min-height:0}
+.tp-panel .tc-head{font-size:12px;color:#8E9097;grid-template-columns:72px minmax(0,1fr)}
+.tp-panel .tc-row{grid-template-columns:72px minmax(0,1fr) auto}
+.tp-panel .tool-btn{font-family:inherit;font-size:14px;font-weight:600;text-transform:none;border-radius:999px;min-height:38px;padding:7px 16px;border:1px solid rgba(255,255,255,.16)}
+.tp-panel .tool-btn.quiet{border-color:transparent}
+.tp-panel .tool-btn.main{background:#F5F5F7;border-color:#F5F5F7;color:#0B0B0D;font-size:15px;min-height:44px}
+.tp-panel .tool-actions:has(>.tool-btn.main:only-child)>.tool-btn.main{width:100%}
+.tp-panel .tc-res{border-top-color:rgba(255,255,255,.09)}
+.tp-panel .tc-res dt{font-size:12px;color:#8E9097}
+.tp-panel .tc-res dd{font-size:16px}
+.tp-panel .tc-res dd.tc-big{font-family:inherit;font-size:44px;font-weight:700;letter-spacing:-.02em}
+.tp-panel details{padding-top:4px}
+@media print{.tp-panel{max-width:none;background:#fff;border:0;box-shadow:none;color:#000}.tp-bar{display:none}.tp-panel .tool-card{border:0;padding:0}.tp-panel .tool-card h2,.tp-panel label:not(.vh){color:#000}}
+@media (max-width:520px){.tp-panel .tc-row .tc-rm{grid-column:auto;min-height:38px}}
+/* Narrow phones: a timecode never wraps or gets cut off. */
+.tp-panel .tc-res dd.tc-big{white-space:nowrap;font-size:clamp(28px,10.5vw,44px)}
+@media (max-width:389px){.tp-panel .tc-row{grid-template-columns:64px minmax(0,1fr)}.tp-panel .tc-head{grid-template-columns:64px minmax(0,1fr)}.tp-panel .tc-row .tc-rm{grid-column:2;justify-self:start;min-height:32px;padding:0 4px}}
+.tp-panel .tool>:not(.tool-card):not(.tool-help){margin-left:16px;margin-right:16px}
+.tp-panel .tool>:first-child:not(.tool-card):not(.tool-help){margin-top:16px}

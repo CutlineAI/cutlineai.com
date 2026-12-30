@@ -28,6 +28,7 @@
 - [How to replace a font across every comp in After Effects](https://cutlineai.com/guides/replace-fonts-after-effects.md): Change one font everywhere in an After Effects project with a short script, plus how to find the exact font names. Undo can't reverse it, so save a copy first.
 - [How to edit in Premiere Pro with ChatGPT](https://cutlineai.com/guides/edit-premiere-pro-with-chatgpt.md): Connect the ChatGPT desktop app to Premiere Pro on a Mac with Cutline, what we asked it to do, and the three words to start your request with.
 - [Claude in the browser, the desktop app or Claude Code: which one for video editing?](https://cutlineai.com/guides/claude-browser-desktop-or-code-for-video-editing.md): To make changes in Premiere Pro or After Effects, open the Claude desktop app. Why a browser tab isn't enough, and where Claude Code fits.
+- [How to add and subtract timecode (and what drop-frame changes)](https://cutlineai.com/guides/how-to-add-and-subtract-timecode.md): Timecode isn't ordinary arithmetic. Here's how to add, subtract and convert it by hand, why 29.97 drop-frame skips numbers, and how to check your answer. A free calculator does the same sums.
 
 ## Recipes
 
@@ -35,6 +36,10 @@
 - [Check every cut for clipped words in Premiere Pro with Claude](https://cutlineai.com/recipes/check-cuts-for-clipped-words-premiere-pro.md): Ask Claude to listen to both sides of every audio cut in your open Premiere Pro sequence and put a red marker on the ones that clip a word.
 - [Cut the pauses, punch in and make a vertical in Premiere Pro with Claude](https://cutlineai.com/recipes/cut-pauses-and-make-vertical-premiere-pro.md): One message in Claude cuts the pauses, punches in on every other clip, makes a 9:16 vertical copy of your Premiere Pro sequence and exports it.
 - [Duck the music under the voice in Premiere Pro with Claude](https://cutlineai.com/recipes/duck-music-under-voice-premiere-pro.md): Ask Claude to bring the music down under the dialogue in your open Premiere Pro sequence, without drawing volume keyframes by hand.
+
+## Free tools
+
+- [Timecode calculator for editors](https://cutlineai.com/tools/timecode-calculator.md): Add and subtract timecodes, and convert between frame rates, including 23.976 and 29.97 and 59.94 drop-frame. Free, and it runs in your browser.
 
 ## Help
 

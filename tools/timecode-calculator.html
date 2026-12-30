@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timecode calculator for editors | Cutline</title>
+<meta name="description" content="Add and subtract timecodes, and convert between frame rates, including 23.976 and 29.97 and 59.94 drop-frame. Free, and it runs in your browser.">
+<link rel="canonical" href="https://cutlineai.com/tools/timecode-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cutline">
+<meta property="og:url" content="https://cutlineai.com/tools/timecode-calculator.html">
+<meta property="og:title" content="Timecode calculator for editors | Cutline">
+<meta property="og:description" content="Add and subtract timecodes, and convert between frame rates, including 23.976 and 29.97 and 59.94 drop-frame. Free, and it runs in your browser.">
+<meta property="og:image" content="https://cutlineai.com/img/og5.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@editcutline">
+<meta name="twitter:title" content="Timecode calculator for editors | Cutline">
+<meta name="twitter:description" content="Add and subtract timecodes, and convert between frame rates, including 23.976 and 29.97 and 59.94 drop-frame. Free, and it runs in your browser.">
+<link rel="alternate" type="text/plain" href="https://cutlineai.com/llms.txt" title="Cutline for AI assistants"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Timecode calculator for editors","description":"Add and subtract timecodes, and convert between frame rates, including 23.976 and 29.97 and 59.94 drop-frame. Free, and it runs in your browser.","url":"https://cutlineai.com/tools/timecode-calculator.html","inLanguage":"en-GB","applicationCategory":"MultimediaApplication","operatingSystem":"Any, in a web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://cutlineai.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cutline","item":"https://cutlineai.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://cutlineai.com/tools/index.html"},{"@type":"ListItem","position":3,"name":"Timecode calculator for editors","item":"https://cutlineai.com/tools/timecode-calculator.html"}]}]}</script>
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../home5/fonts.css">
+<link rel="stylesheet" href="../assets/site.css?v=1798622109">
+<link rel="stylesheet" href="../assets/look5.css?v=1798622109">
+<link rel="stylesheet" href="../assets/tools.css?v=1798622109">
+<link rel="stylesheet" href="../assets/tools5.css?v=1798622109">
+<style>@media (max-width:640px){.top nav a.keep{display:inline}html .top .wrap{gap:10px;padding-inline:16px}html .top nav{gap:12px}html .top nav a:last-child{padding:0 13px}}@media (max-width:640px){html .top nav a[href$="#prices"]{display:inline-flex;align-items:center;min-height:44px}}@media (max-width:379px){html .top nav a.keep{display:none}}</style>
+<link rel="stylesheet" href="/assets/phone.css?v=1798622109">
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="../index.html" aria-label="Cutline home"><svg class="mark" viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#fff"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#fff"/></svg><span>Cutline</span></a>
+ <nav><a href="../features.html">Features</a><a class="keep" href="../addons.html">Add-ons</a><a href="../guides/index.html">Guides</a><a href="../recipes/index.html">Recipes</a><a href="../help/index.html">Help</a><a class="ph-prices" href="../index.html#prices">Prices</a><a href="https://cutlineai.gumroad.com/l/cutline?wanted=true">Try it free</a></nav>
+</div></header>
+<main>
+<section class="title-strap"><div class="wrap"><div class="tstrap"><div class="tstrap-top"><h1 class="strap-cmd">Timecode calculator for editors</h1><span class="strap-bars"></span></div><p class="strap-res">Add and subtract timecodes, and convert between frame rates, including 23.976 and 29.97 and 59.94 drop-frame. Free, and it runs in your browser.</p></div></div></section><section class="doc"><div class="wrap docgrid"><nav class="side one" aria-label="Free tools"><a href="timecode-calculator.html" aria-current="page">Timecode calculator for editors</a></nav><article><div class="tp-panel"><div class="tp-bar"><span class="tp-brand"><svg class="mark" viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#fff"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#fff"/></svg>CUTLINE</span><span class="tp-name">Timecode calculator</span></div><div class="tool" id="tc-tool">
+<p class="tool-help">Type timecodes like <code>1:02:03:04</code>, <code>01020304</code> or <code>1.2.3.4</code>. Fields you leave out on the left count as zero. A plus or minus sign and a number, such as <code>+100</code>, means that many frames. For drop-frame, use a semicolon before the frames.</p>
+
+<section class="tool-card" aria-labelledby="tc-h-sum">
+<h2 id="tc-h-sum">Add and subtract</h2>
+<div class="tool-field">
+<label for="tc-rate">Frame rate</label>
+<select id="tc-rate" class="tc-rate"></select>
+</div>
+<div class="tc-head" aria-hidden="true"><span>+ or &minus;</span><span>Timecode or duration</span></div>
+<div id="tc-rows" class="tc-rows"></div>
+<div class="tool-actions">
+<button type="button" class="tool-btn" id="tc-add">Add a row</button>
+<button type="button" class="tool-btn quiet" id="tc-clear">Clear</button>
+</div>
+<div class="tc-out" id="tc-sum-out" aria-live="polite" aria-atomic="true"></div>
+<div class="tool-actions"><button type="button" class="tool-btn main" id="tc-copy" disabled>Copy timecode</button></div>
+</section>
+
+<section class="tool-card" aria-labelledby="tc-h-conv">
+<h2 id="tc-h-conv">Convert to another frame rate</h2>
+<div class="tool-grid">
+<div class="tool-field"><label for="tc-cin">Timecode</label><input id="tc-cin" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="01:00:00:00"><p class="tc-err" id="tc-cerr" hidden></p></div>
+<div class="tool-field"><label for="tc-from">From</label><select id="tc-from" class="tc-rate"></select></div>
+<div class="tool-field"><label for="tc-to">To</label><select id="tc-to" class="tc-rate"></select></div>
+</div>
+<div class="tc-conv" id="tc-conv" aria-live="polite" aria-atomic="true"></div>
+</section>
+</div>
+</div><div class="cl-forms" data-kind="join" data-form="tool-timecode-calculator"></div><h2 id="how-to-add-up-timecodes" data-marker="How to add up timecodes">How to add up timecodes</h2>
+<p>Timecode is not a decimal number, so you can’t add it column by column. Turn each timecode into a frame count, add the counts, then turn the total back into timecode. The calculator above does that for you.</p>
+<p>At 25 fps, 00:00:20:15 plus 00:00:10:20 is 515 frames plus 270 frames. That is 785 frames, which is 31 seconds and 10 frames, or 00:00:31:10.</p>
+<p>A duration works the same way. Type it like a timecode, then add it to a start time or take it away.</p>
+<h2 id="what-drop-frame-is-and-when-it-matters" data-marker="What drop-frame is, and when it matters">What drop-frame is, and when it matters</h2>
+<p>29.97 fps video really runs at 30000/1001 frames a second. Plain timecode counts 30 frames to every second, so the count runs slow against the clock. It falls behind by 3.6 seconds an hour.</p>
+<p>Drop-frame fixes the count by skipping two frame numbers at the start of every minute, except every tenth minute. No picture is lost, only numbers. After 00:00:59;29 comes 00:01:00;02. At 59.94 fps it skips four numbers.</p>
+<p>It matters when a running time has to be true to the clock, most often in broadcast, where a programme must fill an exact slot. A semicolon before the frames marks drop-frame, and a colon marks non-drop. Don’t mix them up, because the same frame has a different timecode in each.</p>
+<h2 id="why-23-976-timecode-drifts-from-the-clock" data-marker="Why 23.976 timecode drifts from the clock">Why 23.976 timecode drifts from the clock</h2>
+<p>23.976 fps is 24000/1001, the film rate slowed down by 0.1 per cent. Timecode still counts 24 frames to the second, and 23.976 is normally counted without drop-frame, so nothing corrects the gap.</p>
+<p>One hour of timecode is 86,400 frames. At 23.976 fps those frames take 1 hour and 3.6 seconds to play. A programme whose duration reads 01:00:00:00 runs 3.6 seconds longer than an hour on the clock. The same is true of 29.97 non-drop. The real time line in the results shows it.</p>
+<h2 id="two-ways-to-convert-between-frame-rates" data-marker="Two ways to convert between frame rates">Two ways to convert between frame rates</h2>
+<p>Same frame count keeps every frame and reads them at the new rate. If the new rate runs faster or slower, so does the picture, and the real time changes. 01:00:00:00 at 24 fps becomes 00:57:36:00 at 25 fps.</p>
+<p>Same real time keeps the length in seconds. The frame count changes, rounded to the nearest whole frame, so the timecode changes too.</p><p class="tool-from"><a href="../index.html">Cutline</a> lets Claude edit in Premiere Pro and After Effects.</p><p class="tool-from">Guide: <a href="../guides/how-to-add-and-subtract-timecode.html">How to add and subtract timecode (and what drop-frame changes)</a></p></article></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+ <div class="cols">
+  <div><a class="brand small" href="../index.html" aria-label="Cutline home"><svg class="mark" viewBox="0 0 200 112" aria-hidden="true"><rect x="4" y="4" width="112" height="48" fill="#fff"/><rect x="128" y="4" width="68" height="48" fill="#8A8A8A"/><rect x="26" y="60" width="62" height="48" fill="#8A8A8A"/><rect x="100" y="60" width="96" height="48" fill="#fff"/></svg><span>Cutline</span></a></div>
+  <div><h4>Product</h4><a href="../features.html">Features</a><a href="../plugin.html">Plugin</a><a class="keep" style="white-space:nowrap" href="../addons.html">Add-ons</a><a href="../index.html#prices">Prices</a><a href="../whats-new.html">What&rsquo;s new</a></div>
+  <div><h4>Learn</h4><a href="../guides/index.html">Guides</a><a href="../recipes/index.html">Recipes</a><a href="../help/index.html">Help</a><a href="../help/requirements.html">Requirements</a><a href="../tools/index.html">Free tools</a></div>
+  <div><h4>Legal</h4><a href="../legal/terms.html">Terms</a><a href="../legal/licence.html">Licence</a><a href="../legal/privacy.html">Privacy</a><a href="../legal/refunds.html">Refunds</a></div>
+  <div><h4>Contact</h4><a href="mailto:hello@cutlineai.com">hello@cutlineai.com</a><a href="https://www.instagram.com/editcutline/" rel="me">Instagram</a><a href="https://x.com/editcutline" rel="me">X</a><a href="https://www.youtube.com/@CutlineAI" rel="me">YouTube</a></div>
+ </div>
+ <p class="tm">Cutline is independent software. Adobe, Premiere Pro and After Effects are trademarks of Adobe. Claude is a trademark of Anthropic. ChatGPT is a trademark of OpenAI. Cutline isn’t made, endorsed or sponsored by any of them. &copy; 2026 Cutline.</p>
+</div></footer>
+<script src="../assets/site.js?v=1798622109" defer></script><script src="../assets/timecode.js?v=1798622109" defer></script><script src="../assets/timecode-ui.js?v=1798622109" defer></script><link rel="stylesheet" href="../assets/signup.css?v=1798622109"><script src="../assets/signup.js?v=1798622109" data-store="https://forms.cutlineai.com/signup" data-key="0x4AAAAAAG7Nf69Y23QbSIAs" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b97585174def44e2a56a8dd6497d90fc"}'></script>
+<script src="/assets/phone.js?v=1798622109" defer></script>
+<script src="/assets/utm.js?v=1798622109" defer></script>
+</body>
+</html>

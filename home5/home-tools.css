@@ -1,0 +1,24 @@
+/* Free tools row on the home page: one big tool at a time, shown as the panel you get when you click. */
+.ftools{margin-top:calc(-1*clamp(50px,6vw,100px));padding-bottom:clamp(100px,12vw,180px)}
+.ft-head h2{font-size:clamp(42px,5.6vw,88px)}
+.ft-head .sub{margin-top:20px;font-size:clamp(19px,1.7vw,25px);color:var(--tx2);max-width:30em}
+.ft-head{margin-bottom:clamp(28px,4vw,48px)}
+.ft-stage>input{position:absolute;opacity:0;pointer-events:none}
+.ft-tabs{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;margin-bottom:20px;border:1px solid var(--line);border-radius:999px}
+.ft-tabs label{cursor:pointer;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:500;color:var(--tx2)}
+.ft-slide{display:none}
+.ft-slide{grid-template-columns:minmax(0,460px) minmax(0,600px);justify-content:center;column-gap:clamp(24px,4vw,56px);align-items:center;border-radius:28px;background:radial-gradient(60% 85% at 66% 45%,rgba(255,59,64,.34),rgba(255,59,64,0) 100%),var(--s2);overflow:hidden}
+.ft-say{padding:clamp(28px,4vw,64px);display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.ft-say h3{font-size:clamp(34px,3.6vw,56px);line-height:1.04;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+.ft-say p{font-size:clamp(19px,1.6vw,24px);line-height:1.42;color:var(--tx2);text-wrap:pretty;max-width:22em}
+.ft-say .btn{margin-top:8px}
+.ft-shot{display:block;padding:48px 20px 0;overflow:hidden;align-self:end}
+.ft-shot img{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;border-radius:21px 21px 0 0}
+.ft-all{display:inline-flex;margin-top:24px}
+@media (max-width:900px){
+  .ft-slide{grid-template-columns:minmax(0,1fr);background:radial-gradient(130% 60% at 50% 66%,rgba(255,59,64,.34),rgba(255,59,64,0) 100%),var(--s2)}
+  .ft-shot{padding:28px 16px 0}
+  .ft-shot img{border-radius:14px 14px 0 0}
+  .ft-tabs{display:flex;border-radius:18px}
+}
+@media (max-width:900px){.ft-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;border-radius:999px;scrollbar-width:none}.ft-tabs label{white-space:nowrap}}
