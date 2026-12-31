@@ -28,6 +28,7 @@
 - [How to replace a font across every comp in After Effects](https://cutlineai.com/guides/replace-fonts-after-effects.md): Change one font everywhere in an After Effects project with a short script, plus how to find the exact font names. Undo can't reverse it, so save a copy first.
 - [How to edit in Premiere Pro with ChatGPT](https://cutlineai.com/guides/edit-premiere-pro-with-chatgpt.md): Connect the ChatGPT desktop app to Premiere Pro on a Mac with Cutline, what we asked it to do, and the three words to start your request with.
 - [Claude in the browser, the desktop app or Claude Code: which one for video editing?](https://cutlineai.com/guides/claude-browser-desktop-or-code-for-video-editing.md): To make changes in Premiere Pro or After Effects, open the Claude desktop app. Why a browser tab isn't enough, and where Claude Code fits.
+- [Claude extension won't install on a Mac: what to check](https://cutlineai.com/guides/claude-extension-wont-install-mac.md): Double-clicked a .mcpb file and nothing happened in Claude? The checks to try in order, from updating the app to the Extensions page.
 - [How to add and subtract timecode (and what drop-frame changes)](https://cutlineai.com/guides/how-to-add-and-subtract-timecode.md): Timecode isn't ordinary arithmetic. Here's how to add, subtract and convert it by hand, why 29.97 drop-frame skips numbers, and how to check your answer. A free calculator does the same sums.
 
 ## Recipes
