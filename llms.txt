@@ -72,4 +72,5 @@
 - [Name Check](https://cutlineai.com/addons/name-check.html): Keep each client's names in a list. Name Check finds the misspellings in your Premiere Pro captions or an .srt file.
 - [Rights List](https://cutlineai.com/addons/rights-list.html): Every song, sound effect and stock clip in your sequence, where each is used and for how long. A Cutline add-on.
 - [Plugin](https://cutlineai.com/plugin.html): what the Cutline panel is and does, next to your timeline in Premiere Pro and After Effects.
+- [Prices](https://cutlineai.com/prices.html): Cutline is $14 a month with a 7-day free trial, or $89 once for the Founding Edition, and Podcast Cut is $19.99 once.
 - [What's new](https://cutlineai.com/whats-new.html): what changed in Cutline 1.3.
